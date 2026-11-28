@@ -1,135 +1,252 @@
 // scraper.js
 const fs = require('fs');
+const path = require('path');
+const puppeteer = require('puppeteer');
 
 const PAGES = [
-    { name: 'pets', url: 'https://amvgg.com/values/pets' },
-    { name: 'eggs', url: 'https://amvgg.com/values/eggs' },
-    { name: 'petwear', url: 'https://amvgg.com/values/petwear' },
-    { name: 'strollers', url: 'https://amvgg.com/values/strollers' },
-    { name: 'food', url: 'https://amvgg.com/values/food' },
-    { name: 'vehicles', url: 'https://amvgg.com/values/vehicles' },
-    { name: 'toys', url: 'https://amvgg.com/values/toys' },
-    { name: 'gifts', url: 'https://amvgg.com/values/gifts' },
+  { name: 'pets', url: 'https://amvgg.com/values/pets' },
+  { name: 'eggs', url: 'https://amvgg.com/values/eggs' },
+  { name: 'petwear', url: 'https://amvgg.com/values/petwear' },
+  { name: 'strollers', url: 'https://amvgg.com/values/strollers' },
+  { name: 'food', url: 'https://amvgg.com/values/food' },
+  { name: 'vehicles', url: 'https://amvgg.com/values/vehicles' },
+  { name: 'toys', url: 'https://amvgg.com/values/toys' },
+  { name: 'gifts', url: 'https://amvgg.com/values/gifts' },
 ];
 
-const OUTPUT_FILE = 'matrix.js';
+const CONFIG = {
+  headless: process.env.HEADLESS === 'false' ? false : 'new',
+  outputFile: path.join(__dirname, 'matrix.js'),
+  scrollDelayMs: 500,
+  toggleDelayMs: 40,
+  recalcDelayMs: 30,
+  valueTimeoutMs: 400,
+  maxEmptyScrolls: 3,
+  viewport: { width: 1440, height: 900 },
+};
 
-// 1 Ride Pot = 0.007 Baseless. 
-// Значит, чтобы получить Ride Pots, делим на 0.007.
-const BASELESS_PER_RIDE_POT = 0.007; 
+// Итоговый порядок индексов в массиве:
+// [FR, F, R, NoPot, NFR, NF, NR, N, MFR, MF, MR, M]
+const STATES = [
+  { f: true,  r: true,  n: false, m: false, idx: 0 },  // FR
+  { f: false, r: true,  n: false, m: false, idx: 2 },  // R
+  { f: false, r: false, n: false, m: false, idx: 3 },  // NoPot
+  { f: true,  r: false, n: false, m: false, idx: 1 },  // F
+  { f: true,  r: false, n: true,  m: false, idx: 5 },  // NF
+  { f: true,  r: true,  n: true,  m: false, idx: 4 },  // NFR
+  { f: false, r: true,  n: true,  m: false, idx: 6 },  // NR
+  { f: false, r: false, n: true,  m: false, idx: 7 },  // N
+  { f: false, r: false, n: false, m: true,  idx: 11 }, // M
+  { f: true,  r: false, n: false, m: true,  idx: 9 },  // MF
+  { f: true,  r: true,  n: false, m: true,  idx: 8 },  // MFR
+  { f: false, r: true,  n: false, m: true,  idx: 10 }, // MR
+];
 
-async function main() {
-    console.log('=== START FAST PARSER ===');
-    const matrix = {};
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-    for (const page of PAGES) {
-        console.log(`\nFetching ${page.url}...`);
-        try {
-            const res = await fetch(page.url);
-            const html = await res.text();
-            
-            // Выковыриваем данные Next.js
-            const parts = html.match(/self\.__next_f\.push\(\[1,"(.*?)"\]\)/g) || [];
-            let fullData = '';
-            for (const part of parts) {
-                const match = part.match(/self\.__next_f\.push\(\[1,"(.*?)"\]\)/);
-                if (match) {
-                    try { fullData += JSON.parse(`"${match[1]}"`); } catch(e) {}
-                }
-            }
+async function parseCard(page, petAttrName, states, cfg) {
+  return page.evaluate(
+    async ({ petAttrName, states, cfg }) => {
+      const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
-            let searchIndex = 0;
-            let foundItems = 0;
+      const card = document.querySelector(
+        `[data-pet-name="${CSS.escape(petAttrName)}"]`
+      );
+      if (!card) return null;
 
-            while (true) {
-                const startIndex = fullData.indexOf('[{"', searchIndex);
-                if (startIndex === -1) break;
+      card.scrollIntoView({ block: 'center', behavior: 'instant' });
 
-                let bracketCount = 0;
-                let endIndex = -1;
-                let inString = false;
-                let escape = false;
+      const h2 = card.querySelector('h2');
+      const name = h2
+        ? h2.innerText.trim()
+        : petAttrName.replace(/-/g, ' ');
 
-                for (let i = startIndex; i < fullData.length; i++) {
-                    const char = fullData[i];
-                    if (escape) { escape = false; continue; }
-                    if (char === '\\') { escape = true; continue; }
-                    if (char === '"') { inString = !inString; continue; }
-                    if (!inString) {
-                        if (char === '[') bracketCount++;
-                        if (char === ']') {
-                            bracketCount--;
-                            if (bracketCount === 0) {
-                                endIndex = i;
-                                break;
-                            }
-                        }
-                    }
-                }
-
-                if (endIndex === -1) break;
-
-                const jsonString = fullData.slice(startIndex, endIndex + 1);
-                try {
-                    const items = JSON.parse(jsonString);
-                    if (Array.isArray(items) && items.length > 0 && items[0].name) {
-                        for (const item of items) {
-                            const name = item.name;
-                            if (!name) continue;
-
-                            // Конвертим базелесс в райдпоты
-                                                       // Конвертим базелесс в райдпоты
-                            const getVal = (key) => {
-                                const raw = parseFloat(item[key] || 0);
-                                if (raw === 0) return 0;
-                                // Умножаем на 143, как это делает сам сайт
-                                return (raw * 143).toFixed(2);
-                            };
-
-                            if (item.neonValue !== undefined) {
-                                // Это пет
-                                const values = [
-                                    getVal('regularValue'),    // FR
-                                    getVal('fValue'),          // F
-                                    getVal('rValue'),          // R
-                                    getVal('npRegularValue'),  // No Pot
-                                    getVal('neonValue'),       // NFR
-                                    getVal('nfValue'),         // NF
-                                    getVal('nrValue'),         // NR
-                                    getVal('npNeonValue'),     // N
-                                    getVal('megaValue'),       // MFR
-                                    getVal('mfValue'),         // MF
-                                    getVal('mrValue'),         // MR
-                                    getVal('npMegaValue')      // M
-                                ];
-                                matrix[name] = values;
-                            } else {
-                                // Это шмотка
-                                const v = getVal('regularValue') || getVal('value') || 0;
-                                const values = [0, 0, 0, v, 0, 0, 0, 0, 0, 0, 0, 0];
-                                matrix[name] = values;
-                            }
-                            foundItems++;
-                        }
-                    }
-                } catch (e) {}
-                searchIndex = endIndex + 1;
-            }
-            console.log(`Saved ${foundItems} items from ${page.name}`);
-            
-        } catch (e) {
-            console.error(`Error fetching ${page.name}:`, e.message);
+      const getValue = () => {
+        const label = Array.from(card.querySelectorAll('span')).find(
+          (s) => s.innerText.trim() === 'Value'
+        );
+        if (label && label.nextElementSibling) {
+          const num = parseFloat(
+            label.nextElementSibling.innerText.replace(',', '.').trim()
+          );
+          return Number.isNaN(num) ? 0 : num;
         }
-    }
+        return 0;
+      };
 
-    const lines = Object.entries(matrix).map(([name, vals]) => {
-        return `  "${name}": [${vals.join(', ')}]`;
-    });
-    const content = 'window.amvggMatrix = {\n' + lines.join(',\n') + '\n};\n';
-    fs.writeFileSync(OUTPUT_FILE, content);
-    
-    console.log(`\n=== ALL DONE ===`);
-    console.log(`Total items saved: ${Object.keys(matrix).length}`);
+      const isActive = (toggleLabel) => {
+        const btn = card.querySelector(
+          `button[aria-label="Toggle ${toggleLabel}"]`
+        );
+        return btn ? !btn.className.includes('bg-white/5') : false;
+      };
+
+      const setToggle = async (toggleLabel, want) => {
+        const btn = card.querySelector(
+          `button[aria-label="Toggle ${toggleLabel}"]`
+        );
+        if (!btn) return;
+        if (isActive(toggleLabel) !== want) {
+          btn.click();
+          await wait(cfg.toggleDelayMs);
+        }
+      };
+
+      const waitForValueChange = async (oldValue, timeout) => {
+        const start = performance.now();
+        while (performance.now() - start < timeout) {
+          const current = getValue();
+          if (current !== oldValue) return current;
+          await wait(20);
+        }
+        return getValue();
+      };
+
+      const hasToggles = Boolean(
+        card.querySelector('button[aria-label^="Toggle "]')
+      );
+
+      if (!hasToggles) {
+        const baseVal = getValue();
+        return {
+          name,
+          values: [0, 0, 0, baseVal, 0, 0, 0, 0, 0, 0, 0, 0],
+        };
+      }
+
+      const values = Array(12).fill(0);
+
+      for (const st of states) {
+        const before = getValue();
+        await setToggle('Neon', st.n);
+        await setToggle('Mega', st.m);
+        await setToggle('Fly', st.f);
+        await setToggle('Ride', st.r);
+
+        await wait(cfg.recalcDelayMs);
+        await waitForValueChange(before, cfg.valueTimeoutMs);
+        values[st.idx] = getValue();
+      }
+
+      return { name, values };
+    },
+    { petAttrName, states, cfg }
+  );
 }
 
-main();
+async function scrollList(page) {
+  await page.evaluate(() => {
+    const cards = Array.from(document.querySelectorAll('[data-pet-name]'));
+    let scrollTarget = null;
+    let el = cards[0]?.parentElement || null;
+
+    while (el && el !== document.body) {
+      const style = window.getComputedStyle(el);
+      if (
+        (style.overflowY === 'auto' || style.overflowY === 'scroll') &&
+        el.scrollHeight > el.clientHeight
+      ) {
+        scrollTarget = el;
+        break;
+      }
+      el = el.parentElement;
+    }
+
+    if (scrollTarget) {
+      scrollTarget.scrollBy({
+        top: scrollTarget.clientHeight * 0.8,
+        behavior: 'instant',
+      });
+    } else {
+      window.scrollBy({
+        top: window.innerHeight * 0.8,
+        behavior: 'instant',
+      });
+    }
+  });
+}
+
+async function scrapePage(page, pageCfg, matrix, processed, cfg) {
+  console.log(`\n[${pageCfg.name}] Открываю ${pageCfg.url}`);
+  await page.goto(pageCfg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await page.waitForSelector('[data-pet-name]', { timeout: 20000 }).catch(() => {});
+
+  let emptyScrolls = 0;
+  let parsedInSection = 0;
+
+  while (true) {
+    const attrNames = await page.evaluate(() =>
+      Array.from(document.querySelectorAll('[data-pet-name]')).map((el) =>
+        el.getAttribute('data-pet-name')
+      )
+    );
+
+    let foundNew = false;
+
+    for (const attrName of attrNames) {
+      if (!attrName || processed.has(attrName)) continue;
+
+      processed.add(attrName);
+      foundNew = true;
+
+      const item = await parseCard(page, attrName, STATES, cfg);
+      if (item) {
+        matrix[item.name] = item.values;
+        parsedInSection++;
+        console.log(`✔ [${pageCfg.name}] ${item.name}: [${item.values.join(', ')}]`);
+      }
+    }
+
+    if (!foundNew) {
+      emptyScrolls++;
+      if (emptyScrolls >= cfg.maxEmptyScrolls) {
+        console.log(`[${pageCfg.name}] Новых карточек больше нет.`);
+        break;
+      }
+    } else {
+      emptyScrolls = 0;
+    }
+
+    await scrollList(page);
+    await sleep(cfg.scrollDelayMs);
+  }
+
+  console.log(`[${pageCfg.name}] Обработано карточек: ${parsedInSection}`);
+}
+
+function saveMatrix(filePath, matrix) {
+  const entries = Object.entries(matrix).map(
+    ([name, vals]) => `  ${JSON.stringify(name)}: [${vals.join(', ')}]`
+  );
+  const content = `window.amvggMatrix = {\n${entries.join(',\n')}\n};\n`;
+  fs.writeFileSync(filePath, content, 'utf8');
+}
+
+async function main() {
+  const browser = await puppeteer.launch({
+    headless: CONFIG.headless,
+    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
+  });
+
+  try {
+    const page = await browser.newPage();
+    await page.setViewport(CONFIG.viewport);
+
+    const matrix = {};
+    const processed = new Set();
+
+    for (const pageCfg of PAGES) {
+      await scrapePage(page, pageCfg, matrix, processed, CONFIG);
+    }
+
+    saveMatrix(CONFIG.outputFile, matrix);
+    console.log(`\nГотово! Всего записей в ${path.basename(CONFIG.outputFile)}: ${Object.keys(matrix).length}`);
+  } finally {
+    await browser.close();
+  }
+}
+
+main().catch((err) => {
+  console.error('Ошибка выполнения парсера:', err);
+  process.exit(1);
+});
