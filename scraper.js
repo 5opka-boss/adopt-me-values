@@ -165,10 +165,15 @@ async function main() {
     }
 
     clearInterval(heartbeat);
-
-    fs.writeFileSync(OUTPUT_FILE, JSON.stringify(matrix, null, 2));
+    // --- СОХРАНЕНИЕ В JS ФОРМАТЕ ДЛЯ @require ---
+    const lines = Object.entries(matrix).map(([name, vals]) => {
+        return `  "${name}": [${vals.join(', ')}]`;
+    });
+    const content = 'window.amvggMatrix = {\n' + lines.join(',\n') + '\n};\n';
+    
+    fs.writeFileSync('matrix.js', content); // Сохраняем как .js
     console.log(`[${elapsed()}] === DONE ===`);
-    console.log(`[${elapsed()}] Saved ${Object.keys(matrix).length} pets to ${OUTPUT_FILE}`);
+    console.log(`[${elapsed()}] Saved ${Object.keys(matrix).length} pets to matrix.js`);
     
     await browser.close();
 }
