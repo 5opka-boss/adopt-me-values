@@ -78,10 +78,12 @@ async function main() {
                             if (!name) continue;
 
                             // Конвертим базелесс в райдпоты
+                                                       // Конвертим базелесс в райдпоты
                             const getVal = (key) => {
                                 const raw = parseFloat(item[key] || 0);
                                 if (raw === 0) return 0;
-                                return (raw / BASELESS_PER_RIDE_POT).toFixed(2);
+                                // Умножаем на 143, как это делает сам сайт
+                                return (raw * 143).toFixed(2);
                             };
 
                             if (item.neonValue !== undefined) {
