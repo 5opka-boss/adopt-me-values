@@ -2,10 +2,21 @@
 const puppeteer = require('puppeteer');
 const fs = require('fs');
 
-// --- КОНФИГУРАЦИЯ ---
-const URL = 'https://amvgg.com/values/pets';
-const OUTPUT_FILE = 'matrix.json';
+// --- КОНФИГУРАЦИЯ: ВСЕ СТРАНИЦЫ ---
+const PAGES = [
+    { name: 'pets', url: 'https://amvgg.com/values/pets' },
+    { name: 'eggs', url: 'https://amvgg.com/values/eggs' },
+    { name: 'petwear', url: 'https://amvgg.com/values/petwear' },
+    { name: 'strollers', url: 'https://amvgg.com/values/strollers' },
+    { name: 'food', url: 'https://amvgg.com/values/food' },
+    { name: 'vehicles', url: 'https://amvgg.com/values/vehicles' },
+    { name: 'toys', url: 'https://amvgg.com/values/toys' },
+    { name: 'gifts', url: 'https://amvgg.com/values/gifts' },
+];
 
+const OUTPUT_FILE = 'matrix.js';
+
+// Порядок состояний для петов (для предметов просто будет базовое значение)
 const STATES = [
     { f: true,  r: true,  n: false, m: false, idx: 0 },
     { f: false, r: true,  n: false, m: false, idx: 2 },
@@ -22,159 +33,138 @@ const STATES = [
 ];
 
 const wait = (ms) => new Promise(r => setTimeout(r, ms));
-
-// Таймер
 const START_TIME = Date.now();
 const elapsed = () => ((Date.now() - START_TIME) / 1000).toFixed(1) + 's';
 
 async function main() {
-    console.log(`[${elapsed()}] === START AMVGG parser ===`);
+    console.log(`[${elapsed()}] === START MULTI-PAGE PARSER ===`);
     
     const browser = await puppeteer.launch({
         headless: true,
         args: ['--no-sandbox', '--disable-setuid-sandbox']
     });
+    
     const page = await browser.newPage();
     await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36');
 
-    console.log(`[${elapsed()}] Navigating to ${URL}`);
-    await page.goto(URL, { waitUntil: 'networkidle2', timeout: 60000 });
+    const matrix = {};
 
-    // === ПЕРЕКЛЮЧЕНИЕ ВАЛЮТЫ НА RIDE POT ===
-    console.log(`[${elapsed()}] Switching currency to Ride Pot...`);
-    try {
-        const switched = await page.evaluate(() => {
-            const buttons = Array.from(document.querySelectorAll('button'));
-            const rideBtn = buttons.find(b => b.textContent.trim() === 'Ride Pot');
-            if (rideBtn) {
-                // Проверяем, активна ли она уже (наличие класса bg-pink-500)
-                const isActive = rideBtn.className.includes('bg-pink-500');
-                if (!isActive) {
+    for (const pageInfo of PAGES) {
+        console.log(`\n[${elapsed()}] --- Processing: ${pageInfo.name} (${pageInfo.url}) ---`);
+        
+        try {
+            await page.goto(pageInfo.url, { waitUntil: 'networkidle2', timeout: 60000 });
+
+            // Переключение валюты на Ride Pot
+            await page.evaluate(() => {
+                const buttons = Array.from(document.querySelectorAll('button'));
+                const rideBtn = buttons.find(b => b.textContent.trim() === 'Ride Pot');
+                if (rideBtn && !rideBtn.className.includes('bg-pink-500')) {
                     rideBtn.click();
                 }
-                return true;
-            }
-            return false;
-        });
-        
-        if (switched) {
-            console.log(`[${elapsed()}] Currency is set to Ride Pot. Waiting for values to recalculate...`);
-            await wait(2000); // Ждем, пока сайт пересчитает все цены
-        } else {
-            console.log(`[${elapsed()}] WARNING: Ride Pot button not found! Parsing in default currency.`);
-        }
-    } catch (e) {
-        console.log(`[${elapsed()}] Error switching currency:`, e.message);
-    }
-    // ===========================================
+            });
+            await wait(1000);
 
-    console.log(`[${elapsed()}] Waiting for cards...`);
-    await page.waitForSelector('[data-pet-name]', { timeout: 30000 });
-    
-    const initialCount = (await page.$$('[data-pet-name]')).length;
-    console.log(`[${elapsed()}] Page loaded. Cards visible: ${initialCount}. Starting extraction.`);
+            // Универсальный селектор: ищем и петов, и предметы
+            await page.waitForSelector('[data-pet-name], [data-item-name]', { timeout: 30000 });
+            
+            let emptyScrolls = 0;
+            let lastCardCount = 0;
+            const processedNames = new Set();
 
-    const matrix = {};
-    const processedNames = new Set();
-    let emptyScrolls = 0;
-    let lastCardCount = initialCount;
-    let totalProcessed = 0;
+            while (true) {
+                const cards = await page.$$('[data-pet-name], [data-item-name]');
+                let newFound = false;
 
-    const heartbeat = setInterval(() => {
-        console.log(`[${elapsed()}] ♥ heartbeat — обработано петов: ${totalProcessed}, в очереди: ${processedNames.size}`);
-    }, 15000);
+                for (let i = 0; i < cards.length; i++) {
+                    const card = cards[i];
+                    const name = await page.evaluate(el => {
+                        const h2 = el.querySelector('h2');
+                        if (h2) return h2.innerText.trim();
+                        const dataName = el.getAttribute('data-pet-name') || el.getAttribute('data-item-name');
+                        return dataName ? dataName.replace(/-/g, ' ') : '';
+                    }, card);
 
-    while (true) {
-        const cards = await page.$$('[data-pet-name]');
-        let newFound = false;
+                    if (!name || processedNames.has(name)) continue;
 
-        for (let i = 0; i < cards.length; i++) {
-            const card = cards[i];
+                    processedNames.add(name);
+                    newFound = true;
+                    console.log(`[${elapsed()}] ▶ ${name}`);
 
-            const name = await page.evaluate(el => {
-                const h2 = el.querySelector('h2');
-                if (h2) return h2.innerText.trim();
-                const dataName = el.getAttribute('data-pet-name');
-                return dataName ? dataName.replace(/-/g, ' ') : '';
-            }, card);
+                    // Определяем, есть ли кнопки переключения (для петов)
+                    const hasToggles = await page.evaluate(el => {
+                        return el.querySelector('button[aria-label="Toggle Fly"]') !== null;
+                    }, card);
 
-            if (!name || name === '') {
-                continue;
-            }
-            if (processedNames.has(name)) continue;
+                    let values = Array(12).fill(0);
 
-            processedNames.add(name);
-            newFound = true;
-            console.log(`[${elapsed()}] ▶ ${name} (${processedNames.size})`);
+                    if (hasToggles) {
+                        // Логика для петов (переключение состояний)
+                        for (let s = 0; s < STATES.length; s++) {
+                            const st = STATES[s];
+                            await setState(page, card, st);
+                            const val = await getValue(page, card);
+                            values[st.idx] = val;
+                        }
+                    } else {
+                        // Логика для предметов (просто читаем базовое значение)
+                        const val = await getValue(page, card);
+                        values[3] = val; // Индекс 3 = No Potion (базовое)
+                    }
 
-            const values = Array(12).fill(0);
-            for (let s = 0; s < STATES.length; s++) {
-                const st = STATES[s];
-                await setState(page, card, st);
-                const val = await getValue(page, card);
-                values[st.idx] = val;
-                if (s % 4 === 3) {
-                    console.log(`[${elapsed()}]    ${name}: state ${s + 1}/12 done (V=${val})`);
+                    matrix[name] = values;
+                    console.log(`[${elapsed()}]   ✔ ${name} -> [${values.join(', ')}]`);
                 }
-            }
-            matrix[name] = values;
-            totalProcessed++;
-            console.log(`[${elapsed()}] ✔ ${name} -> [${values.join(', ')}]`);
-        }
 
-        if (!newFound) {
-            emptyScrolls++;
-            console.log(`[${elapsed()}] No new cards. Empty scroll counter: ${emptyScrolls}/2`);
-            if (emptyScrolls >= 2) {
-                console.log(`[${elapsed()}] === End of list reached. Stopping. ===`);
-                break;
-            }
-        } else {
-            emptyScrolls = 0;
-        }
-
-        console.log(`[${elapsed()}] Scrolling down...`);
-        await page.evaluate(() => {
-            const cards = document.querySelectorAll('[data-pet-name]');
-            if (!cards.length) return;
-            let scrollTarget = null;
-            let el = cards[0].parentElement;
-            while (el && el !== document.body) {
-                const style = window.getComputedStyle(el);
-                if ((style.overflowY === 'auto' || style.overflowY === 'scroll') && el.scrollHeight > el.clientHeight) {
-                    scrollTarget = el;
-                    break;
+                if (!newFound) {
+                    emptyScrolls++;
+                    if (emptyScrolls >= 2) break;
+                } else {
+                    emptyScrolls = 0;
                 }
-                el = el.parentElement;
-            }
-            if (scrollTarget) {
-                scrollTarget.scrollBy({ top: scrollTarget.clientHeight * 0.8, behavior: 'instant' });
-            } else {
-                window.scrollBy({ top: window.innerHeight * 0.8, behavior: 'instant' });
-            }
-        });
 
-        await wait(1000);
+                // Скролл
+                await page.evaluate(() => {
+                    const cards = document.querySelectorAll('[data-pet-name], [data-item-name]');
+                    if (!cards.length) return;
+                    let scrollTarget = null;
+                    let el = cards[0].parentElement;
+                    while (el && el !== document.body) {
+                        const style = window.getComputedStyle(el);
+                        if ((style.overflowY === 'auto' || style.overflowY === 'scroll') && el.scrollHeight > el.clientHeight) {
+                            scrollTarget = el;
+                            break;
+                        }
+                        el = el.parentElement;
+                    }
+                    if (scrollTarget) {
+                        scrollTarget.scrollBy({ top: scrollTarget.clientHeight * 0.8, behavior: 'instant' });
+                    } else {
+                        window.scrollBy({ top: window.innerHeight * 0.8, behavior: 'instant' });
+                    }
+                });
+                await wait(1000);
 
-        const newCount = (await page.$$('[data-pet-name]')).length;
-        console.log(`[${elapsed()}] Cards after scroll: ${newCount} (было ${lastCardCount})`);
-        if (newCount > lastCardCount) {
-            emptyScrolls = 0;
+                const newCount = (await page.$$('[data-pet-name], [data-item-name]')).length;
+                if (newCount > lastCardCount) emptyScrolls = 0;
+                lastCardCount = newCount;
+            }
+            console.log(`[${elapsed()}] Finished ${pageInfo.name}. Total items so far: ${Object.keys(matrix).length}`);
+            
+        } catch (e) {
+            console.error(`[${elapsed()}] Error on ${pageInfo.name}:`, e.message);
         }
-        lastCardCount = newCount;
     }
 
-    clearInterval(heartbeat);
-    // --- СОХРАНЕНИЕ В JS ФОРМАТЕ ДЛЯ @require ---
+    // Сохранение в формате matrix.js
     const lines = Object.entries(matrix).map(([name, vals]) => {
         return `  "${name}": [${vals.join(', ')}]`;
     });
     const content = 'window.amvggMatrix = {\n' + lines.join(',\n') + '\n};\n';
+    fs.writeFileSync(OUTPUT_FILE, content);
     
-    fs.writeFileSync('matrix.js', content); // Сохраняем как .js
-    console.log(`[${elapsed()}] === DONE ===`);
-    console.log(`[${elapsed()}] Saved ${Object.keys(matrix).length} pets to matrix.js`);
-    
+    console.log(`[${elapsed()}] === ALL DONE ===`);
+    console.log(`[${elapsed()}] Saved ${Object.keys(matrix).length} total items to ${OUTPUT_FILE}`);
     await browser.close();
 }
 
