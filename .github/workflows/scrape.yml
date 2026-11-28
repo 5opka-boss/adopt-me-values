@@ -2,12 +2,12 @@ name: AMVGG Daily Parser
 
 on:
   schedule:
-    # Запуск каждый час (в 00 минут каждого часа)
+    # каждый час (в 00 минут каждого часа)
     - cron: '0 * * * *'
-  workflow_dispatch: # Позволяет запускать вручную кнопкой
+  workflow_dispatch: # запуск кнопкой
 
 permissions:
-  contents: write # Важно! Даёт боту право пушить файлы в репозиторий
+  contents: write # пуш репозиторий
 
 jobs:
   scrape:
@@ -20,10 +20,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '24'
-          # Убрали cache: 'npm', чтобы не требовался package-lock.json
 
       - name: Install dependencies
-        run: npm install # Заменили npm ci на npm install
+        run: npm install
 
       - name: Install Chrome for Puppeteer
         run: npx puppeteer browsers install chrome
@@ -31,12 +30,10 @@ jobs:
       - name: Run scraper
         run: node scraper.js
 
-      - name: Commit and push updated matrix.json
+      - name: Commit and push updated matrix.js
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add matrix.json
-          # Эта команда завершится с ошибкой, если файл не изменился, и шаг остановится.
-          # Это нормально.
+          git add matrix.js
           git diff --staged --quiet || git commit -m "chore: update AMVGG matrix [auto]"
           git push
