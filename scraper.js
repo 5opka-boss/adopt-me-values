@@ -3,7 +3,7 @@ const puppeteer = require('puppeteer');
 const fs = require('fs');
 
 // --- КОНФИГУРАЦИЯ ---
-const URL = 'https://amvgg.com/pets';
+const URL = 'https://amvgg.com/values/pets';
 const OUTPUT_FILE = 'matrix.json';
 
 // Оптимизированный порядок кликов (12 шагов)
