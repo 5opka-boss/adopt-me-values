@@ -33,14 +33,10 @@ async function main() {
     });
     
     const page = await browser.newPage();
-    
-    // Устанавливаем User-Agent
     await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36');
 
     console.log(`Navigating to ${URL}`);
     await page.goto(URL, { waitUntil: 'networkidle2', timeout: 60000 });
-
-    // Ждём загрузки первой карточки
     await page.waitForSelector('[data-pet-name]', { timeout: 30000 });
     console.log('Page loaded. Starting data extraction.');
 
@@ -49,7 +45,7 @@ async function main() {
     let emptyScrolls = 0;
     let lastCardCount = 0;
 
-    // Основной цикл сканирования
+    // Основной цикл
     while (true) {
         const cards = await page.$$('[data-pet-name]');
         let newFound = false;
@@ -57,9 +53,13 @@ async function main() {
         for (const card of cards) {
             const name = await page.evaluate(el => {
                 const h2 = el.querySelector('h2');
-                return h2 ? h2.innerText.trim() : el.getAttribute('data-pet-name').replace(/-/g, ' ');
+                if (h2) return h2.innerText.trim();
+                const dataName = el.getAttribute('data-pet-name');
+                return dataName ? dataName.replace(/-/g, ' ') : '';
             }, card);
 
+            // Защита от пустых карточек
+            if (!name || name === '') continue; 
             if (processedNames.has(name)) continue;
 
             processedNames.add(name);
@@ -86,15 +86,31 @@ async function main() {
             emptyScrolls = 0;
         }
 
-        // Умный скролл: прокручиваем до последней карточки
-        const currentCards = await page.$$('[data-pet-name]');
-        if (currentCards.length > 0) {
-            const lastCard = currentCards[currentCards.length - 1];
-            await lastCard.evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
-        } else {
-            await page.evaluate(() => window.scrollBy(0, window.innerHeight * 0.8));
-        }
+        // === УМНЫЙ СКРОЛЛ (как в консоли) ===
+        await page.evaluate(() => {
+            const cards = document.querySelectorAll('[data-pet-name]');
+            if (!cards.length) return;
+            
+            let scrollTarget = null;
+            let el = cards[0].parentElement;
+            
+            while (el && el !== document.body) {
+                const style = window.getComputedStyle(el);
+                if ((style.overflowY === 'auto' || style.overflowY === 'scroll') && el.scrollHeight > el.clientHeight) {
+                    scrollTarget = el;
+                    break;
+                }
+                el = el.parentElement;
+            }
 
+            if (scrollTarget) {
+                scrollTarget.scrollBy({ top: scrollTarget.clientHeight * 0.8, behavior: 'instant' });
+            } else {
+                window.scrollBy({ top: window.innerHeight * 0.8, behavior: 'instant' });
+            }
+        });
+
+        // Ждём подгрузки
         await wait(1000);
         
         const newCount = (await page.$$('[data-pet-name]')).length;
@@ -104,7 +120,6 @@ async function main() {
         lastCardCount = newCount;
     }
 
-    // Сохраняем результат
     fs.writeFileSync(OUTPUT_FILE, JSON.stringify(matrix, null, 2));
     console.log(`Data saved to ${OUTPUT_FILE}. Total pets: ${Object.keys(matrix).length}`);
     
@@ -112,7 +127,6 @@ async function main() {
 }
 
 // --- ВСПОМОГАТЕЛЬНЫЕ ФУНКЦИИ ---
-
 async function getValue(page, card) {
     return await page.evaluate(el => {
         const label = Array.from(el.querySelectorAll('span')).find(s => s.innerText.trim() === 'Value');
@@ -144,7 +158,6 @@ async function setToggle(page, card, label, want) {
 
 async function setState(page, card, st) {
     const before = await getValue(page, card);
-    
     await setToggle(page, card, 'Neon', st.n);
     await setToggle(page, card, 'Mega', st.m);
     await setToggle(page, card, 'Fly', st.f);
@@ -160,5 +173,5 @@ async function setState(page, card, st) {
 
 main().catch(err => {
     console.error('Error running scraper:', err);
-    process.exit(1); // Важно для GitHub Actions, чтобы шаг упал с ошибкой
+    process.exit(1);
 });
