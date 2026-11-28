@@ -14,16 +14,7 @@ const PAGES = [
   { name: 'gifts', url: 'https://amvgg.com/values/gifts' },
 ];
 
-const CONFIG = {
-  headless: process.env.HEADLESS === 'false' ? false : 'new',
-  outputFile: path.join(__dirname, 'matrix.js'),
-  scrollDelayMs: 500,
-  toggleDelayMs: 40,
-  recalcDelayMs: 30,
-  valueTimeoutMs: 400,
-  maxEmptyScrolls: 3,
-  viewport: { width: 1440, height: 900 },
-};
+const OUTPUT_FILE = path.join(__dirname, 'matrix.js');
 
 // Итоговый порядок индексов в массиве:
 // [FR, F, R, NoPot, NFR, NF, NR, N, MFR, MF, MR, M]
@@ -44,94 +35,92 @@ const STATES = [
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function parseCard(page, petAttrName, states, cfg) {
-  return page.evaluate(
-    async ({ petAttrName, states, cfg }) => {
-      const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+async function parseCard(page, petAttrName) {
+  return page.evaluate(async ({ petAttrName, states }) => {
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
-      const card = document.querySelector(
-        `[data-pet-name="${CSS.escape(petAttrName)}"]`
-      );
-      if (!card) return null;
+    const card = document.querySelector(
+      `[data-pet-name="${CSS.escape(petAttrName)}"]`
+    );
+    if (!card) return null;
 
+    const rect = card.getBoundingClientRect();
+    if (rect.top < 0 || rect.bottom > window.innerHeight) {
       card.scrollIntoView({ block: 'center', behavior: 'instant' });
+    }
 
-      const h2 = card.querySelector('h2');
-      const name = h2
-        ? h2.innerText.trim()
-        : petAttrName.replace(/-/g, ' ');
+    const h2 = card.querySelector('h2');
+    const name = h2 ? h2.innerText.trim() : petAttrName.replace(/-/g, ' ');
 
-      const getValue = () => {
-        const label = Array.from(card.querySelectorAll('span')).find(
-          (s) => s.innerText.trim() === 'Value'
-        );
-        if (label && label.nextElementSibling) {
-          const num = parseFloat(
-            label.nextElementSibling.innerText.replace(',', '.').trim()
-          );
-          return Number.isNaN(num) ? 0 : num;
-        }
-        return 0;
-      };
-
-      const isActive = (toggleLabel) => {
-        const btn = card.querySelector(
-          `button[aria-label="Toggle ${toggleLabel}"]`
-        );
-        return btn ? !btn.className.includes('bg-white/5') : false;
-      };
-
-      const setToggle = async (toggleLabel, want) => {
-        const btn = card.querySelector(
-          `button[aria-label="Toggle ${toggleLabel}"]`
-        );
-        if (!btn) return;
-        if (isActive(toggleLabel) !== want) {
-          btn.click();
-          await wait(cfg.toggleDelayMs);
-        }
-      };
-
-      const waitForValueChange = async (oldValue, timeout) => {
-        const start = performance.now();
-        while (performance.now() - start < timeout) {
-          const current = getValue();
-          if (current !== oldValue) return current;
-          await wait(20);
-        }
-        return getValue();
-      };
-
-      const hasToggles = Boolean(
-        card.querySelector('button[aria-label^="Toggle "]')
+    const getValue = () => {
+      const label = Array.from(card.querySelectorAll('span')).find(
+        (s) => s.innerText.trim() === 'Value'
       );
-
-      if (!hasToggles) {
-        const baseVal = getValue();
-        return {
-          name,
-          values: [0, 0, 0, baseVal, 0, 0, 0, 0, 0, 0, 0, 0],
-        };
+      if (label && label.nextElementSibling) {
+        const num = parseFloat(
+          label.nextElementSibling.innerText.replace(',', '.').trim()
+        );
+        return Number.isNaN(num) ? 0 : num;
       }
+      return 0;
+    };
 
-      const values = Array(12).fill(0);
+    const isActive = (toggleLabel) => {
+      const btn = card.querySelector(
+        `button[aria-label="Toggle ${toggleLabel}"]`
+      );
+      return btn ? !btn.className.includes('bg-white/5') : false;
+    };
 
-      for (const st of states) {
-        const before = getValue();
-        await setToggle('Neon', st.n);
-        await setToggle('Mega', st.m);
-        await setToggle('Fly', st.f);
-        await setToggle('Ride', st.r);
-
-        await wait(cfg.recalcDelayMs);
-        await waitForValueChange(before, cfg.valueTimeoutMs);
-        values[st.idx] = getValue();
+    const setToggle = async (toggleLabel, want) => {
+      const btn = card.querySelector(
+        `button[aria-label="Toggle ${toggleLabel}"]`
+      );
+      if (!btn) return;
+      if (isActive(toggleLabel) !== want) {
+        btn.click();
+        await wait(15);
       }
+    };
 
-      return { name, values };
-    },
-    { petAttrName, states, cfg }
-  );
+    const waitForValueChange = async (oldValue, timeout = 140) => {
+      const start = performance.now();
+      while (performance.now() - start < timeout) {
+        const current = getValue();
+        if (current !== oldValue) return current;
+        await wait(10);
+      }
+      return getValue();
+    };
+
+    const hasToggles = Boolean(
+      card.querySelector('button[aria-label^="Toggle "]')
+    );
+
+    if (!hasToggles) {
+      const baseVal = getValue();
+      return {
+        name,
+        values: [0, 0, 0, baseVal, 0, 0, 0, 0, 0, 0, 0, 0],
+      };
+    }
+
+    const values = Array(12).fill(0);
+
+    for (const st of states) {
+      const before = getValue();
+      await setToggle('Neon', st.n);
+      await setToggle('Mega', st.m);
+      await setToggle('Fly', st.f);
+      await setToggle('Ride', st.r);
+
+      await wait(10);
+      await waitForValueChange(before, 140);
+      values[st.idx] = getValue();
+    }
+
+    return { name, values };
+  }, { petAttrName, states: STATES });
 }
 
 async function scrollList(page) {
@@ -154,19 +143,19 @@ async function scrollList(page) {
 
     if (scrollTarget) {
       scrollTarget.scrollBy({
-        top: scrollTarget.clientHeight * 0.8,
+        top: scrollTarget.clientHeight * 1.1,
         behavior: 'instant',
       });
     } else {
       window.scrollBy({
-        top: window.innerHeight * 0.8,
+        top: window.innerHeight * 1.1,
         behavior: 'instant',
       });
     }
   });
 }
 
-async function scrapePage(page, pageCfg, matrix, processed, cfg) {
+async function scrapePage(page, pageCfg, matrix, processed) {
   console.log(`\n[${pageCfg.name}] Открываю ${pageCfg.url}`);
   await page.goto(pageCfg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForSelector('[data-pet-name]', { timeout: 20000 }).catch(() => {});
@@ -189,7 +178,7 @@ async function scrapePage(page, pageCfg, matrix, processed, cfg) {
       processed.add(attrName);
       foundNew = true;
 
-      const item = await parseCard(page, attrName, STATES, cfg);
+      const item = await parseCard(page, attrName);
       if (item) {
         matrix[item.name] = item.values;
         parsedInSection++;
@@ -199,7 +188,7 @@ async function scrapePage(page, pageCfg, matrix, processed, cfg) {
 
     if (!foundNew) {
       emptyScrolls++;
-      if (emptyScrolls >= cfg.maxEmptyScrolls) {
+      if (emptyScrolls >= 3) {
         console.log(`[${pageCfg.name}] Новых карточек больше нет.`);
         break;
       }
@@ -208,7 +197,7 @@ async function scrapePage(page, pageCfg, matrix, processed, cfg) {
     }
 
     await scrollList(page);
-    await sleep(cfg.scrollDelayMs);
+    await sleep(220);
   }
 
   console.log(`[${pageCfg.name}] Обработано карточек: ${parsedInSection}`);
@@ -223,24 +212,33 @@ function saveMatrix(filePath, matrix) {
 }
 
 async function main() {
+  const startedAt = Date.now();
   const browser = await puppeteer.launch({
-    headless: CONFIG.headless,
-    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
+    headless: 'new',
+    args: [
+      '--no-sandbox',
+      '--disable-setuid-sandbox',
+      '--disable-dev-shm-usage',
+      '--blink-settings=imagesEnabled=false',
+    ],
   });
 
   try {
     const page = await browser.newPage();
-    await page.setViewport(CONFIG.viewport);
+    await page.setViewport({ width: 1440, height: 900 });
 
     const matrix = {};
     const processed = new Set();
 
     for (const pageCfg of PAGES) {
-      await scrapePage(page, pageCfg, matrix, processed, CONFIG);
+      await scrapePage(page, pageCfg, matrix, processed);
     }
 
-    saveMatrix(CONFIG.outputFile, matrix);
-    console.log(`\nГотово! Всего записей в ${path.basename(CONFIG.outputFile)}: ${Object.keys(matrix).length}`);
+    saveMatrix(OUTPUT_FILE, matrix);
+    const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(1);
+    console.log(
+      `\nГотово за ${elapsedSec}с! Всего записей в ${path.basename(OUTPUT_FILE)}: ${Object.keys(matrix).length}`
+    );
   } finally {
     await browser.close();
   }
