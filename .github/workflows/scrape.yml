@@ -2,9 +2,9 @@ name: AMVGG Daily Parser
 
 on:
   schedule:
-    # Запуск каждый день в 03:00 UTC (06:00 по Москве)
-    - cron: '0 3 * * *'
-  workflow_dispatch:
+    # Запуск каждый час (в 00 минут каждого часа)
+    - cron: '0 * * * *'
+  workflow_dispatch: # Позволяет запускать вручную кнопкой
 
 permissions:
   contents: write # Важно! Даёт боту право пушить файлы в репозиторий
@@ -19,11 +19,11 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
-          cache: 'npm'
+          node-version: '24'
+          # Убрали cache: 'npm', чтобы не требовался package-lock.json
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install # Заменили npm ci на npm install
 
       - name: Install Chrome for Puppeteer
         run: npx puppeteer browsers install chrome
