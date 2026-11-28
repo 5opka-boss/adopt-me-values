@@ -15,8 +15,8 @@ const PAGES = [
 ];
 
 const OUTPUT_FILE = 'matrix.js';
+const CARD_SELECTOR = 'div[class*="w-[400px]"]'; // Универсальный класс для всех карточек
 
-// Порядок состояний для петов (для предметов просто будет базовое значение)
 const STATES = [
     { f: true,  r: true,  n: false, m: false, idx: 0 },
     { f: false, r: true,  n: false, m: false, idx: 2 },
@@ -55,7 +55,7 @@ async function main() {
         try {
             await page.goto(pageInfo.url, { waitUntil: 'networkidle2', timeout: 60000 });
 
-            // Переключение валюты на Ride Pot
+            // Переключение валюты на Ride Pot (глобально для страницы)
             await page.evaluate(() => {
                 const buttons = Array.from(document.querySelectorAll('button'));
                 const rideBtn = buttons.find(b => b.textContent.trim() === 'Ride Pot');
@@ -65,15 +65,15 @@ async function main() {
             });
             await wait(1000);
 
-            // Универсальный селектор: ищем и петов, и предметы
-            await page.waitForSelector('[data-pet-name], [data-item-name]', { timeout: 30000 });
+            // Ждем появления карточек
+            await page.waitForSelector(CARD_SELECTOR, { timeout: 30000 });
             
             let emptyScrolls = 0;
             let lastCardCount = 0;
             const processedNames = new Set();
 
             while (true) {
-                const cards = await page.$$('[data-pet-name], [data-item-name]');
+                const cards = await page.$$(CARD_SELECTOR);
                 let newFound = false;
 
                 for (let i = 0; i < cards.length; i++) {
@@ -81,8 +81,7 @@ async function main() {
                     const name = await page.evaluate(el => {
                         const h2 = el.querySelector('h2');
                         if (h2) return h2.innerText.trim();
-                        const dataName = el.getAttribute('data-pet-name') || el.getAttribute('data-item-name');
-                        return dataName ? dataName.replace(/-/g, ' ') : '';
+                        return '';
                     }, card);
 
                     if (!name || processedNames.has(name)) continue;
@@ -91,7 +90,7 @@ async function main() {
                     newFound = true;
                     console.log(`[${elapsed()}] ▶ ${name}`);
 
-                    // Определяем, есть ли кнопки переключения (для петов)
+                    // Проверяем, есть ли кнопки переключения (только у петов)
                     const hasToggles = await page.evaluate(el => {
                         return el.querySelector('button[aria-label="Toggle Fly"]') !== null;
                     }, card);
@@ -99,7 +98,7 @@ async function main() {
                     let values = Array(12).fill(0);
 
                     if (hasToggles) {
-                        // Логика для петов (переключение состояний)
+                        // Логика для петов (переключение 12 состояний)
                         for (let s = 0; s < STATES.length; s++) {
                             const st = STATES[s];
                             await setState(page, card, st);
@@ -124,8 +123,8 @@ async function main() {
                 }
 
                 // Скролл
-                await page.evaluate(() => {
-                    const cards = document.querySelectorAll('[data-pet-name], [data-item-name]');
+                await page.evaluate((sel) => {
+                    const cards = document.querySelectorAll(sel);
                     if (!cards.length) return;
                     let scrollTarget = null;
                     let el = cards[0].parentElement;
@@ -142,10 +141,11 @@ async function main() {
                     } else {
                         window.scrollBy({ top: window.innerHeight * 0.8, behavior: 'instant' });
                     }
-                });
+                }, CARD_SELECTOR);
+                
                 await wait(1000);
 
-                const newCount = (await page.$$('[data-pet-name], [data-item-name]')).length;
+                const newCount = (await page.$$(CARD_SELECTOR)).length;
                 if (newCount > lastCardCount) emptyScrolls = 0;
                 lastCardCount = newCount;
             }
