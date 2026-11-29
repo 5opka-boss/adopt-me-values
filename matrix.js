@@ -854,7 +854,7 @@ window.amvggMatrix = {
   "Buzzing Honeypot Hat": [0, 0, 0, 100.1, 0, 0, 0, 0, 0, 0, 0, 0],
   "Strawberry Plushie Rider": [0, 0, 0, 85.8, 0, 0, 0, 0, 0, 0, 0, 0],
   "Queen Bee Slippers": [0, 0, 0, 64.35, 0, 0, 0, 0, 0, 0, 0, 0],
-  "Rainbow Maker": [0, 0, 0, 58.63, 0, 0, 0, 0, 0, 0, 0, 0],
+  "Rainbow Maker": [0, 0, 0, 57.92, 0, 0, 0, 0, 0, 0, 0, 0],
   "Giraffe Backpack": [0, 0, 0, 54.34, 0, 0, 0, 0, 0, 0, 0, 0],
   "Hive Backpack": [0, 0, 0, 48.62, 0, 0, 0, 0, 0, 0, 0, 0],
   "Giraffe Hat": [0, 0, 0, 35.03, 0, 0, 0, 0, 0, 0, 0, 0],
