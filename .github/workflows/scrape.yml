@@ -20,21 +20,23 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Fetch petwear RSC payload to AMVGG_ALL_PETWEAR.txt
-        run: node fetch-petwear.js
       - name: Fetch pets RSC payload to AMVGG_ALL_PETS.txt
         run: node fetch-pets.js
 
-      - name: Compute matrix and history from chunk + AMVGG_ALL_PETS.txt
+      - name: Fetch petwear RSC payload to AMVGG_ALL_PETWEAR.txt
+        run: node fetch-petwear.js
+
+      - name: Compute matrix, meta and history
         run: node scraper.js
 
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add matrix.js history.jsonl
+          git add matrix.js meta.js history.jsonl
           [ -f AMVGG_ALL_PETS.txt ] && git add AMVGG_ALL_PETS.txt
           [ -f meta.js ] && git add meta.js
+          [ -f AMVGG_ALL_PETWEAR.txt ] && git add AMVGG_ALL_PETWEAR.txt
           git diff --cached --quiet && exit 0
-          git commit -m "chore: update AMVGG pets, matrix and history [auto]"
+          git commit -m "chore: update AMVGG pets, petwear, matrix and history [auto]"
           git push
