@@ -1,8 +1,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
-const ENTRY_PAGE_URL = 'https://amvgg.com/values/petwear';
-const OUTPUT_FILE = path.resolve('AMVGG_ALL_PETWEAR.txt');
+const SECTIONS = ['petwear', 'gifts', 'toys', 'vehicles', 'food', 'strollers', 'eggs'];
+const OUTPUT_FILE = path.resolve('AMVGG_ALL_OTHER_ITEMS.txt');
 
 const HEADERS = {
   'User-Agent':
@@ -31,64 +31,59 @@ function extractFlightPayload(html) {
   return parts.join('\n');
 }
 
-function extractPetwearItems(text) {
+function extractSectionItems(text, section) {
   const items = [];
   const seen = new Set();
-
-  // Ищем массив "items":[ ... ] с объектами одежды
   const marker = '"items":[';
   let pos = 0;
 
   while ((pos = text.indexOf(marker, pos)) !== -1) {
-    const arrStart = pos + marker.length - 1;
+    const start = pos + marker.length - 1;
     let depth = 0;
-    let inString = false;
-    let escaped = false;
-    let arrEnd = -1;
+    let inStr = false;
+    let esc = false;
+    let end = -1;
 
-    for (let i = arrStart; i < text.length; i++) {
+    for (let i = start; i < text.length; i++) {
       const ch = text[i];
-      if (escaped) {
-        escaped = false;
+      if (esc) {
+        esc = false;
         continue;
       }
-      if (ch === '\\' && inString) {
-        escaped = true;
+      if (ch === '\\' && inStr) {
+        esc = true;
         continue;
       }
       if (ch === '"') {
-        inString = !inString;
+        inStr = !inStr;
         continue;
       }
-      if (!inString) {
+      if (!inStr) {
         if (ch === '[') depth++;
-        else if (ch === ']') {
-          depth--;
-          if (depth === 0) {
-            arrEnd = i + 1;
-            break;
-          }
+        else if (ch === ']' && --depth === 0) {
+          end = i + 1;
+          break;
         }
       }
     }
 
-    if (arrEnd > arrStart) {
-      const slice = text.slice(arrStart, arrEnd);
+    if (end > start) {
       try {
-        const parsed = JSON.parse(slice);
+        const parsed = JSON.parse(text.slice(start, end));
         if (Array.isArray(parsed)) {
           for (const el of parsed) {
             if (el && typeof el === 'object' && el.name && 'value' in el) {
-              const key = el.id ? String(el.id) : String(el.name);
+              const idPart = el.id ? String(el.id) : String(el.name);
+              const key = `${section}:${idPart}`;
               if (!seen.has(key)) {
                 seen.add(key);
-                items.push(el);
+                items.push({ section, ...el });
               }
             }
           }
         }
       } catch {
-        // Если внутри массива встретились RSC-ссылки вроде "$L...", пропускаем этот срез
+        // Пропускаем срезы со ссылками RSC вроде "$L..."
       }
     }
 
@@ -98,26 +93,39 @@ function extractPetwearItems(text) {
   return items;
 }
 
-async function main() {
-  const res = await fetch(ENTRY_PAGE_URL, { headers: HEADERS });
+async function fetchOneSection(section) {
+  const url = `https://amvgg.com/values/${section}`;
+  const res = await fetch(url, { headers: HEADERS });
   if (!res.ok) {
-    throw new Error(`Не удалось открыть ${ENTRY_PAGE_URL}: HTTP ${res.status}`);
+    throw new Error(`Не удалось открыть ${url}: HTTP ${res.status}`);
   }
 
   const html = await res.text();
   const payload = extractFlightPayload(html);
-  const petwear = extractPetwearItems(payload);
+  const items = extractSectionItems(payload, section);
 
-  if (!petwear.length) {
-    throw new Error('Не удалось найти items для petwear в RSC payload');
+  if (!items.length) {
+    throw new Error(`Не найдены items для раздела "${section}" в RSC payload`);
   }
 
-  const lines = petwear.map((item) => JSON.stringify(item)).join('\n') + '\n';
+  console.log(`[${section}] найдено ${items.length} шт.`);
+  return items;
+}
+
+async function main() {
+  const allItems = [];
+
+  for (const section of SECTIONS) {
+    const items = await fetchOneSection(section);
+    allItems.push(...items);
+  }
+
+  const lines = allItems.map((item) => JSON.stringify(item)).join('\n') + '\n';
   await fs.writeFile(OUTPUT_FILE, lines, 'utf8');
-  console.log(`Сохранено вещей в ${path.basename(OUTPUT_FILE)}: ${petwear.length}`);
+  console.log(`Сохранено всего предметов в ${path.basename(OUTPUT_FILE)}: ${allItems.length}`);
 }
 
 main().catch((err) => {
-  console.error('Ошибка fetch-petwear:', err);
+  console.error('Ошибка fetch-other-items:', err);
   process.exit(1);
 });
