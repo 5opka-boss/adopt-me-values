@@ -1,29 +1,30 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import vm from 'node:vm';
 
 const BASE_URL = 'https://amvgg.com';
 const ENTRY_PAGE_URL = `${BASE_URL}/values/pets`;
-const CHUNK_PATH_REGEX = /\/_next\/static\/chunks\/app\/values\/pets\/page-[a-zA-Z0-9_-]+\.js/;
+const CHUNK_REGEX = /\/_next\/static\/chunks\/app\/values\/pets\/page-[a-zA-Z0-9_-]+\.js/;
 
+const PETS_FILE = path.resolve('AMVGG_ALL_PETS.txt');
 const MATRIX_FILE = path.resolve('matrix.js');
 const HISTORY_FILE = path.resolve('history.jsonl');
 
-const MULTIPLIER = 143;
-const HISTORY_INTERVAL_MS = 6 * 60 * 60 * 1000; // раз в 6 часов
+const HISTORY_INTERVAL_MS = 6 * 60 * 60 * 1000;
+const DISPLAY_MODE = 'ridePotion'; // 'baseless' | 'frostDragon' | 'ridePotion'
 
-// Подставь сюда коэффициенты по категориям из коэффициенты.txt (если для категории не задан — берётся 1)
-const CATEGORY_COEFFICIENTS = {
-  13: 1,
-  // 68: 1,
-};
-
-// Порядок слотов:
-// [0: FR, 1: F, 2: R, 3: NoPot, 4: NFR, 5: NF, 6: NR, 7: NNoPot, 8: MFR, 9: MF, 10: MR, 11: MNoPot]
-const SLOT_KEYS = [
-  'FR', 'F', 'R', 'NoPot',
-  'NFR', 'NF', 'NR', 'NNoPot',
-  'MFR', 'MF', 'MR', 'MNoPot',
+// [0: fr, 1: f, 2: r, 3: nopot, 4: nfr, 5: nf, 6: nr, 7: nnopot, 8: mfr, 9: mf, 10: mr, 11: mnopot]
+const SLOT_ORDER = [
+  'fr', 'f', 'r', 'nopot',
+  'nfr', 'nf', 'nr', 'nnopot',
+  'mfr', 'mf', 'mr', 'mnopot',
 ];
+
+const DEFAULT_COEFFS = {
+  NP: 1, R: 1, F: 1,
+  NNP: 1, NR: 1, NF: 1,
+  MNP: 1, MR: 1, MF: 1,
+};
 
 const HEADERS = {
   'User-Agent':
@@ -33,119 +34,131 @@ const HEADERS = {
 
 function toNum(val) {
   if (val === null || val === undefined || val === '') return null;
-  const num = Number(String(val).replace(',', '.').trim());
-  return Number.isFinite(num) ? num : null;
+  const n = Number(String(val).replace(',', '.').trim());
+  return Number.isFinite(n) ? n : null;
 }
 
-function scaleVal(raw, factor = 1) {
-  const num = toNum(raw);
-  if (num === null || num === 0) return 0;
-  return Number((num * factor).toFixed(2));
+function roundDecimal(num, decimals) {
+  if (!Number.isFinite(num)) return 0;
+  const factor = 10 ** decimals;
+  return Math.round((num + Number.EPSILON) * factor) / factor;
 }
 
-async function findPetsChunkUrl() {
+function applyRoundingModule36(val, { kind = 'base', regularValue = null } = {}) {
+  if (!Number.isFinite(val) || val === 0) return 0;
+
+  let precision = 4;
+  if (kind === 'base' && regularValue !== null && regularValue >= 0.0175) {
+    precision = 3;
+  } else if (kind === 'neon' || kind === 'mega') {
+    precision = 5;
+  }
+
+  if (Math.abs(val) < 0.001) {
+    precision = Math.max(precision, 5);
+  }
+
+  return roundDecimal(val, precision);
+}
+
+function applyDisplayMode(val, mode = DISPLAY_MODE) {
+  if (!Number.isFinite(val) || val === 0) return 0;
+
+  if (mode === 'baseless') {
+    return roundDecimal(val, 4);
+  }
+
+  if (mode === 'frostDragon') {
+    const scaled = val * (5 / 9);
+    const abs = Math.abs(scaled);
+    const decimals = abs >= 10 ? 2 : abs >= 1 ? 3 : 4;
+    return roundDecimal(scaled, decimals);
+  }
+
+  // ridePotion: value * 143, затем округление до ближайших 0.05
+  const pots = val * 143;
+  if (Math.abs(pots) < 0.05) {
+    return roundDecimal(pots, 3);
+  }
+  return roundDecimal(Math.round(pots / 0.05) * 0.05, 2);
+}
+
+async function fetchPageChunkUrl() {
   const res = await fetch(ENTRY_PAGE_URL, { headers: HEADERS });
   if (!res.ok) {
-    throw new Error(`Не удалось открыть ${ENTRY_PAGE_URL}: HTTP ${res.status}`);
+    throw new Error(`Не удалось загрузить ${ENTRY_PAGE_URL}: HTTP ${res.status}`);
   }
   const html = await res.text();
-  const match = html.match(CHUNK_PATH_REGEX);
+  const match = html.match(CHUNK_REGEX);
   if (!match) {
-    throw new Error('Не найден путь /_next/static/chunks/app/values/pets/page-...js на странице');
+    throw new Error('Не найден скрипт /_next/static/chunks/app/values/pets/page-*.js');
   }
   return new URL(match[0], BASE_URL).toString();
 }
 
 /**
- * Извлекает объекты айтемов/питомцев из JS-чанка Next.js.
- * Ищет JSON-подобные объекты, содержащие name и поля значений.
+ * Извлекает таблицу коэффициентов из module 134 скачанного Webpack/Turbopack JS-чанка.
+ * Нормализует ключи к { NP, R, F, NNP, NR, NF, MNP, MR, MF }.
  */
-function extractItemsFromChunk(jsCode) {
-  const results = [];
-  const seenIds = new Set();
+function extractCoefficientsFromChunk(jsCode) {
+  const table = {};
 
-  // Ищем объекты, в которых есть "name" и "regularValue"
-  let idx = 0;
-  while ((idx = jsCode.indexOf('"regularValue"', idx)) !== -1) {
-    // Ищем начало объекта '{' левее "regularValue"
-    let start = idx;
-    let depth = 0;
-    while (start > 0) {
-      const ch = jsCode[start];
-      if (ch === '}') depth++;
-      else if (ch === '{') {
-        if (depth === 0) break;
-        depth--;
-      }
-      start--;
+  // Ищем блок module 134 (в минифицированном или читаемом виде)
+  const modMarkers = ['134:', '"134"', 'module 134', '134,'];
+  let searchStart = 0;
+  for (const marker of modMarkers) {
+    const idx = jsCode.indexOf(marker);
+    if (idx !== -1) {
+      searchStart = Math.max(0, idx - 200);
+      break;
     }
-
-    if (jsCode[start] === '{') {
-      // Ищем конец объекта '}' правее start с учётом строк и скобок
-      let end = start;
-      let braceDepth = 0;
-      let inString = false;
-      let escaped = false;
-
-      for (let i = start; i < jsCode.length; i++) {
-        const ch = jsCode[i];
-        if (escaped) {
-          escaped = false;
-          continue;
-        }
-        if (ch === '\\' && inString) {
-          escaped = true;
-          continue;
-        }
-        if (ch === '"') {
-          inString = !inString;
-          continue;
-        }
-        if (!inString) {
-          if (ch === '{') braceDepth++;
-          else if (ch === '}') {
-            braceDepth--;
-            if (braceDepth === 0) {
-              end = i + 1;
-              break;
-            }
-          }
-        }
-      }
-
-      if (end > start) {
-        const candidate = jsCode.slice(start, end);
-        try {
-          const obj = JSON.parse(candidate);
-          if (obj && typeof obj === 'object' && obj.name) {
-            const uniqueKey = obj.id ? String(obj.id) : String(obj.name);
-            if (!seenIds.has(uniqueKey)) {
-              seenIds.add(uniqueKey);
-              results.push(obj);
-            }
-          }
-        } catch {
-          // Если внутри объекта есть JS-выражения вместо чистого JSON — пропускаем
-        }
-      }
-    }
-
-    idx += '"regularValue"'.length;
   }
 
-  return results;
+  const scope = jsCode.slice(searchStart, searchStart + 120000);
+
+  // Пытаемся найти объекты вида { NP: ..., R: ..., F: ..., NNP: ..., NR: ..., NF: ..., MNP: ..., MR: ..., MF: ... }
+  // или их нижний регистр / эквиваленты
+  const objRegex = /\{[^{}]*(?:\bNP\b|\bnp\b)[^{}]*(?:\bNNP\b|\bnnp\b)[^{}]*(?:\bMNP\b|\bmnp\b)[^{}]*\}/g;
+  const matches = [...scope.matchAll(objRegex)];
+
+  for (const m of matches) {
+    const rawObjStr = m[0];
+    const matchIndex = m.index ?? 0;
+
+    // Пытаемся найти ключ категории перед объектом (например, 11: { ... } или "11": { ... })
+    const prefix = scope.slice(Math.max(0, matchIndex - 40), matchIndex);
+    const catMatch = prefix.match(/["']?(\d+)["']?\s*:\s*$/);
+    if (!catMatch) continue;
+
+    const catId = Number(catMatch[1]);
+    try {
+      const evaluated = vm.runInNewContext(`(${rawObjStr})`, Object.create(null), { timeout: 100 });
+      if (evaluated && typeof evaluated === 'object') {
+        const pick = (upper, lower) =>
+          toNum(evaluated[upper] ?? evaluated[lower]) ?? 1;
+
+        table[catId] = {
+          NP: pick('NP', 'np'),
+          R: pick('R', 'r'),
+          F: pick('F', 'f'),
+          NNP: pick('NNP', 'nnp'),
+          NR: pick('NR', 'nr'),
+          NF: pick('NF', 'nf'),
+          MNP: pick('MNP', 'mnp'),
+          MR: pick('MR', 'mr'),
+          MF: pick('MF', 'mf'),
+        };
+      }
+    } catch {
+      // Пропускаем фрагменты, которые не оцениваются как чистый объект
+    }
+  }
+
+  return table;
 }
 
-function buildItemEntry(item) {
-  const category = item.category ?? null;
-  const catCoeff =
-    category !== null && Object.prototype.hasOwnProperty.call(CATEGORY_COEFFICIENTS, category)
-      ? CATEGORY_COEFFICIENTS[category]
-      : 1;
-
-  const factor = MULTIPLIER * catCoeff;
-
-  // Базовые значения
+function computeVariants(item, coeffTable) {
+  const category = toNum(item.category);
   const reg = toNum(item.regularValue);
   const npReg = toNum(item.npRegularValue);
   const rVal = toNum(item.rValue);
@@ -161,68 +174,178 @@ function buildItemEntry(item) {
   const mrVal = toNum(item.mrValue);
   const mfVal = toNum(item.mfValue);
 
-  // Для category === 13 используем прямые поля, если они заданы;
-  // для остальных категорий — опираемся на доступные значения и множитель.
-  const frRaw = item.frValue ?? reg ?? fVal ?? rVal ?? npReg ?? 0;
-  const fRaw = fVal ?? reg ?? npReg ?? 0;
-  const rRaw = rVal ?? reg ?? npReg ?? 0;
-  const noPotRaw = npReg ?? reg ?? 0;
+  let rawMap;
 
-  const nfrRaw = item.nfrValue ?? neon ?? nfVal ?? nrVal ?? npNeon ?? 0;
-  const nfRaw = nfVal ?? neon ?? npNeon ?? 0;
-  const nrRaw = nrVal ?? neon ?? npNeon ?? 0;
-  const nNoPotRaw = npNeon ?? neon ?? 0;
+  if (category === 13) {
+    rawMap = {
+      fr: reg ?? fVal ?? rVal ?? npReg ?? 0,
+      f: fVal ?? reg ?? npReg ?? 0,
+      r: rVal ?? reg ?? npReg ?? 0,
+      nopot: npReg ?? reg ?? 0,
 
-  const mfrRaw = item.mfrValue ?? mega ?? mfVal ?? mrVal ?? npMega ?? 0;
-  const mfRaw = mfVal ?? mega ?? npMega ?? 0;
-  const mrRaw = mrVal ?? mega ?? npMega ?? 0;
-  const mNoPotRaw = npMega ?? mega ?? 0;
+      nfr: neon ?? nfVal ?? nrVal ?? npNeon ?? 0,
+      nf: nfVal ?? neon ?? npNeon ?? 0,
+      nr: nrVal ?? neon ?? npNeon ?? 0,
+      nnopot: npNeon ?? neon ?? 0,
 
-  const values = [
-    scaleVal(frRaw, factor),     // 0: FR
-    scaleVal(fRaw, factor),      // 1: F
-    scaleVal(rRaw, factor),      // 2: R
-    scaleVal(noPotRaw, factor),  // 3: NoPot
-    scaleVal(nfrRaw, factor),    // 4: NFR
-    scaleVal(nfRaw, factor),     // 5: NF
-    scaleVal(nrRaw, factor),     // 6: NR
-    scaleVal(nNoPotRaw, factor), // 7: NNoPot
-    scaleVal(mfrRaw, factor),    // 8: MFR
-    scaleVal(mfRaw, factor),     // 9: MF
-    scaleVal(mrRaw, factor),     // 10: MR
-    scaleVal(mNoPotRaw, factor), // 11: MNoPot
-  ];
+      mfr: mega ?? mfVal ?? mrVal ?? npMega ?? 0,
+      mf: mfVal ?? mega ?? npMega ?? 0,
+      mr: mrVal ?? mega ?? npMega ?? 0,
+      mnopot: npMega ?? mega ?? 0,
+    };
+  } else {
+    const coeffs = {
+      ...DEFAULT_COEFFS,
+      ...(category !== null && coeffTable[category] ? coeffTable[category] : {}),
+    };
 
-  const demand = {
-    FR: item.regularDemand ?? item.npRegularDemand ?? null,
-    F: item.fDemand ?? item.regularDemand ?? null,
-    R: item.rDemand ?? item.regularDemand ?? null,
-    NoPot: item.npRegularDemand ?? item.regularDemand ?? null,
-    NFR: item.neonDemand ?? item.npNeonDemand ?? null,
-    NF: item.nfDemand ?? item.neonDemand ?? null,
-    NR: item.nrDemand ?? item.neonDemand ?? null,
-    NNoPot: item.npNeonDemand ?? item.neonDemand ?? null,
-    MFR: item.megaDemand ?? item.npMegaDemand ?? null,
-    MF: item.mfDemand ?? item.megaDemand ?? null,
-    MR: item.mrDemand ?? item.megaDemand ?? null,
-    MNoPot: item.npMegaDemand ?? item.megaDemand ?? null,
-  };
+    let np = reg !== null ? reg * coeffs.NP : 0;
+    let r = reg !== null ? reg * coeffs.R : 0;
+    let f = reg !== null ? reg * coeffs.F : 0;
+
+    if (category === 11 && reg !== null && reg > 0.08) {
+      np = roundDecimal(reg * 0.95, 3);
+      r = roundDecimal(reg * 0.975, 3);
+      f = roundDecimal(reg * 0.975, 3);
+    } else {
+      np = applyRoundingModule36(np, { kind: 'base', regularValue: reg });
+      r = applyRoundingModule36(r, { kind: 'base', regularValue: reg });
+      f = applyRoundingModule36(f, { kind: 'base', regularValue: reg });
+    }
+
+    let nnp = neon !== null ? applyRoundingModule36(neon * coeffs.NNP, { kind: 'neon' }) : 0;
+    let nr = neon !== null ? applyRoundingModule36(neon * coeffs.NR, { kind: 'neon' }) : 0;
+    let nf = neon !== null ? applyRoundingModule36(neon * coeffs.NF, { kind: 'neon' }) : 0;
+
+    if (neon !== null && neon > 0.2) {
+      nr = applyRoundingModule36(neon, { kind: 'neon' });
+      nf = applyRoundingModule36(neon, { kind: 'neon' });
+    }
+
+    let mnp = mega !== null ? applyRoundingModule36(mega * coeffs.MNP, { kind: 'mega' }) : 0;
+    let mr = mega !== null ? applyRoundingModule36(mega * coeffs.MR, { kind: 'mega' }) : 0;
+    let mf = mega !== null ? applyRoundingModule36(mega * coeffs.MF, { kind: 'mega' }) : 0;
+
+    if (mega !== null && mega > 0.9) {
+      mr = applyRoundingModule36(mega, { kind: 'mega' });
+      mf = applyRoundingModule36(mega, { kind: 'mega' });
+    }
+
+    rawMap = {
+      fr: reg !== null ? applyRoundingModule36(reg, { kind: 'base', regularValue: reg }) : 0,
+      f,
+      r,
+      nopot: np,
+
+      nfr: neon !== null ? applyRoundingModule36(neon, { kind: 'neon' }) : 0,
+      nf,
+      nr,
+      nnopot: nnp,
+
+      mfr: mega !== null ? applyRoundingModule36(mega, { kind: 'mega' }) : 0,
+      mf,
+      mr,
+      mnopot: mnp,
+    };
+  }
+
+  return SLOT_ORDER.map((slot) => applyDisplayMode(rawMap[slot] ?? 0, DISPLAY_MODE));
+}
+
+function buildDemand(item) {
+  const category = toNum(item.category);
+
+  if (category === 13) {
+    return {
+      fr: item.regularDemand ?? null,
+      f: item.fDemand ?? item.regularDemand ?? null,
+      r: item.rDemand ?? item.regularDemand ?? null,
+      nopot: item.npRegularDemand ?? item.regularDemand ?? null,
+      nfr: item.neonDemand ?? null,
+      nf: item.nfDemand ?? item.neonDemand ?? null,
+      nr: item.nrDemand ?? item.neonDemand ?? null,
+      nnopot: item.npNeonDemand ?? item.neonDemand ?? null,
+      mfr: item.megaDemand ?? null,
+      mf: item.mfDemand ?? item.megaDemand ?? null,
+      mr: item.mrDemand ?? item.megaDemand ?? null,
+      mnopot: item.npMegaDemand ?? item.megaDemand ?? null,
+    };
+  }
+
+  const baseDemand = item.regularDemand ?? item.npRegularDemand ?? null;
+  const neonDemand = item.neonDemand ?? item.npNeonDemand ?? baseDemand;
+  const megaDemand = item.megaDemand ?? item.npMegaDemand ?? baseDemand;
 
   return {
-    name: String(item.name).trim(),
-    category,
-    values,
-    demand,
+    fr: baseDemand,
+    f: baseDemand,
+    r: baseDemand,
+    nopot: baseDemand,
+    nfr: neonDemand,
+    nf: neonDemand,
+    nr: neonDemand,
+    nnopot: neonDemand,
+    mfr: megaDemand,
+    mf: megaDemand,
+    mr: megaDemand,
+    mnopot: megaDemand,
   };
 }
 
-function formatMatrixJs(matrixObj) {
-  const entries = Object.entries(matrixObj).map(([name, entry]) => {
-    const valsStr = entry.values.join(', ');
-    const demStr = JSON.stringify(entry.demand);
-    return `  ${JSON.stringify(name)}: { values: [${valsStr}], demand: ${demStr} }`;
-  });
-  return `window.amvggMatrix = {\n${entries.join(',\n')}\n};\n`;
+function cleanDate(val) {
+  if (!val) return null;
+  return String(val).replace(/^\$D/, '');
+}
+
+async function loadPetsFromFile() {
+  const raw = await fs.readFile(PETS_FILE, 'utf8');
+  const trimmed = raw.trim();
+  if (!trimmed) return [];
+
+  if (trimmed.startsWith('[')) {
+    const arr = JSON.parse(trimmed);
+    return Array.isArray(arr) ? arr : [];
+  }
+
+  return trimmed
+    .split('\n')
+    .map((line) => line.trim())
+    .filter(Boolean)
+    .map((line) => JSON.parse(line));
+}
+
+function formatMatrixJs(entries) {
+  const lines = [];
+  const meta = {};
+
+  for (const [name, row] of Object.entries(entries)) {
+    const dSummary = [
+      `base:${row.demand.fr ?? '-'}`,
+      `neon:${row.demand.nfr ?? '-'}`,
+      `mega:${row.demand.mfr ?? '-'}`,
+    ].join('/');
+
+    const extra = [
+      `demand(${dSummary})`,
+      row.category !== null ? `cat:${row.category}` : null,
+      row.origin ? `origin:${row.origin}` : null,
+      row.lastUpdatedAt ? `upd:${row.lastUpdatedAt}` : null,
+    ].filter(Boolean);
+
+    lines.push(`  ${JSON.stringify(name)}: [${row.values.join(', ')}], // ${extra.join(' | ')}`);
+    meta[name] = {
+      demand: row.demand,
+      category: row.category,
+      origin: row.origin,
+      lastUpdatedAt: row.lastUpdatedAt,
+    };
+  }
+
+  return [
+    `window.amvggMatrix = {\n${lines.join('\n')}\n};`,
+    `window.amvggMeta = ${JSON.stringify(meta, null, 2)};`,
+    '',
+  ].join('\n');
 }
 
 async function readLastHistoryEntry() {
@@ -238,7 +361,7 @@ async function readLastHistoryEntry() {
 }
 
 async function main() {
-  const chunkUrl = await findPetsChunkUrl();
+  const chunkUrl = await fetchPageChunkUrl();
   console.log(`Найден chunk: ${chunkUrl}`);
 
   const chunkRes = await fetch(chunkUrl, { headers: HEADERS });
@@ -246,39 +369,41 @@ async function main() {
     throw new Error(`Не удалось скачать chunk: HTTP ${chunkRes.status}`);
   }
   const chunkCode = await chunkRes.text();
+  const coeffTable = extractCoefficientsFromChunk(chunkCode);
+  console.log(`Извлечено категорий коэффициентов из module 134: ${Object.keys(coeffTable).length}`);
 
-  const rawItems = extractItemsFromChunk(chunkCode);
-  if (!rawItems.length) {
-    throw new Error('В chunk не найдено ни одного объекта с данными');
+  const pets = await loadPetsFromFile();
+  if (!pets.length) {
+    throw new Error(`Файл ${path.basename(PETS_FILE)} пуст или не найден`);
   }
-  console.log(`Извлечено записей из chunk: ${rawItems.length}`);
 
-  const matrixObj = {};
+  const entries = {};
   const historyItems = {};
 
-  for (const item of rawItems) {
-    const parsed = buildItemEntry(item);
-    matrixObj[parsed.name] = {
-      values: parsed.values,
-      demand: parsed.demand,
-    };
-    historyItems[parsed.name] = {
-      v: parsed.values,
-      d: parsed.demand,
-    };
+  for (const item of pets) {
+    if (!item || !item.name) continue;
+    const name = String(item.name).trim();
+    const values = computeVariants(item, coeffTable);
+    const demand = buildDemand(item);
+    const category = toNum(item.category);
+    const origin = item.origin ?? null;
+    const lastUpdatedAt = cleanDate(item.lastUpdatedAt);
+
+    entries[name] = { values, demand, category, origin, lastUpdatedAt };
+    historyItems[name] = { v: values, d: demand };
   }
 
-  const nextMatrixContent = formatMatrixJs(matrixObj);
-  let prevMatrixContent = '';
+  const nextMatrix = formatMatrixJs(entries);
+  let prevMatrix = '';
   try {
-    prevMatrixContent = await fs.readFile(MATRIX_FILE, 'utf8');
+    prevMatrix = await fs.readFile(MATRIX_FILE, 'utf8');
   } catch (err) {
     if (err.code !== 'ENOENT') throw err;
   }
 
-  if (nextMatrixContent !== prevMatrixContent) {
-    await fs.writeFile(MATRIX_FILE, nextMatrixContent, 'utf8');
-    console.log('matrix.js обновлён.');
+  if (nextMatrix !== prevMatrix) {
+    await fs.writeFile(MATRIX_FILE, nextMatrix, 'utf8');
+    console.log(`matrix.js обновлён (${Object.keys(entries).length} записей).`);
   } else {
     console.log('matrix.js без изменений.');
   }
@@ -288,29 +413,24 @@ async function main() {
     lastHistory && typeof lastHistory.items === 'object' ? lastHistory.items : null;
 
   const dataChanged = JSON.stringify(historyItems) !== JSON.stringify(prevHistoryItems);
-  const lastTsMs = lastHistory?.ts ? Date.parse(lastHistory.ts) : NaN;
-  const periodicDue =
-    !lastHistory ||
-    Number.isNaN(lastTsMs) ||
-    Date.now() - lastTsMs >= HISTORY_INTERVAL_MS;
+  const lastTs = lastHistory?.ts ? Date.parse(lastHistory.ts) : NaN;
+  const dueByTime = !lastHistory || Number.isNaN(lastTs) || Date.now() - lastTs >= HISTORY_INTERVAL_MS;
 
-  if (dataChanged || periodicDue) {
+  if (dataChanged || dueByTime) {
     const snapshot = {
       ts: new Date().toISOString(),
-      source: 'amvgg-chunk',
-      slots: SLOT_KEYS,
+      source: 'amvgg',
+      slots: SLOT_ORDER,
       items: historyItems,
     };
     await fs.appendFile(HISTORY_FILE, JSON.stringify(snapshot) + '\n', 'utf8');
-    console.log(
-      `Запись добавлена в history.jsonl (${dataChanged ? 'обнаружены изменения' : 'плановый снимок раз в 6ч'}).`
-    );
+    console.log('Добавлена запись в history.jsonl.');
   } else {
-    console.log('history.jsonl не обновлён: изменений нет и 6ч ещё не прошло.');
+    console.log('Запись в history.jsonl не требуется.');
   }
 }
 
 main().catch((err) => {
-  console.error('Ошибка:', err);
+  console.error('Ошибка scraper:', err);
   process.exit(1);
 });
