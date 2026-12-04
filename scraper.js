@@ -7,11 +7,12 @@ const ENTRY_PAGE_URL = `${BASE_URL}/values/pets`;
 const CHUNK_REGEX = /\/_next\/static\/chunks\/app\/values\/pets\/page-[a-zA-Z0-9_-]+\.js/;
 
 const PETS_FILE = path.resolve('AMVGG_ALL_PETS.txt');
+const PETWEAR_FILE = path.resolve('AMVGG_ALL_PETWEAR.txt');
 const MATRIX_FILE = path.resolve('matrix.js');
 const META_FILE = path.resolve('meta.js');
 const HISTORY_FILE = path.resolve('history.jsonl');
 
-const SAVE_META_FILE = true; // поставь false, если временно не нужно обновлять meta.js
+const SAVE_META_FILE = true;
 const HISTORY_INTERVAL_MS = 6 * 60 * 60 * 1000;
 const DISPLAY_MODE = 'ridePotion'; // 'baseless' | 'frostDragon' | 'ridePotion'
 
@@ -150,7 +151,7 @@ function extractCoefficientsFromChunk(jsCode) {
   return table;
 }
 
-function computeVariants(item, coeffTable) {
+function computePetVariants(item, coeffTable) {
   const category = toNum(item.category);
   const reg = toNum(item.regularValue);
   const npReg = toNum(item.npRegularValue);
@@ -245,7 +246,7 @@ function computeVariants(item, coeffTable) {
   return SLOT_ORDER.map((slot) => applyDisplayMode(rawMap[slot] ?? 0, DISPLAY_MODE));
 }
 
-function buildDemand(item) {
+function buildPetDemand(item) {
   const category = toNum(item.category);
 
   if (category === 13) {
@@ -285,37 +286,64 @@ function buildDemand(item) {
   };
 }
 
+function buildPetwearRow(item) {
+  const rawVal = toNum(item.value);
+  const rounded = rawVal !== null ? applyRoundingModule36(rawVal, { kind: 'base', regularValue: rawVal }) : 0;
+  const scaled = applyDisplayMode(rounded, DISPLAY_MODE);
+
+  // Для одежды кладём значение в слот nopot (индекс 3), остальные слоты — 0
+  const values = SLOT_ORDER.map((slot) => (slot === 'nopot' ? scaled : 0));
+  const d = item.demand ?? null;
+  const demand = Object.fromEntries(SLOT_ORDER.map((slot) => [slot, d]));
+
+  return {
+    values,
+    demand,
+    category: 'petwear',
+    origin: null,
+    lastUpdatedAt: cleanDate(item.lastUpdatedAt),
+  };
+}
+
 function cleanDate(val) {
   if (!val) return null;
   return String(val).replace(/^\$D/, '');
 }
 
-async function loadPetsFromFile() {
-  const raw = await fs.readFile(PETS_FILE, 'utf8');
-  const trimmed = raw.trim();
-  if (!trimmed) return [];
+async function loadJsonlOrArray(filePath, { optional = false } = {}) {
+  try {
+    const raw = await fs.readFile(filePath, 'utf8');
+    const trimmed = raw.trim();
+    if (!trimmed) return [];
 
-  if (trimmed.startsWith('[')) {
-    const arr = JSON.parse(trimmed);
-    return Array.isArray(arr) ? arr : [];
+    if (trimmed.startsWith('[')) {
+      const arr = JSON.parse(trimmed);
+      return Array.isArray(arr) ? arr : [];
+    }
+
+    return trimmed
+      .split('\n')
+      .map((line) => line.trim())
+      .filter(Boolean)
+      .map((line) => JSON.parse(line));
+  } catch (err) {
+    if (optional && err.code === 'ENOENT') return [];
+    throw err;
   }
-
-  return trimmed
-    .split('\n')
-    .map((line) => line.trim())
-    .filter(Boolean)
-    .map((line) => JSON.parse(line));
 }
 
 function formatMatrixJs(entries) {
   const lines = [];
 
   for (const [name, row] of Object.entries(entries)) {
-    const dSummary = [
-      `base:${row.demand.fr ?? '-'}`,
-      `neon:${row.demand.nfr ?? '-'}`,
-      `mega:${row.demand.mfr ?? '-'}`,
-    ].join('/');
+    const dSummary =
+      row.category === 'petwear'
+        ? `${row.demand.nopot ?? '-'}`
+        : [
+            `base:${row.demand.fr ?? '-'}`,
+            `neon:${row.demand.nfr ?? '-'}`,
+            `mega:${row.demand.mfr ?? '-'}`,
+          ].join('/');
 
     const extra = [
       `demand(${dSummary})`,
@@ -383,10 +411,13 @@ async function main() {
   const coeffTable = extractCoefficientsFromChunk(chunkCode);
   console.log(`Извлечено категорий коэффициентов из module 134: ${Object.keys(coeffTable).length}`);
 
-  const pets = await loadPetsFromFile();
+  const pets = await loadJsonlOrArray(PETS_FILE, { optional: false });
   if (!pets.length) {
     throw new Error(`Файл ${path.basename(PETS_FILE)} пуст или не найден`);
   }
+
+  const petwear = await loadJsonlOrArray(PETWEAR_FILE, { optional: true });
+  console.log(`Загружено петов: ${pets.length}, одежды: ${petwear.length}`);
 
   const entries = {};
   const historyItems = {};
@@ -394,14 +425,23 @@ async function main() {
   for (const item of pets) {
     if (!item || !item.name) continue;
     const name = String(item.name).trim();
-    const values = computeVariants(item, coeffTable);
-    const demand = buildDemand(item);
+    const values = computePetVariants(item, coeffTable);
+    const demand = buildPetDemand(item);
     const category = toNum(item.category);
     const origin = item.origin ?? null;
     const lastUpdatedAt = cleanDate(item.lastUpdatedAt);
 
     entries[name] = { values, demand, category, origin, lastUpdatedAt };
     historyItems[name] = { v: values, d: demand };
+  }
+
+  for (const item of petwear) {
+    if (!item || !item.name) continue;
+    const name = String(item.name).trim();
+    const row = buildPetwearRow(item);
+
+    entries[name] = row;
+    historyItems[name] = { v: row.values, d: row.demand };
   }
 
   await writeIfChanged(MATRIX_FILE, formatMatrixJs(entries), 'matrix.js');
