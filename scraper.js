@@ -14,10 +14,10 @@ const PAGES = [
   { name: 'gifts', url: 'https://amvgg.com/values/gifts' },
 ];
 
-const OUTPUT_FILE = path.join(__dirname, 'matrix.js');
+const MATRIX_FILE = path.join(__dirname, 'matrix.js');
+const HISTORY_FILE = path.join(__dirname, 'history.jsonl');
 const RIDE_POT_MULTIPLIER = 143;
 
-// Итоговый порядок индексов в массиве:
 // [FR, F, R, NoPot, NFR, NF, NR, N, MFR, MF, MR, M]
 const STATES = [
   { f: true,  r: true,  n: false, m: false, idx: 0 },  // FR
@@ -43,7 +43,6 @@ const BLOCKED_RESOURCE_TYPES = new Set([
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-// Собираем ключи видимых карточек: для петов — data-pet-name, для предметов — текст h2
 async function getVisibleKeys(page) {
   return page.evaluate(() => {
     const petCards = Array.from(document.querySelectorAll('[data-pet-name]'));
@@ -56,7 +55,6 @@ async function getVisibleKeys(page) {
       }));
     }
 
-    // Карточки предметов: ищем контейнеры, внутри которых есть h2 и span "Value"
     const headings = Array.from(document.querySelectorAll('h2'));
     const items = [];
     const seenEl = new Set();
@@ -110,6 +108,14 @@ async function parseCard(page, entry, multiplier) {
         return 0;
       };
 
+      const readDemandFromCard = (card) => {
+        const label = Array.from(card.querySelectorAll('span')).find(
+          (s) => s.innerText.trim() === 'Demand'
+        );
+        if (!label || !label.nextElementSibling) return '';
+        return label.nextElementSibling.innerText.replace(/\s+/g, ' ').trim();
+      };
+
       if (entry.kind === 'item') {
         const h2 = Array.from(document.querySelectorAll('h2')).find(
           (el) => el.innerText.trim() === entry.name
@@ -133,13 +139,15 @@ async function parseCard(page, entry, multiplier) {
 
         const rawVal = readValueFromCard(card);
         const val = toRidePots(rawVal);
+        const demand = readDemandFromCard(card);
+
         return {
           name: entry.name,
           values: [0, 0, 0, val, 0, 0, 0, 0, 0, 0, 0, 0],
+          demand,
         };
       }
 
-      // Карточка питомца
       const selector = entry.attrName
         ? `[data-pet-name="${CSS.escape(entry.attrName)}"]`
         : null;
@@ -155,6 +163,7 @@ async function parseCard(page, entry, multiplier) {
 
       const h2 = card.querySelector('h2');
       const name = h2 ? h2.innerText.trim() : entry.attrName.replace(/-/g, ' ');
+      const demand = readDemandFromCard(card);
 
       const isActive = (toggleLabel) => {
         const btn = card.querySelector(
@@ -193,6 +202,7 @@ async function parseCard(page, entry, multiplier) {
         return {
           name,
           values: [0, 0, 0, baseVal, 0, 0, 0, 0, 0, 0, 0, 0],
+          demand,
         };
       }
 
@@ -210,7 +220,7 @@ async function parseCard(page, entry, multiplier) {
         values[st.idx] = toRidePots(readValueFromCard(card));
       }
 
-      return { name, values };
+      return { name, values, demand };
     },
     { entry, states: STATES, multiplier }
   );
@@ -250,7 +260,7 @@ async function scrollList(page) {
   });
 }
 
-async function scrapePage(page, pageCfg, matrix, processed) {
+async function scrapePage(page, pageCfg, matrix, historyItems, processed) {
   console.log(`\n[${pageCfg.name}] Открываю ${pageCfg.url}`);
   await page.goto(pageCfg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page
@@ -278,8 +288,14 @@ async function scrapePage(page, pageCfg, matrix, processed) {
       const item = await parseCard(page, entry, RIDE_POT_MULTIPLIER);
       if (item) {
         matrix[item.name] = item.values;
+        historyItems[item.name] = {
+          v: item.values,
+          d: item.demand,
+        };
         parsedInSection++;
-        console.log(`✔ [${pageCfg.name}] ${item.name}: [${item.values.join(', ')}]`);
+        console.log(
+          `✔ [${pageCfg.name}] ${item.name} (${item.demand || '-'}): [${item.values.join(', ')}]`
+        );
       }
     }
 
@@ -300,12 +316,24 @@ async function scrapePage(page, pageCfg, matrix, processed) {
   console.log(`[${pageCfg.name}] Обработано карточек: ${parsedInSection}`);
 }
 
-function saveMatrix(filePath, matrix) {
+function generateMatrix(matrix) {
   const entries = Object.entries(matrix).map(
     ([name, vals]) => `  ${JSON.stringify(name)}: [${vals.join(', ')}]`
   );
-  const content = `window.amvggMatrix = {\n${entries.join(',\n')}\n};\n`;
-  fs.writeFileSync(filePath, content, 'utf8');
+  return `window.amvggMatrix = {\n${entries.join(',\n')}\n};\n`;
+}
+
+function getLastHistoryItems(filePath) {
+  try {
+    const raw = fs.readFileSync(filePath, 'utf8').trim();
+    if (!raw) return null;
+    const lines = raw.split('\n');
+    const lastLine = lines[lines.length - 1];
+    const parsed = JSON.parse(lastLine);
+    return parsed && typeof parsed.items === 'object' ? parsed.items : null;
+  } catch {
+    return null;
+  }
 }
 
 async function main() {
@@ -334,16 +362,42 @@ async function main() {
     });
 
     const matrix = {};
+    const historyItems = {};
     const processed = new Set();
 
     for (const pageCfg of PAGES) {
-      await scrapePage(page, pageCfg, matrix, processed);
+      await scrapePage(page, pageCfg, matrix, historyItems, processed);
     }
 
-    saveMatrix(OUTPUT_FILE, matrix);
+    const newMatrix = generateMatrix(matrix);
+    let oldMatrix = '';
+    try {
+      oldMatrix = fs.readFileSync(MATRIX_FILE, 'utf8');
+    } catch {}
+
+    const prevItems = getLastHistoryItems(HISTORY_FILE);
+    const matrixChanged = newMatrix !== oldMatrix;
+    const demandOrItemsChanged =
+      JSON.stringify(historyItems) !== JSON.stringify(prevItems);
+
+    if (matrixChanged || demandOrItemsChanged) {
+      if (matrixChanged) {
+        fs.writeFileSync(MATRIX_FILE, newMatrix, 'utf8');
+      }
+      const snapshot = {
+        ts: new Date().toISOString(),
+        source: 'amvgg',
+        items: historyItems,
+      };
+      fs.appendFileSync(HISTORY_FILE, JSON.stringify(snapshot) + '\n', 'utf8');
+      console.log('Обнаружены изменения — записан новый снимок в history.jsonl.');
+    } else {
+      console.log('Изменений в ценах и demand нет — запись не добавлена.');
+    }
+
     const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(1);
     console.log(
-      `\nГотово за ${elapsedSec}с! Всего записей в ${path.basename(OUTPUT_FILE)}: ${Object.keys(matrix).length}`
+      `\nГотово за ${elapsedSec}с! Всего записей: ${Object.keys(matrix).length}`
     );
   } finally {
     await browser.close();
