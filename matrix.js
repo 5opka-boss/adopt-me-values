@@ -1503,57 +1503,57 @@ window.amvggMatrix = {
   "Heart Stroller": [0, 0, 0, 6.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:strollers | upd:2026-06-13T11:55:08.968Z
   "Vampire Stroller": [0, 0, 0, 2.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
   "Race Car Stroller": [0, 0, 0, 2.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
-  "Airplane Stroller": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
   "Unicorn Stroller": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
+  "Airplane Stroller": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
   "Cradle Stroller": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-08-30T13:56:53.322Z
   "Baby Basket Stroller": [0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
   "Bunny Stroller": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
-  "Floating Hand Stroller": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
   "Easter Egg Stroller": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
-  "Duck Stroller": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-01T12:00:25.425Z
   "Half Egg Stroller": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
+  "Floating Hand Stroller": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
+  "Duck Stroller": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-01T12:00:25.425Z
   "Rainbow Stroller": [0, 0, 0, 1.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-11-06T14:11:54.687Z
   "Pizza Stroller": [0, 0, 0, 1.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Ice Cream Stroller": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
-  "Web Stroller": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-06-16T16:53:44.279Z
   "Cauldron Stroller": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-06-16T16:55:02.983Z
+  "Web Stroller": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-06-16T16:53:44.279Z
   "French Fries Stroller": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Popsicle Stroller": [0, 0, 0, 0.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Trike Stroller": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Cannon Stroller": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Flower Stroller": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Kangaroo Stroller": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
+  "Elephant Stroller": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Strawberry Stroller": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Balloon Stroller": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Pumpkin Stroller": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
-  "Elephant Stroller": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Reindeer Stroller": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
-  "Palanquin Stroller": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:24:06.849Z
   "Red Wagon Stroller": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:31:27.441Z
+  "Palanquin Stroller": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:24:06.849Z
   "Banana Stroller": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Throne Stroller": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:44:55.301Z
-  "Donut Stroller": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:24:44.986Z
   "Dog House Stroller": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:43:33.296Z
   "Hatched Egg Stroller": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:43:02.830Z
   "Egg Basket Stroller": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:42:30.191Z
   "Triple Stroller": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:23:06.977Z
   "Wheelbarrow Stroller": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:31:02.623Z
+  "High Heel Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:51:57.505Z
   "Droplet Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:52:34.467Z
   "Halloween Black Witch Hat Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:44:12.154Z
-  "High Heel Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:51:57.505Z
   "Drone Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:33:19.704Z
   "Swan Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:29:53.911Z
   "Lunar New Year Rickshaw Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-09-11T22:43:34.408Z
   "Scarebear Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-09-11T22:44:40.359Z
+  "Donut Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-12-04T21:00:58.802Z
   "Tulip Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-09-11T22:41:48.535Z
   "Tractor Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:30:30.210Z
   "Claw Machine Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:28:43.329Z
   "Lunar Stroller": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:29:22.934Z
   "Rocket Ship Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:48:04.578Z
   "Car Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:53:52.567Z
+  "S'mores Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:36:54.069Z
   "Toilet Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:37:25.993Z
   "UFO Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:38:05.452Z
-  "S'mores Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:36:54.069Z
   "Pea Pod Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:36:13.164Z
   "Hover Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:35:33.971Z
   "Catapult Stroller": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:strollers | upd:2026-10-10T11:34:55.782Z

@@ -28575,7 +28575,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-06T14:11:54.687Z"
   },
-  "Airplane Stroller": {
+  "Unicorn Stroller": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -28594,7 +28594,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-06T14:11:54.687Z"
   },
-  "Unicorn Stroller": {
+  "Airplane Stroller": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -28670,7 +28670,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-06T14:11:54.687Z"
   },
-  "Floating Hand Stroller": {
+  "Easter Egg Stroller": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -28689,7 +28689,26 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-06T14:11:54.687Z"
   },
-  "Easter Egg Stroller": {
+  "Half Egg Stroller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "strollers",
+    "origin": null,
+    "lastUpdatedAt": "2026-11-06T14:11:54.687Z"
+  },
+  "Floating Hand Stroller": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -28726,25 +28745,6 @@ window.amvggMeta = {
     "category": "strollers",
     "origin": null,
     "lastUpdatedAt": "2026-10-01T12:00:25.425Z"
-  },
-  "Half Egg Stroller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "strollers",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-06T14:11:54.687Z"
   },
   "Rainbow Stroller": {
     "demand": {
@@ -28803,25 +28803,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:23:06.977Z"
   },
-  "Web Stroller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "strollers",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:53:44.279Z"
-  },
   "Cauldron Stroller": {
     "demand": {
       "fr": "Low",
@@ -28840,6 +28821,25 @@ window.amvggMeta = {
     "category": "strollers",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:55:02.983Z"
+  },
+  "Web Stroller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "strollers",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:53:44.279Z"
   },
   "French Fries Stroller": {
     "demand": {
@@ -28955,6 +28955,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:23:06.977Z"
   },
+  "Elephant Stroller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "strollers",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:23:06.977Z"
+  },
   "Strawberry Stroller": {
     "demand": {
       "fr": "Low",
@@ -29012,25 +29031,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:23:06.977Z"
   },
-  "Elephant Stroller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "strollers",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:23:06.977Z"
-  },
   "Reindeer Stroller": {
     "demand": {
       "fr": "Low",
@@ -29050,25 +29050,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:23:06.977Z"
   },
-  "Palanquin Stroller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "strollers",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:24:06.849Z"
-  },
   "Red Wagon Stroller": {
     "demand": {
       "fr": "Low",
@@ -29087,6 +29068,25 @@ window.amvggMeta = {
     "category": "strollers",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:31:27.441Z"
+  },
+  "Palanquin Stroller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "strollers",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:24:06.849Z"
   },
   "Banana Stroller": {
     "demand": {
@@ -29125,25 +29125,6 @@ window.amvggMeta = {
     "category": "strollers",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:44:55.301Z"
-  },
-  "Donut Stroller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "strollers",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:24:44.986Z"
   },
   "Dog House Stroller": {
     "demand": {
@@ -29240,6 +29221,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:31:02.623Z"
   },
+  "High Heel Stroller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "strollers",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:51:57.505Z"
+  },
   "Droplet Stroller": {
     "demand": {
       "fr": "Low",
@@ -29277,25 +29277,6 @@ window.amvggMeta = {
     "category": "strollers",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:44:12.154Z"
-  },
-  "High Heel Stroller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "strollers",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:51:57.505Z"
   },
   "Drone Stroller": {
     "demand": {
@@ -29372,6 +29353,25 @@ window.amvggMeta = {
     "category": "strollers",
     "origin": null,
     "lastUpdatedAt": "2026-09-11T22:44:40.359Z"
+  },
+  "Donut Stroller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "strollers",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-04T21:00:58.802Z"
   },
   "Tulip Stroller": {
     "demand": {
@@ -29487,6 +29487,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:53:52.567Z"
   },
+  "S'mores Stroller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "strollers",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:36:54.069Z"
+  },
   "Toilet Stroller": {
     "demand": {
       "fr": "Low",
@@ -29524,25 +29543,6 @@ window.amvggMeta = {
     "category": "strollers",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:38:05.452Z"
-  },
-  "S'mores Stroller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "strollers",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:36:54.069Z"
   },
   "Pea Pod Stroller": {
     "demand": {
