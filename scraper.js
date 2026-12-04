@@ -17,6 +17,7 @@ const PAGES = [
 const MATRIX_FILE = path.join(__dirname, 'matrix.js');
 const HISTORY_FILE = path.join(__dirname, 'history.jsonl');
 const RIDE_POT_MULTIPLIER = 143;
+const HISTORY_INTERVAL_MS = 6 * 60 * 60 * 1000; // 4 раза в день (раз в 6 часов)
 
 // [FR, F, R, NoPot, NFR, NF, NR, N, MFR, MF, MR, M]
 const STATES = [
@@ -323,14 +324,14 @@ function generateMatrix(matrix) {
   return `window.amvggMatrix = {\n${entries.join(',\n')}\n};\n`;
 }
 
-function getLastHistoryItems(filePath) {
+function getLastHistoryEntry(filePath) {
   try {
     const raw = fs.readFileSync(filePath, 'utf8').trim();
     if (!raw) return null;
     const lines = raw.split('\n');
     const lastLine = lines[lines.length - 1];
     const parsed = JSON.parse(lastLine);
-    return parsed && typeof parsed.items === 'object' ? parsed.items : null;
+    return parsed && typeof parsed === 'object' ? parsed : null;
   } catch {
     return null;
   }
@@ -375,24 +376,39 @@ async function main() {
       oldMatrix = fs.readFileSync(MATRIX_FILE, 'utf8');
     } catch {}
 
-    const prevItems = getLastHistoryItems(HISTORY_FILE);
+    const lastEntry = getLastHistoryEntry(HISTORY_FILE);
+    const prevItems =
+      lastEntry && typeof lastEntry.items === 'object' ? lastEntry.items : null;
+
     const matrixChanged = newMatrix !== oldMatrix;
-    const demandOrItemsChanged =
+    const dataChanged =
       JSON.stringify(historyItems) !== JSON.stringify(prevItems);
 
-    if (matrixChanged || demandOrItemsChanged) {
-      if (matrixChanged) {
-        fs.writeFileSync(MATRIX_FILE, newMatrix, 'utf8');
-      }
+    const lastTsMs = lastEntry?.ts ? Date.parse(lastEntry.ts) : NaN;
+    const periodicDue =
+      !lastEntry ||
+      Number.isNaN(lastTsMs) ||
+      Date.now() - lastTsMs >= HISTORY_INTERVAL_MS;
+
+    if (matrixChanged) {
+      fs.writeFileSync(MATRIX_FILE, newMatrix, 'utf8');
+      console.log('matrix.js обновлён.');
+    } else {
+      console.log('matrix.js без изменений.');
+    }
+
+    if (dataChanged || periodicDue) {
       const snapshot = {
         ts: new Date().toISOString(),
         source: 'amvgg',
         items: historyItems,
       };
       fs.appendFileSync(HISTORY_FILE, JSON.stringify(snapshot) + '\n', 'utf8');
-      console.log('Обнаружены изменения — записан новый снимок в history.jsonl.');
+      console.log(
+        `Добавлен снимок в history.jsonl (${dataChanged ? 'изменение данных' : 'плановый снимок раз в 6ч'}).`
+      );
     } else {
-      console.log('Изменений в ценах и demand нет — запись не добавлена.');
+      console.log('Снимок в history.jsonl не нужен: изменений нет и 6ч ещё не прошло.');
     }
 
     const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(1);
