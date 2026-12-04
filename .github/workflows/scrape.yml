@@ -20,6 +20,8 @@ jobs:
         with:
           node-version: '24'
 
+      - name: Fetch petwear RSC payload to AMVGG_ALL_PETWEAR.txt
+        run: node fetch-petwear.js
       - name: Fetch pets RSC payload to AMVGG_ALL_PETS.txt
         run: node fetch-pets.js
 
