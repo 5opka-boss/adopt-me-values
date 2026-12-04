@@ -261,7 +261,8 @@ async function scrollList(page) {
   });
 }
 
-async function scrapePage(page, pageCfg, matrix, historyItems, processed) {
+async function scrapePage(page, pageCfg, matrix, historyItems, processed, lap) {
+  const navStart = Date.now();
   console.log(`\n[${pageCfg.name}] Открываю ${pageCfg.url}`);
   await page.goto(pageCfg.url, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page
@@ -272,7 +273,11 @@ async function scrapePage(page, pageCfg, matrix, historyItems, processed) {
       { timeout: 20000 }
     )
     .catch(() => {});
+  console.log(
+    `  goto ${pageCfg.name}: ${((Date.now() - navStart) / 1000).toFixed(1)}s`
+  );
 
+  const parseStart = Date.now();
   let emptyScrolls = 0;
   let parsedInSection = 0;
 
@@ -314,7 +319,11 @@ async function scrapePage(page, pageCfg, matrix, historyItems, processed) {
     await sleep(150);
   }
 
+  console.log(
+    `  parse ${pageCfg.name}: ${((Date.now() - parseStart) / 1000).toFixed(1)}s`
+  );
   console.log(`[${pageCfg.name}] Обработано карточек: ${parsedInSection}`);
+  if (lap) lap(`done section: ${pageCfg.name}`);
 }
 
 function generateMatrix(matrix) {
@@ -338,7 +347,11 @@ function getLastHistoryEntry(filePath) {
 }
 
 async function main() {
-  const startedAt = Date.now();
+  const t0 = Date.now();
+  const lap = (label) =>
+    console.log(`[${((Date.now() - t0) / 1000).toFixed(1)}s] ${label}`);
+
+  lap('start');
   const browser = await puppeteer.launch({
     headless: 'new',
     args: [
@@ -348,10 +361,12 @@ async function main() {
       '--blink-settings=imagesEnabled=false',
     ],
   });
+  lap('browser launched');
 
   try {
     const page = await browser.newPage();
     await page.setViewport({ width: 1440, height: 900 });
+    lap('page created');
 
     await page.setRequestInterception(true);
     page.on('request', (req) => {
@@ -367,8 +382,9 @@ async function main() {
     const processed = new Set();
 
     for (const pageCfg of PAGES) {
-      await scrapePage(page, pageCfg, matrix, historyItems, processed);
+      await scrapePage(page, pageCfg, matrix, historyItems, processed, lap);
     }
+    lap('all sections scraped');
 
     const newMatrix = generateMatrix(matrix);
     let oldMatrix = '';
@@ -411,10 +427,7 @@ async function main() {
       console.log('Снимок в history.jsonl не нужен: изменений нет и 6ч ещё не прошло.');
     }
 
-    const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(1);
-    console.log(
-      `\nГотово за ${elapsedSec}с! Всего записей: ${Object.keys(matrix).length}`
-    );
+    lap(`all done! Всего записей: ${Object.keys(matrix).length}`);
   } finally {
     await browser.close();
   }
