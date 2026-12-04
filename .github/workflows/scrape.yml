@@ -20,15 +20,18 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Run scraper
+      - name: Fetch pets RSC payload to AMVGG_ALL_PETS.txt
+        run: node fetch-pets.js
+
+      - name: Compute matrix and history from chunk + AMVGG_ALL_PETS.txt
         run: node scraper.js
 
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add matrix.js
-          [ -f history.jsonl ] && git add history.jsonl
+          git add matrix.js history.jsonl
+          [ -f AMVGG_ALL_PETS.txt ] && git add AMVGG_ALL_PETS.txt
           git diff --cached --quiet && exit 0
-          git commit -m "chore: update AMVGG matrix [auto]"
+          git commit -m "chore: update AMVGG pets, matrix and history [auto]"
           git push
