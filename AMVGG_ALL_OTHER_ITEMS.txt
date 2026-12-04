@@ -1,0 +1,814 @@
+{"section":"petwear","id":"6a6f727041eb96d506309d88","name":"Panda Cap","value":"8.5","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:02:28.713Z"}
+{"section":"petwear","id":"69aeb5aefc680d64e0e86ac5","name":"Strawberry Cupcake Shoes","value":"0.98","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:03:37.518Z"}
+{"section":"petwear","id":"69aeb5f0fc680d64e0e86ac7","name":"SSBD Sunnies","value":"0.81","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:03:50.746Z"}
+{"section":"petwear","id":"6a760c4841eb96d50630a00a","name":"Buzzing Honeypot Hat","value":"0.71","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:05:07.850Z"}
+{"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.61","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:04:00.627Z"}
+{"section":"petwear","id":"6a760c6441eb96d50630a00b","name":"Queen Bee Slippers","value":"0.47","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:05:00.576Z"}
+{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.425","demand":"High","lastUpdatedAt":"$D2026-12-04T15:03:15.246Z"}
+{"section":"petwear","id":"6918def097da5e839135248a","name":"Giraffe Backpack","value":"0.38","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:43:59.380Z"}
+{"section":"petwear","id":"6a760c3241eb96d50630a009","name":"Hive Backpack","value":"0.35","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:05:20.029Z"}
+{"section":"petwear","id":"6918dee397da5e8391352489","name":"Giraffe Hat","value":"0.245","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:44:03.185Z"}
+{"section":"petwear","id":"681b7ef6df6b075db726f0c0","name":"Halo","value":"0.22","demand":"High","lastUpdatedAt":"$D2026-09-11T12:04:28.187Z"}
+{"section":"petwear","id":"69aeb5e3fc680d64e0e86ac6","name":"SSBD Beanie","value":"0.22","demand":"Medium","lastUpdatedAt":"$D2026-10-12T16:02:29.084Z"}
+{"section":"petwear","id":"678e6c7a3cdc9ccd52f98847","name":"Cherry-On-Top","value":"0.195","demand":"Medium","lastUpdatedAt":"$D2026-09-19T14:25:32.802Z"}
+{"section":"petwear","id":"689e5d7a6c38d5e9f6f1370d","name":"Angel Wings","value":"0.195","demand":"High","lastUpdatedAt":"$D2026-09-19T14:25:37.707Z"}
+{"section":"petwear","id":"6822aaf9623c4b2f9976d15b","name":"2022 Birthday Party Hat","value":"0.1625","demand":"High","lastUpdatedAt":"$D2026-08-28T11:56:35.941Z"}
+{"section":"petwear","id":"68163eee53b3a66a31bd0378","name":"2022 Birthday Cake","value":"0.145","demand":"High","lastUpdatedAt":"$D2026-09-19T14:26:08.594Z"}
+{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.1325","demand":"High","lastUpdatedAt":"$D2026-11-06T12:57:14.319Z"}
+{"section":"petwear","id":"681b7329df6b075db726f0ba","name":"Magic Girl Wings","value":"0.13","demand":"Medium","lastUpdatedAt":"$D2026-09-26T15:34:41.934Z"}
+{"section":"petwear","id":"681b7661df6b075db726f0bf","name":"2022 Birthday Cupcake Shoes","value":"0.1225","demand":"High","lastUpdatedAt":"$D2026-12-04T15:05:52.827Z"}
+{"section":"petwear","id":"681b729edf6b075db726f0b9","name":"Rain Cloud Hat","value":"0.1025","demand":"High","lastUpdatedAt":"$D2026-12-04T15:05:43.260Z"}
+{"section":"petwear","id":"681b739adf6b075db726f0bc","name":"2022 Birthday Confetti Cannon","value":"0.0825","demand":"High","lastUpdatedAt":"$D2026-08-07T15:43:18.567Z"}
+{"section":"petwear","id":"6822ab0c623c4b2f9976d15c","name":"2022 Birthday Party Horn","value":"0.0825","demand":"High","lastUpdatedAt":"$D2026-08-07T15:43:24.199Z"}
+{"section":"petwear","id":"681c72e1df6b075db726f0c1","name":"Dragonfly Fairy Wings","value":"0.07","demand":"Medium","lastUpdatedAt":"$D2026-09-26T15:36:11.682Z"}
+{"section":"petwear","id":"681b756adf6b075db726f0be","name":"Toaster Hat","value":"0.0675","demand":"High","lastUpdatedAt":"$D2026-09-19T14:26:43.172Z"}
+{"section":"petwear","id":"68207ac5e86a204e8bb964ad","name":"Tiny Wings","value":"0.0675","demand":"High","lastUpdatedAt":"$D2026-11-27T13:14:36.134Z"}
+{"section":"petwear","id":"65d9c334412a333b3bd41399","name":"Ice Cream Cone Hat","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-10-12T16:03:32.356Z"}
+{"section":"petwear","id":"65d9bc84412a333b3bd41398","name":"Santa Hat","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:16:04.009Z"}
+{"section":"petwear","id":"684d91edf8879759774dcc13","name":"Head Chef","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-07-22T13:22:26.471Z"}
+{"section":"petwear","id":"67b4ea6524f815546f60a967","name":"Strawberry Shortcake Bat Dragon Backpack","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:49:39.390Z"}
+{"section":"petwear","id":"681b7442df6b075db726f0bd","name":"Spring Bunny Hood","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"68d42b3c5ddab6f21778bba2","name":"Ember Wings","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:39:24.661Z"}
+{"section":"petwear","id":"68b1ac72b302dc5fde751e5b","name":"Unicorn Backpack","value":"0.0275","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:41:53.536Z"}
+{"section":"petwear","id":"68207af2e86a204e8bb964ae","name":"Gold Crown","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:30:11.822Z"}
+{"section":"petwear","id":"684f10e6f8879759774dcc25","name":"Goth Shoes","value":"0.0225","demand":"Medium","lastUpdatedAt":"$D2026-10-25T15:14:39.880Z"}
+{"section":"petwear","id":"681ca779e86a204e8bb964a8","name":"Shadow Wings","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:30:04.121Z"}
+{"section":"petwear","id":"684d4e8ff8879759774dcbf9","name":"Pancake Stack","value":"0.019","demand":"Medium","lastUpdatedAt":"$D2026-09-22T15:22:20.515Z"}
+{"section":"petwear","id":"681c7398df6b075db726f0c5","name":"Spring Bunny Nose","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2026-09-22T15:06:40.448Z"}
+{"section":"petwear","id":"683dde4c08e3d3b12d3803e8","name":"Propeller Hat","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2026-05-27T12:29:17.824Z"}
+{"section":"petwear","id":"6b02d1c527f127cc0e892177","name":"Admin Vision Cap","value":"0.014","demand":"Medium","lastUpdatedAt":"$D2026-11-22T11:28:05.846Z"}
+{"section":"petwear","id":"6b02d19e27f127cc0e892176","name":"Admin Vision Glasses","value":"0.014","demand":"Medium","lastUpdatedAt":"$D2026-11-22T11:27:26.185Z"}
+{"section":"petwear","id":"6b02d17b27f127cc0e892175","name":"Admin Vision Wings","value":"0.014","demand":"Medium","lastUpdatedAt":"$D2026-11-22T11:26:51.454Z"}
+{"section":"petwear","id":"65d9bc6f412a333b3bd41397","name":"Elf Hat","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-11-23T15:42:42.890Z"}
+{"section":"petwear","id":"6867c1d1d9913f89a9a6df77","name":"Sailor Cap","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:34:57.460Z"}
+{"section":"petwear","id":"68b0baadbf89349218f57953","name":"Rain Boots","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-09-29T18:14:29.943Z"}
+{"section":"petwear","id":"6822a2da623c4b2f9976d159","name":"Sandwich Hat","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2026-08-30T13:56:03.937Z"}
+{"section":"petwear","id":"689e18b36c38d5e9f6f13704","name":"Eco Brown Hiking Backpack","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:39:41.493Z"}
+{"section":"petwear","id":"6851b244f8879759774dcc3b","name":"Copter Hat","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-07-22T13:23:08.920Z"}
+{"section":"petwear","id":"684d4ee6f8879759774dcbfc","name":"Sushi Skateboard","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-09-26T10:01:20.156Z"}
+{"section":"petwear","id":"689e16376c38d5e9f6f13702","name":"Halloween Black Axe Guitar Accessory","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:36:05.811Z"}
+{"section":"petwear","id":"684188b708e3d3b12d3803f3","name":"Shadow Aura","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:33:31.900Z"}
+{"section":"petwear","id":"683c388108e3d3b12d3803cf","name":"Monkey King Crown","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-08-03T14:01:57.639Z"}
+{"section":"petwear","id":"681c73a4df6b075db726f0c6","name":"Spring Bunny Feet","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-09-22T15:06:51.720Z"}
+{"section":"petwear","id":"6858ca35f8879759774dcc59","name":"Clockwork Wings","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"6aa47cd727f127cc0e89131b","name":"Cloud Wings","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"6858bc54f8879759774dcc47","name":"Invisible Wings","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T19:33:38.602Z"}
+{"section":"petwear","id":"68a22567c7cf3791aa9028dd","name":"Eco Brown Earth-Wizard Hat","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:33:05.878Z"}
+{"section":"petwear","id":"68d151275ddab6f21778bb4b","name":"Eco Orange Pumpkin Pie Wings","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T19:36:19.435Z"}
+{"section":"petwear","id":"6aa47e4127f127cc0e89131f","name":"Magpie Wings","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"683fad5408e3d3b12d3803e9","name":"Chef Hat","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-09-15T15:56:54.612Z"}
+{"section":"petwear","id":"66f964600932eb0782f3e0c6","name":"Pink Cat Ear Headphones","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-10-26T16:07:43.206Z"}
+{"section":"petwear","id":"6822ab45623c4b2f9976d15f","name":"Banana Hat","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-08-22T13:50:11.837Z"}
+{"section":"petwear","id":"685cfab9f8879759774dcc6b","name":"Jeff's Nametag","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:38:45.001Z"}
+{"section":"petwear","id":"67028ad50932eb0782f3e0ca","name":"Pink Heart Glasses","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:42:49.040Z"}
+{"section":"petwear","id":"684d915af8879759774dcc11","name":"Strawberry Hat","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-01-01T16:00:44.563Z"}
+{"section":"petwear","id":"684d890cf8879759774dcc06","name":"Aviator Hat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-08-03T14:01:57.639Z"}
+{"section":"petwear","id":"68a225c0c7cf3791aa9028de","name":"Eco Brown Branch Headphones","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:42:57.633Z"}
+{"section":"petwear","id":"6a68f77741eb96d506309c7c","name":"Respectful Mustache","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-07-28T18:39:51.010Z"}
+{"section":"petwear","id":"6842ff7108e3d3b12d3803f8","name":"White Designer Backpack","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-17T22:25:55.032Z"}
+{"section":"petwear","id":"6842ff2708e3d3b12d3803f7","name":"Black Designer Backpack","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-17T22:26:01.466Z"}
+{"section":"petwear","id":"6a3ec1da41eb96d506309716","name":"Alien Eyes Hat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-29T19:57:23.110Z"}
+{"section":"petwear","id":"68bb6334796ed0850935f29d","name":"2022 Birthday Confetti Drape","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-08-30T13:57:49.879Z"}
+{"section":"petwear","id":"685cc0c1f8879759774dcc68","name":"Jade Moth Wings","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-17T22:30:02.038Z"}
+{"section":"petwear","id":"6aa47d0c27f127cc0e89131c","name":"Fairy Wings","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"6858bc61f8879759774dcc48","name":"Demon Wings","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-01T14:45:19.447Z"}
+{"section":"petwear","id":"684d9049f8879759774dcc10","name":"Blue Butterfly Wings","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-10-06T18:32:38.712Z"}
+{"section":"petwear","id":"697d2762fc680d64e0e8634d","name":"Dancing Tube Hat","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:46:30.502Z"}
+{"section":"petwear","id":"6962a2130e2d3da220d65de9","name":"Icey Aura","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-10-11T17:01:01.444Z"}
+{"section":"petwear","id":"683fb1f608e3d3b12d3803ed","name":"Bready Necklace","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-09-08T15:42:04.296Z"}
+{"section":"petwear","id":"684f1156f8879759774dcc26","name":"Bat Wings","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-08-03T14:01:57.639Z"}
+{"section":"petwear","id":"685f2e7dd9913f89a9a6df70","name":"Cowboy Saddle","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-08-03T14:01:57.639Z"}
+{"section":"petwear","id":"68d286e75ddab6f21778bb70","name":"Thinking Hat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-08-03T14:01:57.639Z"}
+{"section":"petwear","id":"68d28a165ddab6f21778bb7e","name":"Burger Boots","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-09-09T15:09:41.010Z"}
+{"section":"petwear","id":"68599cf4f8879759774dcc5c","name":"Chicken Hat","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:53:09.277Z"}
+{"section":"petwear","id":"684d92b8f8879759774dcc14","name":"Cotton Candy Hat","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:48:44.414Z"}
+{"section":"petwear","id":"697d2836fc680d64e0e8634f","name":"Steampunk Clock Hat","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-01-30T21:52:54.224Z"}
+{"section":"petwear","id":"684186d708e3d3b12d3803ef","name":"Ice Cream Heels","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-03-16T13:05:28.966Z"}
+{"section":"petwear","id":"683c382c08e3d3b12d3803ce","name":"Hero Mask","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:40:40.693Z"}
+{"section":"petwear","id":"68d035335ddab6f21778bb49","name":"2022 Birthday 5 Badge","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-09-22T14:53:00.578Z"}
+{"section":"petwear","id":"69566f500e2d3da220d65b24","name":"Butter Knife","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-07-12T22:07:49.002Z"}
+{"section":"petwear","id":"68d287e35ddab6f21778bb75","name":"Witch Hat","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-01-18T12:51:42.043Z"}
+{"section":"petwear","id":"6858c2abf8879759774dcc50","name":"Dumpling Friend Hat","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-07-12T22:07:49.002Z"}
+{"section":"petwear","id":"6aa47e5f27f127cc0e891320","name":"Rainbow Cloud Wings","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-09-29T18:14:37.189Z"}
+{"section":"petwear","id":"697d04ddfc680d64e0e86334","name":"Chocolate Chip Bat Dragon Backpack","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T18:51:59.238Z"}
+{"section":"petwear","id":"67028b0a0932eb0782f3e0cb","name":"Blue Cat Ear Headphones","value":"0.0055","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:46:13.503Z"}
+{"section":"petwear","id":"6aa47ea927f127cc0e891322","name":"Clam Wings","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"6aa47e9127f127cc0e891321","name":"Pterodactyl Wings","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:53:33.491Z"}
+{"section":"petwear","id":"6858c894f8879759774dcc55","name":"Fishbowl Hat","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:47:03.237Z"}
+{"section":"petwear","id":"697d290dfc680d64e0e86351","name":"Lava Lamp Hat","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:46:37.720Z"}
+{"section":"petwear","id":"6aa47d4f27f127cc0e89131d","name":"Flower Wings","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"68d1ad6e5ddab6f21778bb55","name":"Bat Backpack","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"6851b238f8879759774dcc3a","name":"Brain Jar","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-09-29T18:14:37.189Z"}
+{"section":"petwear","id":"6a0af58e41eb96d506308fc7","name":"Lunar New Year Shoes","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-08-24T15:23:34.363Z"}
+{"section":"petwear","id":"6a7f7a6141eb96d50630a1e5","name":"Cupcake Sprinkle Wings","value":"0.005","demand":"Medium","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"6a68f74341eb96d506309c7b","name":"Pirate Hat & Friend","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-07-28T18:38:59.700Z"}
+{"section":"petwear","id":"685cfa5af8879759774dcc6a","name":"Pirate Hat","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:45:43.375Z"}
+{"section":"petwear","id":"6a68f79841eb96d506309c7d","name":"Eyepatch","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-07-28T18:40:24.910Z"}
+{"section":"petwear","id":"685cc06af8879759774dcc67","name":"Music Box Hat","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"684d8f39f8879759774dcc0d","name":"Flower Monocle","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"685cfac0f8879759774dcc6c","name":"Leprechaun Hat","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"685072d2f8879759774dcc33","name":"Golden Walrus Crown","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"685cc00df8879759774dcc66","name":"Lightbulb Hat","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:47:48.254Z"}
+{"section":"petwear","id":"697d29a5fc680d64e0e86353","name":"Satellite Spinner","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:41:03.860Z"}
+{"section":"petwear","id":"683faedc08e3d3b12d3803ea","name":"Headband","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"697d287dfc680d64e0e86350","name":"Venus Flytrap Hat","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-01-30T21:54:05.204Z"}
+{"section":"petwear","id":"68a224c1c7cf3791aa9028dc","name":"Bewitched Hat","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:42:29.620Z"}
+{"section":"petwear","id":"685cbf8cf8879759774dcc65","name":"Waterfall Hat","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"684189ed08e3d3b12d3803f5","name":"Energy Aura Feet","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-09-13T13:35:34.335Z"}
+{"section":"petwear","id":"697d27e3fc680d64e0e8634e","name":"Ferris Wheel Hat","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:48:03.824Z"}
+{"section":"petwear","id":"697d29fffc680d64e0e86354","name":"Money Hat","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:48:12.133Z"}
+{"section":"petwear","id":"697d2a32fc680d64e0e86355","name":"Chimney Hat","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:47:35.621Z"}
+{"section":"petwear","id":"6a7f7f4c41eb96d50630a1ef","name":"Sakura Wings","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-09-17T22:20:23.331Z"}
+{"section":"petwear","id":"6a7f7eb741eb96d50630a1ec","name":"Midnight Wings","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-08-14T20:47:27.678Z"}
+{"section":"petwear","id":"6a0af5c941eb96d506308fc8","name":"Mandarin's Hat","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-09-02T22:33:15.183Z"}
+{"section":"petwear","id":"6a68f7b841eb96d506309c7e","name":"Cutlass","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-07-28T18:40:56.554Z"}
+{"section":"petwear","id":"6a68f7dc41eb96d506309c7f","name":"Ruff","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-07-28T18:41:32.630Z"}
+{"section":"petwear","id":"684d4eadf8879759774dcbfa","name":"Jetpack","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"68acb3800a3094ef8139ff47","name":"Strawberry Clip","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"68d1af0b5ddab6f21778bb5d","name":"Tutu","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:02:05.876Z"}
+{"section":"petwear","id":"68acb25c0a3094ef8139ff46","name":"Strawberry Shortcake Bow","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:07:30.087Z"}
+{"section":"petwear","id":"68d287245ddab6f21778bb71","name":"Puddleducks Hood","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"685cbf87f8879759774dcc64","name":"Golden Hair","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"685cfa54f8879759774dcc69","name":"Nest of Eggs","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:42:38.481Z"}
+{"section":"petwear","id":"6a0af5f741eb96d506308fc9","name":"Summer Straw Hat","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:44:04.439Z"}
+{"section":"petwear","id":"68d1ad1b5ddab6f21778bb54","name":"Nature's Crown","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-08-10T14:26:03.049Z"}
+{"section":"petwear","id":"68d1adde5ddab6f21778bb56","name":"Ghost Kitty Backpack","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:40:42.540Z"}
+{"section":"petwear","id":"6841893408e3d3b12d3803f4","name":"Firey Aura","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-08-16T17:15:13.422Z"}
+{"section":"petwear","id":"697d2624fc680d64e0e86349","name":"Science Hat","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:51:05.942Z"}
+{"section":"petwear","id":"685072c8f8879759774dcc32","name":"Summer Walrus Sunhat","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:48:58.415Z"}
+{"section":"petwear","id":"68d1b9455ddab6f21778bb68","name":"Ponytail","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:32:52.537Z"}
+{"section":"petwear","id":"6a68feeb41eb96d506309c88","name":"Flower Beret","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-20T15:04:43.671Z"}
+{"section":"petwear","id":"6aa47d6c27f127cc0e89131e","name":"Watery Wings","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"6a760cf041eb96d50630a00d","name":"Easter Egg Friends","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-08-07T16:50:56.818Z"}
+{"section":"petwear","id":"683fafed08e3d3b12d3803eb","name":"Back Taco","value":"0.0035","demand":"Medium","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"68d2889f5ddab6f21778bb79","name":"Rubber Ducks","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-09-03T12:21:01.495Z"}
+{"section":"petwear","id":"68d288de5ddab6f21778bb7a","name":"Duck Floatie","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-09-03T12:21:01.495Z"}
+{"section":"petwear","id":"6ac137bd27f127cc0e891678","name":"Jester Hat","value":"0.00325","demand":"Low","lastUpdatedAt":"$D2026-10-03T17:13:33.864Z"}
+{"section":"petwear","id":"689e17876c38d5e9f6f13703","name":"Heart Bow","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:34:58.265Z"}
+{"section":"petwear","id":"6a0af62241eb96d506308fca","name":"Glamicorn Purse Pet","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-05-18T11:21:06.950Z"}
+{"section":"petwear","id":"685f331fd9913f89a9a6df71","name":"Top Hat","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:43:57.638Z"}
+{"section":"petwear","id":"685f2b81d9913f89a9a6df6e","name":"Watermelon Backpack","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"68d1aeac5ddab6f21778bb5a","name":"Halloween White Skull Hat","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"6a5e98a941eb96d506309ab3","name":"Balloon Dog","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"68b0bd99bf89349218f57955","name":"Rain Hat","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-09-08T15:41:33.893Z"}
+{"section":"petwear","id":"684d4f01f8879759774dcbfd","name":"Yellow Instant Camera","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-10-11T17:01:01.444Z"}
+{"section":"petwear","id":"6a0af65341eb96d506308fcb","name":"Llamalush Purse Pet","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-05-18T11:21:55.374Z"}
+{"section":"petwear","id":"6a0af56841eb96d506308fc6","name":"Lunar New Year Collar","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:35:59.544Z"}
+{"section":"petwear","id":"68d176e25ddab6f21778bb4f","name":"Gold Fairy Crown","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"684d4f57f8879759774dcbfe","name":"Pink Instant Camera","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-10-11T17:01:01.444Z"}
+{"section":"petwear","id":"6a68ff2741eb96d506309c89","name":"Shark Swimcap","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-07T17:48:19.211Z"}
+{"section":"petwear","id":"68d1b90e5ddab6f21778bb67","name":"Volcanic Boots","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:38:15.929Z"}
+{"section":"petwear","id":"6858c967f8879759774dcc57","name":"Sack of Cash","value":"0.003","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:07:41.699Z"}
+{"section":"petwear","id":"6a68fe4541eb96d506309c86","name":"Picnic Basket","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-07-28T19:08:53.022Z"}
+{"section":"petwear","id":"6a760d6941eb96d50630a00e","name":"Corndog Mustache","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-09-26T10:58:19.224Z"}
+{"section":"petwear","id":"696aa89b0e2d3da220d65f52","name":"Fishbone Badge","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-01-16T21:08:49.657Z"}
+{"section":"petwear","id":"696be5b90e2d3da220d65fa1","name":"Police Cap","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:35:29.296Z"}
+{"section":"petwear","id":"6a760eae41eb96d50630a014","name":"Festive Beard","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-08-07T16:58:22.551Z"}
+{"section":"petwear","id":"684187f508e3d3b12d3803f2","name":"Pink Designer Backpack","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-09-17T22:25:24.383Z"}
+{"section":"petwear","id":"6858c1ddf8879759774dcc4a","name":"Personal Controller","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:43:25.528Z"}
+{"section":"petwear","id":"6a68fcb741eb96d506309c80","name":"White Chef Hat","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"697d264cfc680d64e0e8634a","name":"Grinder Hat","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:39:15.825Z"}
+{"section":"petwear","id":"697d2670fc680d64e0e8634b","name":"City Hat","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:39:30.232Z"}
+{"section":"petwear","id":"697d26b0fc680d64e0e8634c","name":"Kraken Hat","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:40:08.191Z"}
+{"section":"petwear","id":"68d1b8965ddab6f21778bb66","name":"Volcano Hat","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:38:08.082Z"}
+{"section":"petwear","id":"6a68fcd941eb96d506309c81","name":"Purple Heart Glasses","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-07-28T19:02:49.427Z"}
+{"section":"petwear","id":"6a760f0441eb96d50630a016","name":"Festive Light Crown","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"6a760cca41eb96d50630a00c","name":"Three Egg Basket","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"69de21abd677162ac1d6e9d9","name":"Burger Bun Hat","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"68d1ae475ddab6f21778bb58","name":"Halloween Orange Pumpkin Friend Hat","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-01-18T12:57:12.954Z"}
+{"section":"petwear","id":"68d1afc45ddab6f21778bb60","name":"Bunny Ear Tiara","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:35:12.549Z"}
+{"section":"petwear","id":"68d1afdb5ddab6f21778bb61","name":"Star Sunglasses","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"689ef1926c38d5e9f6f13715","name":"Halloween Evil Barrel Backpack","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}
+{"section":"petwear","id":"697d1456fc680d64e0e8633d","name":"Puppeteer Hand","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:47:47.335Z"}
+{"section":"petwear","id":"6a7f7f7141eb96d50630a1f0","name":"Flower Aura","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-08-14T20:49:53.915Z"}
+{"section":"petwear","id":"685f33b0d9913f89a9a6df72","name":"Buttoned Ushanka","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:41:23.191Z"}
+{"section":"petwear","id":"6843035908e3d3b12d3803f9","name":"Chick Backpack","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-09-17T22:31:29.012Z"}
+{"section":"petwear","id":"6a7f7fe041eb96d50630a1f2","name":"Aztec Crown","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-08-14T20:51:44.161Z"}
+{"section":"petwear","id":"68d2880c5ddab6f21778bb76","name":"Bear Hood","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-01-23T14:17:53.462Z"}
+{"section":"petwear","id":"6a7f7b0b41eb96d50630a1e6","name":"Winter Bow Wings","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-09-26T15:50:26.609Z"}
+{"section":"petwear","id":"6add0a2427f127cc0e891aed","name":"Galaxy Explorer Helmet","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:42:28.761Z"}
+{"section":"petwear","id":"6aa481c927f127cc0e891327","name":"Candy Cane Wings","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:33:45.490Z"}
+{"section":"petwear","id":"6aa47c1c27f127cc0e89131a","name":"Macaw Wings","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:09:32.804Z"}
+{"section":"petwear","id":"6a7f802541eb96d50630a1f3","name":"Cheese Hat","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-08-14T20:52:53.994Z"}
+{"section":"petwear","id":"6a760d9641eb96d50630a00f","name":"Elf Shoes","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-08-07T16:53:42.581Z"}
+{"section":"petwear","id":"6a760db941eb96d50630a010","name":"Elf Bandana","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-08-07T16:54:17.943Z"}
+{"section":"petwear","id":"6a7f7fb641eb96d50630a1f1","name":"Viking Helmet","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-08-14T20:51:02.480Z"}
+{"section":"petwear","id":"6a7f7e7741eb96d50630a1eb","name":"Modern Jetpack","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-08-14T20:45:43.770Z"}
+{"section":"petwear","id":"6a7f7c9a41eb96d50630a1e9","name":"Energy Wings","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-08-14T20:37:46.252Z"}
+{"section":"petwear","id":"6a7f7c4541eb96d50630a1e8","name":"Sakura Scythe","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-08-14T20:36:21.436Z"}
+{"section":"petwear","id":"6a7f7b7441eb96d50630a1e7","name":"Fantastical Wings","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-09-26T15:50:26.608Z"}
+{"section":"petwear","id":"684ff7f9f8879759774dcc30","name":"Mule Baskets","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T19:33:28.536Z"}
+{"section":"petwear","id":"68d2862f5ddab6f21778bb6c","name":"Candy Cane (Pet Wear)","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:33:56.734Z"}
+{"section":"petwear","id":"68d28b645ddab6f21778bb83","name":"Santa's Bow","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-01-01T14:40:07.013Z"}
+{"section":"petwear","id":"6976038ffc680d64e0e861fa","name":"Eaten Donut","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:35:20.563Z"}
+{"section":"petwear","id":"68d28af05ddab6f21778bb81","name":"Bee Hive","value":"0.002","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:14:04.340Z"}
+{"section":"petwear","id":"68d287865ddab6f21778bb73","name":"Heart Hat","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-01-01T14:39:55.026Z"}
+{"section":"petwear","id":"68d1aec25ddab6f21778bb5b","name":"Heart Lock Necklace","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:37:20.215Z"}
+{"section":"petwear","id":"6a0af51541eb96d506308fc5","name":"Glormy Backpack","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-05-18T11:16:37.329Z"}
+{"section":"petwear","id":"68d2896a5ddab6f21778bb7c","name":"Chick Hat","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-09-14T15:09:19.193Z"}
+{"section":"petwear","id":"684186c808e3d3b12d3803ee","name":"Pink Butterfly Wings","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"6a68fd0741eb96d506309c82","name":"Unfortunate Eyelashes","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-11T09:48:02.275Z"}
+{"section":"petwear","id":"68d287b55ddab6f21778bb74","name":"Heart Ribbon","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:38:22.127Z"}
+{"section":"petwear","id":"6add09dd27f127cc0e891aec","name":"Crescent Moon Head Ornament","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:41:17.575Z"}
+{"section":"petwear","id":"6add0a8327f127cc0e891aee","name":"Growing Flower Hat","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:44:03.072Z"}
+{"section":"petwear","id":"6add098727f127cc0e891aeb","name":"Bone Wings","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:39:51.979Z"}
+{"section":"petwear","id":"6add0ae427f127cc0e891aef","name":"Culinary Wizard Hat","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:45:40.331Z"}
+{"section":"petwear","id":"6aa4820a27f127cc0e891328","name":"RB Battles Trophy Hat","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:34:50.001Z"}
+{"section":"petwear","id":"6add0c6a27f127cc0e891af4","name":"Eco Orange Maple Cape","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:52:10.582Z"}
+{"section":"petwear","id":"6aa4815727f127cc0e891325","name":"Gingerbread Wings","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:31:51.924Z"}
+{"section":"petwear","id":"6aa47fb327f127cc0e891323","name":"Halloween Green Zombie Bat Wings","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:24:51.069Z"}
+{"section":"petwear","id":"68d28b335ddab6f21778bb82","name":"Mystic Wing Crown","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:13:47.080Z"}
+{"section":"petwear","id":"68d289115ddab6f21778bb7b","name":"Leaf Hat","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:16:07.635Z"}
+{"section":"petwear","id":"6a68fdcc41eb96d506309c85","name":"Love Letter","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-08-18T21:50:34.416Z"}
+{"section":"petwear","id":"68daa2cb5ddab6f21778bbad","name":"Pink Hightops","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"68d286b95ddab6f21778bb6f","name":"Candy Corn Hat","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-09-26T10:58:19.224Z"}
+{"section":"petwear","id":"6a7f7f2f41eb96d50630a1ee","name":"Cheesecake Hat","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-08-14T20:48:47.244Z"}
+{"section":"petwear","id":"697d1487fc680d64e0e8633e","name":"Flying Fairy","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"6a760e8341eb96d50630a013","name":"Festive Antlers","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-08-07T16:57:39.930Z"}
+{"section":"petwear","id":"6841874708e3d3b12d3803f0","name":"Gold Tiara","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"68daa2fd5ddab6f21778bbae","name":"Black Hightops","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:46:43.807Z"}
+{"section":"petwear","id":"6a68fd8741eb96d506309c84","name":"Red & Yellow Beads","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-07-28T19:05:43.886Z"}
+{"section":"petwear","id":"6a68fd5341eb96d506309c83","name":"Purple & Green Beads","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-07-28T19:04:51.471Z"}
+{"section":"petwear","id":"6858c7dbf8879759774dcc53","name":"Festive Stocking Shoes","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:36:35.188Z"}
+{"section":"petwear","id":"6a760e0041eb96d50630a011","name":"Cat Backpack","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:49:41.453Z"}
+{"section":"petwear","id":"6add0c1927f127cc0e891af3","name":"Solar System Necklace","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:50:49.168Z"}
+{"section":"petwear","id":"6add0bd127f127cc0e891af2","name":"Dog Backpack","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:49:37.602Z"}
+{"section":"petwear","id":"6add0b7727f127cc0e891af1","name":"Silly Duck Hat","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:48:07.771Z"}
+{"section":"petwear","id":"6add0b2327f127cc0e891af0","name":"Rainbow Dragon Hat","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-24T19:46:43.264Z"}
+{"section":"petwear","id":"6a3ec13341eb96d506309715","name":"Aestus Mane","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-07-12T19:21:53.242Z"}
+{"section":"petwear","id":"6841877808e3d3b12d3803f1","name":"Gold Circle Glasses","value":"0.001","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"68d1aef25ddab6f21778bb5c","name":"Ghost Hat","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:37:28.771Z"}
+{"section":"petwear","id":"6a7f7cf541eb96d50630a1ea","name":"Snow Cloud Wings","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:10:10.567Z"}
+{"section":"petwear","id":"697d1425fc680d64e0e8633c","name":"Rotating Periscope","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"6aa4818927f127cc0e891326","name":"Swamp Mist Wings","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:32:41.360Z"}
+{"section":"petwear","id":"6858c89df8879759774dcc56","name":"Festive Scarf","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:38:04.118Z"}
+{"section":"petwear","id":"697d13fdfc680d64e0e8633b","name":"Security Spotlight","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"68d285b05ddab6f21778bb6b","name":"Knitted Pumpkin Hat","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-01-01T12:58:50.811Z"}
+{"section":"petwear","id":"68d28b865ddab6f21778bb84","name":"Founder's Crown","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:47:18.767Z"}
+{"section":"petwear","id":"68d3b4b97bfdac9b0d86a623","name":"Marshmallow Friend","value":"0.001","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:17:04.096Z"}
+{"section":"petwear","id":"68f3538a84e2f0b23e5c0165","name":"Human Feet Shoes","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:46:37.393Z"}
+{"section":"petwear","id":"6add08d027f127cc0e891aea","name":"Bunch Of Balloons","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-24T20:05:12.715Z"}
+{"section":"petwear","id":"6a760e4a41eb96d50630a012","name":"Yellow Designer Backpack","value":"0.0002","demand":"Low","lastUpdatedAt":"$D2026-09-09T15:12:55.747Z"}
+{"section":"gifts","id":"65cf542d7ca8946035cc5723","name":"Premium Monkey Box","value":"0.175","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:11:43.365Z"}
+{"section":"gifts","id":"64e5db30dba250a806f0e0cb","name":"Golden Gift","value":"0.15","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:14:52.813Z"}
+{"section":"gifts","id":"65cf85217ca8946035cc5726","name":"Christmas Gift","value":"0.085","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:14:59.514Z"}
+{"section":"gifts","id":"65cf82d97ca8946035cc5725","name":"Rat Box","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:12:16.688Z"}
+{"section":"gifts","id":"681ca792e86a204e8bb964a9","name":"Golden Mistletoe","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2025-12-28T13:27:33.193Z"}
+{"section":"gifts","id":"684f142ef8879759774dcc27","name":"Monkey Box","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:25:30.783Z"}
+{"section":"gifts","id":"66e8f5c3e8981c25c181c9ca","name":"Pet Handler Pro Certificate","value":"0.013","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:51.744Z"}
+{"section":"gifts","id":"684f15ccf8879759774dcc28","name":"Premium Gorilla Box","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:24:49.311Z"}
+{"section":"gifts","id":"684e1995f8879759774dcc20","name":"Premium Capuchin Box","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:25:45.465Z"}
+{"section":"gifts","id":"684e1a85f8879759774dcc22","name":"Premium Gibbon Box","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:28:33.811Z"}
+{"section":"gifts","id":"65cf551a7ca8946035cc5724","name":"Bat Box","value":"0.007","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:25:15.980Z"}
+{"section":"gifts","id":"65d0bd124d0a14b1f9e0587a","name":"1000 Bucks Silk Bag","value":"0.007","demand":"Medium","lastUpdatedAt":"$D2026-06-13T11:55:32.779Z"}
+{"section":"gifts","id":"684e1adef8879759774dcc23","name":"Hare Box","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:35:48.981Z"}
+{"section":"gifts","id":"684e1b82f8879759774dcc24","name":"Hermit Crab Box","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:35:59.414Z"}
+{"section":"gifts","id":"684e1738f8879759774dcc1c","name":"Walrus Box","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:35:32.443Z"}
+{"section":"gifts","id":"684e17b2f8879759774dcc1d","name":"Duckling Box","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:35:48.882Z"}
+{"section":"gifts","id":"68e5651507c3fcbaa65f19ce","name":"Regal Wing Chest","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:35:40.131Z"}
+{"section":"gifts","id":"689e5a376c38d5e9f6f1370a","name":"Wolf Box","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:35:58.183Z"}
+{"section":"gifts","id":"65d089d74d0a14b1f9e05878","name":"Special Lunar New Year Gift Box","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-11-21T15:16:38.495Z"}
+{"section":"gifts","id":"68660b2ed9913f89a9a6df73","name":"Halloween Mummy Cat Box","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-17T10:37:50.551Z"}
+{"section":"gifts","id":"684e19f4f8879759774dcc21","name":"Easter Eggy Box","value":"0.004","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:29:37.165Z"}
+{"section":"gifts","id":"68aa21350a3094ef8139ff40","name":"Pony Box","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:32:01.349Z"}
+{"section":"gifts","id":"68aa22e50a3094ef8139ff43","name":"Scarecrow Box","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2025-12-03T20:30:23.673Z"}
+{"section":"gifts","id":"68aa210a0a3094ef8139ff3f","name":"Moon Bear Box","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-05-17T17:20:53.538Z"}
+{"section":"gifts","id":"68aa234e0a3094ef8139ff44","name":"Halloween Chick Box","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:30:39.092Z"}
+{"section":"gifts","id":"68aa20a50a3094ef8139ff3e","name":"Lunar Tiger Box","value":"0.003","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:34:41.137Z"}
+{"section":"gifts","id":"68aa22270a3094ef8139ff42","name":"Standard Capuchin Box","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-01-11T15:33:15.926Z"}
+{"section":"gifts","id":"684e1889f8879759774dcc1e","name":"Ox Box","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:35:09.847Z"}
+{"section":"gifts","id":"6b01b5fd27f127cc0e892174","name":"Lunar New Year Gift Box","value":"0.0025","demand":"Medium","lastUpdatedAt":"$D2026-11-21T15:17:17.542Z"}
+{"section":"gifts","id":"68aa21a30a3094ef8139ff41","name":"Standard Gorilla Box","value":"0.002","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:31:26.521Z"}
+{"section":"gifts","id":"68aa23c40a3094ef8139ff45","name":"Standard Gibbon Box","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2025-12-03T20:34:59.651Z"}
+{"section":"gifts","id":"6942bf630e2d3da220d657cc","name":"2D Box","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:34:55.656Z"}
+{"section":"gifts","id":"6ac935b427f127cc0e891724","name":"Kaijunior Box","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-09T18:43:00.266Z"}
+{"section":"gifts","id":"6ac9364027f127cc0e891726","name":"Ice Tray","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-09T18:45:20.728Z"}
+{"section":"gifts","id":"6ac9369827f127cc0e891727","name":"Kelp Raider Box","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-09T18:46:48.130Z"}
+{"section":"gifts","id":"6ac936c627f127cc0e891728","name":"Spider Gift","value":"0.0008","demand":"Low","lastUpdatedAt":"$D2026-10-09T18:47:34.385Z"}
+{"section":"gifts","id":"6ac9377f27f127cc0e89172a","name":"Box of Jokes","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-09T18:50:39.633Z"}
+{"section":"gifts","id":"6962a2e40e2d3da220d65deb","name":"Admin Abuse Box","value":"0.0003","demand":"Low","lastUpdatedAt":"$D2026-06-24T11:58:11.225Z"}
+{"section":"gifts","id":"6ac935ff27f127cc0e891725","name":"Aberdeen Angus Box","value":"0.00025","demand":"Low","lastUpdatedAt":"$D2026-10-09T18:44:15.521Z"}
+{"section":"gifts","id":"6ac90b3427f127cc0e89171f","name":"Poltergeist Box","value":"0.0002","demand":"Low","lastUpdatedAt":"$D2026-10-15T11:48:55.006Z"}
+{"section":"gifts","id":"6ac9371e27f127cc0e891729","name":"Rubber Ducky Box","value":"0.00015","demand":"Low","lastUpdatedAt":"$D2026-10-09T18:49:02.089Z"}
+{"section":"gifts","id":"6ac907d927f127cc0e89171b","name":"Choccybunny Box","value":"0.0001","demand":"Low","lastUpdatedAt":"$D2026-10-09T15:27:21.125Z"}
+{"section":"gifts","id":"6ac9080927f127cc0e89171c","name":"Oakee Box","value":"0.0001","demand":"Low","lastUpdatedAt":"$D2026-10-09T15:28:09.657Z"}
+{"section":"toys","id":"64d44b63110e894cb96c268a","name":"Rainbow Rattle","value":"11.75","demand":"Medium","lastUpdatedAt":"$D2026-11-06T12:56:23.472Z"}
+{"section":"toys","id":"64d44aaf110e894cb96c2689","name":"Candy Cannon","value":"1.3","demand":"Medium","lastUpdatedAt":"$D2026-09-01T14:34:43.164Z"}
+{"section":"toys","id":"64d5056c53f0d49edb9f1be7","name":"Flying Broomstick","value":"0.51","demand":"Medium","lastUpdatedAt":"$D2026-10-16T13:16:40.058Z"}
+{"section":"toys","id":"64d5058953f0d49edb9f1be8","name":"Tombstone Ghostify","value":"0.26","demand":"Medium","lastUpdatedAt":"$D2026-09-26T15:32:36.822Z"}
+{"section":"toys","id":"6588f785d677a0140255eea7","name":"Pumpkin","value":"0.075","demand":"Medium","lastUpdatedAt":"$D2026-04-12T17:45:59.363Z"}
+{"section":"toys","id":"64d726ca11e8c106b47e7bc5","name":"Chinese Lantern","value":"0.05","demand":"Medium","lastUpdatedAt":"$D2026-04-19T12:10:58.622Z"}
+{"section":"toys","id":"689e5acf6c38d5e9f6f1370b","name":"Cherry Blossom Hang Glider","value":"0.036","demand":"Medium","lastUpdatedAt":"$D2026-06-27T12:17:31.526Z"}
+{"section":"toys","id":"681c7376df6b075db726f0c4","name":"Tea Party Set","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2025-12-03T14:31:30.961Z"}
+{"section":"toys","id":"6851b10df8879759774dcc39","name":"Teddy Skele","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-05-28T12:35:38.371Z"}
+{"section":"toys","id":"689e95cd2eb5b0faad552ca0","name":"Heart Rattle","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2025-12-03T14:35:26.095Z"}
+{"section":"toys","id":"693839ea4f9018125d13c78f","name":"Wing Hang Glider","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2026-06-27T12:17:35.302Z"}
+{"section":"toys","id":"684d9495f8879759774dcc16","name":"Unicorn Plush","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2026-09-22T14:50:37.119Z"}
+{"section":"toys","id":"65895ce1d677a0140255eeaa","name":"Hugging Egg","value":"0.015","demand":"Low","lastUpdatedAt":"$D2026-09-06T14:58:03.709Z"}
+{"section":"toys","id":"681ca7b5e86a204e8bb964aa","name":"Tea Party Chair","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2025-12-03T14:37:53.725Z"}
+{"section":"toys","id":"681b735ddf6b075db726f0bb","name":"Glider","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:26:49.977Z"}
+{"section":"toys","id":"69383a214f9018125d13c790","name":"Sunrise Hang Glider","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2026-03-01T20:10:17.870Z"}
+{"section":"toys","id":"68fd0cab97da5e8391352483","name":"Skeleton Winged Glider","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2026-03-05T12:19:10.244Z"}
+{"section":"toys","id":"684d8435f8879759774dcbff","name":"Panda Pal","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:27:57.629Z"}
+{"section":"toys","id":"68d28ce75ddab6f21778bb86","name":"Pumpkin Rattle","value":"0.01","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:27:00.131Z"}
+{"section":"toys","id":"68d288675ddab6f21778bb78","name":"Witches Wand","value":"0.01","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:29:07.714Z"}
+{"section":"toys","id":"693c4777dd8870be9ddcd251","name":"Frosty Glow Mega Neon Paint","value":"0.007","demand":"High","lastUpdatedAt":"$D2026-11-27T16:28:45.643Z"}
+{"section":"toys","id":"69be50f2cd7e6c4941e2a518","name":"Candyfloss Mega Neon Paint","value":"0.007","demand":"High","lastUpdatedAt":"$D2026-11-27T16:29:20.566Z"}
+{"section":"toys","id":"6a3ec00a41eb96d506309711","name":"Campfire Stories Mega Neon Paint","value":"0.007","demand":"High","lastUpdatedAt":"$D2026-11-27T16:30:18.554Z"}
+{"section":"toys","id":"66b85ae396790598c3407220","name":"Staff Ingredient","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2025-12-03T15:06:51.264Z"}
+{"section":"toys","id":"684e1600f8879759774dcc1a","name":"Zombie Buffalo Plush","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:26:05.963Z"}
+{"section":"toys","id":"68507568f8879759774dcc34","name":"Celebration Firework Launcher","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:28:39.916Z"}
+{"section":"toys","id":"6851aefbf8879759774dcc37","name":"Hot Cocoa Stand","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-09-26T09:57:00.676Z"}
+{"section":"toys","id":"684d4ec5f8879759774dcbfb","name":"Cat Plush","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-13T13:38:10.164Z"}
+{"section":"toys","id":"6aca136827f127cc0e891756","name":"Golden Goblet","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-10-10T12:12:56.096Z"}
+{"section":"toys","id":"68a10e0300b7a7359e9342be","name":"Creator Rattle (NewFissy)","value":"0.006","demand":"Low","lastUpdatedAt":"$D2025-12-03T15:08:10.492Z"}
+{"section":"toys","id":"68a10dc200b7a7359e9342bd","name":"Creator Rattle (Bethink)","value":"0.006","demand":"Low","lastUpdatedAt":"$D2025-12-03T15:07:34.629Z"}
+{"section":"toys","id":"6b09af1427f127cc0e8922c5","name":"Hooray Pink Mega Neon Paint","value":"0.006","demand":"High","lastUpdatedAt":"$D2026-11-27T16:25:56.085Z"}
+{"section":"toys","id":"68ea2404c2b440326ceec7b9","name":"Halloween Slime Mega Neon Paint","value":"0.006","demand":"High","lastUpdatedAt":"$D2026-11-27T16:32:26.011Z"}
+{"section":"toys","id":"6b01712027f127cc0e89213b","name":"Solar Burst Mega Neon Paint","value":"0.006","demand":"High","lastUpdatedAt":"$D2026-11-21T10:23:28.762Z"}
+{"section":"toys","id":"6b09aefd27f127cc0e8922c4","name":"Crimson Heatwave Mega Neon Paint","value":"0.006","demand":"High","lastUpdatedAt":"$D2026-11-27T16:25:33.013Z"}
+{"section":"toys","id":"6850756df8879759774dcc35","name":"Homeing Rocket","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:30:09.563Z"}
+{"section":"toys","id":"6ad49bd327f127cc0e891952","name":"Blue Boohoo Mega Neon Paint","value":"0.0055","demand":"High","lastUpdatedAt":"$D2026-10-19T13:08:43.756Z"}
+{"section":"toys","id":"684d87bef8879759774dcc01","name":"Santa Throne","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:32:44.533Z"}
+{"section":"toys","id":"6aca174227f127cc0e891765","name":"Jackhammer","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:45:22.897Z"}
+{"section":"toys","id":"6abe4aa027f127cc0e89160b","name":"Banjo","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-10-01T11:57:20.985Z"}
+{"section":"toys","id":"68531539f8879759774dcc44","name":"Dance Arcade Stand","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:57:00.676Z"}
+{"section":"toys","id":"684d9037f8879759774dcc0f","name":"Magic House Door","value":"0.005","demand":"Medium","lastUpdatedAt":"$D2026-09-17T22:33:40.449Z"}
+{"section":"toys","id":"68cdb7d15ddab6f21778bb43","name":"Rose Quartz Glow Mega Neon Paint","value":"0.0045","demand":"High","lastUpdatedAt":"$D2026-11-27T16:30:18.554Z"}
+{"section":"toys","id":"68cdb8315ddab6f21778bb44","name":"Tropical Surge Mega Neon Paint","value":"0.0045","demand":"High","lastUpdatedAt":"$D2026-11-27T16:30:18.554Z"}
+{"section":"toys","id":"68cdb8a05ddab6f21778bb45","name":"Velvet Fuchsia Mega Neon Paint","value":"0.0045","demand":"High","lastUpdatedAt":"$D2026-11-27T16:30:18.554Z"}
+{"section":"toys","id":"68cdb8f35ddab6f21778bb46","name":"Amethyst Skies Mega Neon Paint","value":"0.0045","demand":"High","lastUpdatedAt":"$D2026-11-27T16:30:18.554Z"}
+{"section":"toys","id":"68cdb9375ddab6f21778bb47","name":"Electric Tide Mega Neon Paint","value":"0.0045","demand":"High","lastUpdatedAt":"$D2026-11-27T16:30:18.554Z"}
+{"section":"toys","id":"68cdb97d5ddab6f21778bb48","name":"Candy Flare Mega Neon Paint","value":"0.0045","demand":"High","lastUpdatedAt":"$D2026-11-27T16:30:18.554Z"}
+{"section":"toys","id":"68a10e2e00b7a7359e9342bf","name":"Anna Rattle","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:28:37.658Z"}
+{"section":"toys","id":"6858c327f8879759774dcc51","name":"Discosplosion","value":"0.0045","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:32:09.385Z"}
+{"section":"toys","id":"683dde3d08e3d3b12d3803e7","name":"Ice Saber","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:31:35.267Z"}
+{"section":"toys","id":"6aca13ae27f127cc0e891757","name":"Whoopee Cushion","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:30:06.197Z"}
+{"section":"toys","id":"684e1544f8879759774dcc17","name":"Elephant Plush","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:27:29.479Z"}
+{"section":"toys","id":"68d28f635ddab6f21778bb87","name":"Bunny Plush","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:28:48.985Z"}
+{"section":"toys","id":"685314a2f8879759774dcc3f","name":"Puppy Plush","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:31:46.323Z"}
+{"section":"toys","id":"684d4d29f8879759774dcbf5","name":"Llama Plush","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:30:26.053Z"}
+{"section":"toys","id":"696aa3e10e2d3da220d65f50","name":"Chick Plush","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:29:50.110Z"}
+{"section":"toys","id":"6abe497d27f127cc0e891608","name":"Crossbow Grappling Hook","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"6aa4832a27f127cc0e89132a","name":"Compass","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-10-09T14:15:05.037Z"}
+{"section":"toys","id":"6aca178227f127cc0e891766","name":"Fancy Umbrella","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:46:26.831Z"}
+{"section":"toys","id":"684e154ff8879759774dcc18","name":"Croc Plush","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:30:34.441Z"}
+{"section":"toys","id":"684e1628f8879759774dcc1b","name":"Easter Bunny Plush","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:28:24.959Z"}
+{"section":"toys","id":"684d93e3f8879759774dcc15","name":"Phoenix Plush","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-09-17T22:34:08.998Z"}
+{"section":"toys","id":"6aca156c27f127cc0e89175d","name":"Donut Throw Toy","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:37:32.915Z"}
+{"section":"toys","id":"68b0bb89bf89349218f57954","name":"Rainbow Wand","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:32:00.397Z"}
+{"section":"toys","id":"6aa482d727f127cc0e891329","name":"Starpower Wand","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:04:15.587Z"}
+{"section":"toys","id":"6aca17de27f127cc0e891767","name":"Football Throw Toy","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:47:58.369Z"}
+{"section":"toys","id":"6853151ef8879759774dcc43","name":"Cotton Candy Stand","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:57:00.676Z"}
+{"section":"toys","id":"6abe4a1b27f127cc0e891609","name":"Ferris Wheel Propeller","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"697d1beefc680d64e0e86343","name":"Unicorn Leash","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"6858c1e8f8879759774dcc4c","name":"Netzooka","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-10T15:45:41.276Z"}
+{"section":"toys","id":"685314aef8879759774dcc40","name":"Polar Bear Plush","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:30:56.185Z"}
+{"section":"toys","id":"6abe4a6627f127cc0e89160a","name":"Skeleton Pogo Stick","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"6aca124b27f127cc0e891755","name":"Pro Ghost Blaster","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"684d88a3f8879759774dcc05","name":"Octopus Plush","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:32:20.145Z"}
+{"section":"toys","id":"6aca1ee827f127cc0e891786","name":"Horse Plush","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:18:00.961Z"}
+{"section":"toys","id":"6aca1bfc27f127cc0e891778","name":"Fancy Balloon","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:05:32.403Z"}
+{"section":"toys","id":"6aca1bcd27f127cc0e891777","name":"Balloons","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:04:45.097Z"}
+{"section":"toys","id":"6aca1b1827f127cc0e891776","name":"Inflatable Sword","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:01:44.242Z"}
+{"section":"toys","id":"6aca1ae127f127cc0e891775","name":"Wooden Pogo","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:00:49.785Z"}
+{"section":"toys","id":"6aca184727f127cc0e891769","name":"Chocolate Bunny Balloon","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:49:43.906Z"}
+{"section":"toys","id":"6aca13ec27f127cc0e891758","name":"Scarab Crossbow Grappling Hook","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:31:08.366Z"}
+{"section":"toys","id":"6aca149f27f127cc0e89175a","name":"Ukulele","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:34:07.122Z"}
+{"section":"toys","id":"6aca153827f127cc0e89175c","name":"Skull Drum","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:36:40.820Z"}
+{"section":"toys","id":"6aca180d27f127cc0e891768","name":"Noob Balloon","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:48:45.055Z"}
+{"section":"toys","id":"6aca170327f127cc0e891764","name":"Rib Guitar","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:44:19.484Z"}
+{"section":"toys","id":"6aca15b727f127cc0e89175e","name":"Marshmallow Stand","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:38:47.728Z"}
+{"section":"toys","id":"68a1116b00b7a7359e9342c3","name":"Caticorn Rattle","value":"0.003","demand":"Low","lastUpdatedAt":"$D2025-12-03T15:20:28.277Z"}
+{"section":"toys","id":"6853150ff8879759774dcc42","name":"Snow Cone Stand","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:57:00.676Z"}
+{"section":"toys","id":"684e1901f8879759774dcc1f","name":"Classic Trade Stand","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-11-14T11:45:40.553Z"}
+{"section":"toys","id":"68a1104400b7a7359e9342c2","name":"Axe Rattle","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"684d850df8879759774dcc00","name":"Marsh Plush","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:30:10.414Z"}
+{"section":"toys","id":"68a10efa00b7a7359e9342c1","name":"Egg Rattle","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:04:15.587Z"}
+{"section":"toys","id":"68a1120300b7a7359e9342c4","name":"Christmas Cat Rattle","value":"0.003","demand":"Low","lastUpdatedAt":"$D2025-12-03T15:20:08.161Z"}
+{"section":"toys","id":"68a114f200b7a7359e9342c6","name":"Christmas Doge Rattle","value":"0.003","demand":"Low","lastUpdatedAt":"$D2025-12-03T15:23:27.940Z"}
+{"section":"toys","id":"6aca142627f127cc0e891759","name":"Ice Grapple","value":"0.00275","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:32:46.283Z"}
+{"section":"toys","id":"6aca188c27f127cc0e89176a","name":"Balloon","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:50:52.238Z"}
+{"section":"toys","id":"6aca18bb27f127cc0e89176b","name":"Rocket Pogo","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:51:39.253Z"}
+{"section":"toys","id":"6aca16c027f127cc0e891762","name":"Premium Camping Tent","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:43:12.551Z"}
+{"section":"toys","id":"6aca160c27f127cc0e89175f","name":"Dandelion Propeller","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:40:12.410Z"}
+{"section":"toys","id":"6aca1c2e27f127cc0e891779","name":"Banana Pogo","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:06:22.862Z"}
+{"section":"toys","id":"6aca14e227f127cc0e89175b","name":"Vampire Teeth Grappling Hook","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:35:14.248Z"}
+{"section":"toys","id":"68d287525ddab6f21778bb72","name":"Throwing Pumpkin","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"6aca1def27f127cc0e891781","name":"Squid Plush","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:13:51.705Z"}
+{"section":"toys","id":"68fd0b8997da5e8391352481","name":"Slimingo Feather Teleporter","value":"0.0025","demand":"Medium","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"6abe4adb27f127cc0e89160c","name":"Creepy Balloon","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"68a10e6100b7a7359e9342c0","name":"Money Rattle","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:31:36.521Z"}
+{"section":"toys","id":"6aca1c7427f127cc0e89177a","name":"Carrot Rattle","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:07:32.734Z"}
+{"section":"toys","id":"6858c1e2f8879759774dcc4b","name":"Cookie Dough Plush","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:33:46.911Z"}
+{"section":"toys","id":"6aca192027f127cc0e89176d","name":"Telescope Pogo","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:53:20.607Z"}
+{"section":"toys","id":"6aca18fa27f127cc0e89176c","name":"Festive Bells Balloon","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:52:42.435Z"}
+{"section":"toys","id":"6858c7e0f8879759774dcc54","name":"Reindeer Plush","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:15:07.863Z"}
+{"section":"toys","id":"6858c41cf8879759774dcc52","name":"Fall Corn Grappling Hook","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:26:30.513Z"}
+{"section":"toys","id":"6a3ec06041eb96d506309712","name":"Stygian Hang Glider","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"689e61276c38d5e9f6f13712","name":"Heart Plushie","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T14:07:46.204Z"}
+{"section":"toys","id":"684e15a3f8879759774dcc19","name":"Turkey Plush","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:04:15.587Z"}
+{"section":"toys","id":"6ac4fc0c27f127cc0e8916c0","name":"Orbweaver Glider","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-11T17:03:24.905Z"}
+{"section":"toys","id":"69b53bccfc680d64e0e86b1f","name":"Sour Glider","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"65d8b95a4d0a14b1f9e05881","name":"Hotdog Stand","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:57:00.676Z"}
+{"section":"toys","id":"6aca1cd927f127cc0e89177b","name":"Ornament Throw Toy","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:09:13.929Z"}
+{"section":"toys","id":"6858bccaf8879759774dcc49","name":"Banana Plush","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:15:07.864Z"}
+{"section":"toys","id":"6aca1f2027f127cc0e891787","name":"Candle","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:18:56.904Z"}
+{"section":"toys","id":"6aca1e5e27f127cc0e891783","name":"Elf Plush","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:15:42.562Z"}
+{"section":"toys","id":"68d1b7d05ddab6f21778bb63","name":"Dragon Balloon","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:33:28.086Z"}
+{"section":"toys","id":"6aca163227f127cc0e891760","name":"Marsh Balloon","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:40:50.911Z"}
+{"section":"toys","id":"65d8bd004d0a14b1f9e05882","name":"Lemonade Stand","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:57:00.676Z"}
+{"section":"toys","id":"684d4e16f8879759774dcbf6","name":"Heart Balloon","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-13T18:18:01.309Z"}
+{"section":"toys","id":"6aca16de27f127cc0e891763","name":"Premium Fire Pit","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:43:42.824Z"}
+{"section":"toys","id":"6aca168427f127cc0e891761","name":"Moon Viewing Bench","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:42:12.860Z"}
+{"section":"toys","id":"6aca197227f127cc0e89176e","name":"Briefcase Ingredient","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:54:42.497Z"}
+{"section":"toys","id":"6aca198f27f127cc0e89176f","name":"Cymbal Ingredient","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:55:11.753Z"}
+{"section":"toys","id":"6aca1a1927f127cc0e891772","name":"Kangaroo Pogo","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:57:29.764Z"}
+{"section":"toys","id":"6aca1cf527f127cc0e89177c","name":"Santa Rattle","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:09:41.636Z"}
+{"section":"toys","id":"6aca1d1827f127cc0e89177d","name":"Elf Rattle","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:10:16.608Z"}
+{"section":"toys","id":"6aca1d4d27f127cc0e89177e","name":"Donut Rattle","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:11:09.489Z"}
+{"section":"toys","id":"6aca1d7327f127cc0e89177f","name":"Ice Cream Plush","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:11:47.342Z"}
+{"section":"toys","id":"6858cbadf8879759774dcc5a","name":"Strawberry Toast Flying Disc","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:04:15.587Z"}
+{"section":"toys","id":"6aca1e1527f127cc0e891782","name":"Gift Throw Toy","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:14:29.022Z"}
+{"section":"toys","id":"6aca19f127f127cc0e891771","name":"Duck Balloon","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:56:49.078Z"}
+{"section":"toys","id":"6aca1eb527f127cc0e891785","name":"Sock Chew Toy","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:17:09.921Z"}
+{"section":"toys","id":"6aca1a5f27f127cc0e891773","name":"Sleigh Bells Rattle","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:58:39.981Z"}
+{"section":"toys","id":"6aca1dae27f127cc0e891780","name":"Camping Tent","value":"0.0008","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:12:46.144Z"}
+{"section":"toys","id":"6aca1e8a27f127cc0e891784","name":"Snowball Launcher","value":"0.0008","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:16:26.176Z"}
+{"section":"toys","id":"68cdadb05ddab6f21778bb42","name":"Paint Sealer","value":"0.00055","demand":"Medium","lastUpdatedAt":"$D2026-09-17T22:37:50.410Z"}
+{"section":"toys","id":"685314def8879759774dcc41","name":"Teddy Bear","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:04:15.587Z"}
+{"section":"toys","id":"6aca1f6227f127cc0e891788","name":"Carrot Friend Plushie","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:20:02.962Z"}
+{"section":"toys","id":"6aca19bd27f127cc0e891770","name":"Aestus Kite","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:55:57.115Z"}
+{"section":"toys","id":"6aca1a9d27f127cc0e891774","name":"S'mores Pogo Stick","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T10:59:41.013Z"}
+{"section":"toys","id":"6aa480d727f127cc0e891324","name":"Wallet Chew Toy","value":"0.0001","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:29:43.995Z"}
+{"section":"vehicles","id":"64e5d94cdba250a806f0e0ca","name":"Neon Black Scooter","value":"2.5","demand":"Medium","lastUpdatedAt":"$D2026-11-06T12:57:00.427Z"}
+{"section":"vehicles","id":"64fb063612a1eca080ae0b7b","name":"Ghost Vehicle","value":"0.19","demand":"Medium","lastUpdatedAt":"$D2026-08-14T13:44:12.966Z"}
+{"section":"vehicles","id":"654c6ee55f0e797d68ebba56","name":"Cloud Car","value":"0.17","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:35:54.164Z"}
+{"section":"vehicles","id":"65d36a9e4d0a14b1f9e0587e","name":"Super Jetpack","value":"0.14","demand":"Medium","lastUpdatedAt":"$D2026-09-26T15:33:53.526Z"}
+{"section":"vehicles","id":"64e177c672ae2045fa3ce7f5","name":"Rocket Sled","value":"0.14","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:37:02.738Z"}
+{"section":"vehicles","id":"65d368924d0a14b1f9e0587d","name":"Giant Cheetah Mount","value":"0.075","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:37:21.297Z"}
+{"section":"vehicles","id":"67df6729abae89b678a25c8c","name":"Bunny Carriage","value":"0.055","demand":"Medium","lastUpdatedAt":"$D2025-12-25T12:42:49.936Z"}
+{"section":"vehicles","id":"68a1177900b7a7359e9342ca","name":"Snow Snowboard","value":"0.055","demand":"Low","lastUpdatedAt":"$D2026-05-17T16:45:22.901Z"}
+{"section":"vehicles","id":"68d286815ddab6f21778bb6e","name":"Gold Snowboard","value":"0.055","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:01:46.082Z"}
+{"section":"vehicles","id":"68d286585ddab6f21778bb6d","name":"Ice Snowboard","value":"0.05","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:02:31.451Z"}
+{"section":"vehicles","id":"681f0146e86a204e8bb964ab","name":"Roblox Snowboard","value":"0.05","demand":"Low","lastUpdatedAt":"$D2026-06-16T18:04:31.826Z"}
+{"section":"vehicles","id":"684309ff08e3d3b12d3803fa","name":"Pink Neon Snowboard","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:05:40.361Z"}
+{"section":"vehicles","id":"68430b2408e3d3b12d3803fe","name":"White Neon Snowboard","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:04:38.287Z"}
+{"section":"vehicles","id":"68430a7708e3d3b12d3803fc","name":"Blue Neon Snowboard","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:04:49.360Z"}
+{"section":"vehicles","id":"64d70a0411e8c106b47e7bc4","name":"GoKart","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:03:43.575Z"}
+{"section":"vehicles","id":"64e5d7e7dba250a806f0e0c9","name":"Bathtub","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:03:14.964Z"}
+{"section":"vehicles","id":"683dde2608e3d3b12d3803e6","name":"Horse And Carriage","value":"0.035","demand":"Medium","lastUpdatedAt":"$D2026-06-27T12:17:01.315Z"}
+{"section":"vehicles","id":"68430a3408e3d3b12d3803fb","name":"Green Neon Snowboard","value":"0.0325","demand":"Medium","lastUpdatedAt":"$D2026-04-07T15:55:20.431Z"}
+{"section":"vehicles","id":"683ddda408e3d3b12d3803e3","name":"Shooting Star Board","value":"0.0325","demand":"Medium","lastUpdatedAt":"$D2026-06-24T11:56:16.358Z"}
+{"section":"vehicles","id":"683dddea08e3d3b12d3803e5","name":"Dragon Train","value":"0.025","demand":"Low","lastUpdatedAt":"$D2026-06-24T11:57:21.068Z"}
+{"section":"vehicles","id":"68d162a25ddab6f21778bb4d","name":"Neon Black Skateboard","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:05:22.000Z"}
+{"section":"vehicles","id":"68d422a25ddab6f21778bb96","name":"Glass Snowboard","value":"0.025","demand":"Low","lastUpdatedAt":"$D2026-06-27T12:17:11.594Z"}
+{"section":"vehicles","id":"681c7311df6b075db726f0c2","name":"Crescent Moon Car","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:06:16.105Z"}
+{"section":"vehicles","id":"681c7345df6b075db726f0c3","name":"Unicorn Cycle","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:06:55.589Z"}
+{"section":"vehicles","id":"68430ac008e3d3b12d3803fd","name":"Orange Neon Snowboard","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:05:49.281Z"}
+{"section":"vehicles","id":"65408b56e4e5e6a8f626cc26","name":"Mono-Moped","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-09-12T15:15:33.775Z"}
+{"section":"vehicles","id":"68d183775ddab6f21778bb53","name":"Flower Truck","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-04-13T10:41:38.133Z"}
+{"section":"vehicles","id":"684d8839f8879759774dcc03","name":"Horse Cycle","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:07:03.012Z"}
+{"section":"vehicles","id":"684f5f8bf8879759774dcc29","name":"Adopt Me Snowboard 1","value":"0.019","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:06:26.831Z"}
+{"section":"vehicles","id":"684f5f91f8879759774dcc2a","name":"Adopt Me Snowboard 2","value":"0.019","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:07:17.762Z"}
+{"section":"vehicles","id":"65100ff12a91e4fd3a9b325f","name":"Neon White Scooter","value":"0.0175","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:08:07.942Z"}
+{"section":"vehicles","id":"68d41fbe5ddab6f21778bb8e","name":"Neon White Skateboard","value":"0.0175","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:07:58.955Z"}
+{"section":"vehicles","id":"684d8b1af8879759774dcc08","name":"Convertible","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:02:00.560Z"}
+{"section":"vehicles","id":"68d41dbe5ddab6f21778bb89","name":"Neon Orange Skateboard","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:02:33.919Z"}
+{"section":"vehicles","id":"68d41e705ddab6f21778bb8a","name":"Neon Green Skateboard","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:02:40.460Z"}
+{"section":"vehicles","id":"683dddb208e3d3b12d3803e4","name":"Enchanted Broomstick","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:08:24.376Z"}
+{"section":"vehicles","id":"68d41ea55ddab6f21778bb8b","name":"Neon Blue Skateboard","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:03:17.565Z"}
+{"section":"vehicles","id":"68d41ece5ddab6f21778bb8c","name":"Neon Pink Skateboard","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:08:32.672Z"}
+{"section":"vehicles","id":"68d41ef95ddab6f21778bb8d","name":"Neon Red Skateboard","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:09:12.959Z"}
+{"section":"vehicles","id":"68d85cf45ddab6f21778bbab","name":"Gyrocopter","value":"0.0125","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:09:25.416Z"}
+{"section":"vehicles","id":"65d367df4d0a14b1f9e0587c","name":"Hot Tub Muscle Car","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2025-12-04T12:41:24.345Z"}
+{"section":"vehicles","id":"68d427eb5ddab6f21778bb9e","name":"Black Scooter","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2026-05-22T10:58:52.457Z"}
+{"section":"vehicles","id":"6510106a2a91e4fd3a9b3262","name":"Neon Orange Scooter","value":"0.0125","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:03:28.796Z"}
+{"section":"vehicles","id":"68d28a7b5ddab6f21778bb7f","name":"Rabbit Helicopter","value":"0.012","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:06:36.505Z"}
+{"section":"vehicles","id":"68d85c045ddab6f21778bba8","name":"Toy Rescue Helicopter","value":"0.012","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:07:28.288Z"}
+{"section":"vehicles","id":"651010502a91e4fd3a9b3261","name":"Neon Red Scooter","value":"0.012","demand":"Low","lastUpdatedAt":"$D2026-06-18T11:36:22.735Z"}
+{"section":"vehicles","id":"6510100e2a91e4fd3a9b3260","name":"Neon Green Scooter","value":"0.012","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:05:41.883Z"}
+{"section":"vehicles","id":"65100dc09ccf8f2d16cbf241","name":"Neon Blue Scooter","value":"0.012","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:09:41.094Z"}
+{"section":"vehicles","id":"65100d579ccf8f2d16cbf240","name":"Neon Pink Scooter","value":"0.012","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:10:30.255Z"}
+{"section":"vehicles","id":"6a3ec0f241eb96d506309714","name":"Ketchup and Mustard Jetpack","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-07-10T12:51:21.446Z"}
+{"section":"vehicles","id":"684d8824f8879759774dcc02","name":"Moped","value":"0.011","demand":"Low","lastUpdatedAt":"$D2026-05-17T17:07:54.266Z"}
+{"section":"vehicles","id":"683c38ee08e3d3b12d3803d0","name":"Flying Cloud","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:04:36.411Z"}
+{"section":"vehicles","id":"684d8862f8879759774dcc04","name":"Dogmobile","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-06-16T17:07:41.288Z"}
+{"section":"vehicles","id":"68d1ae8d5ddab6f21778bb59","name":"Doge Scooter","value":"0.01","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:10:16.795Z"}
+{"section":"vehicles","id":"68d1b8025ddab6f21778bb64","name":"Adopt Me Girl Scooter","value":"0.01","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:06:56.207Z"}
+{"section":"vehicles","id":"684d8e5df8879759774dcc0c","name":"Monocycle","value":"0.01","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:05:04.506Z"}
+{"section":"vehicles","id":"68d1b8255ddab6f21778bb65","name":"Adopt Me Boy Scooter","value":"0.01","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:06:51.333Z"}
+{"section":"vehicles","id":"68a0c5e000b7a7359e9342ba","name":"Cupcake Scooter","value":"0.01","demand":"Low","lastUpdatedAt":"$D2026-06-16T17:02:11.262Z"}
+{"section":"vehicles","id":"670b6b810932eb0782f3e0d1","name":"Pumpkin Carriage","value":"0.009","demand":"Low","lastUpdatedAt":"$D2026-05-17T17:16:15.276Z"}
+{"section":"vehicles","id":"684d8e2df8879759774dcc0b","name":"Donut Cycle","value":"0.008","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa44b1927f127cc0e8912e4","name":"Summer Spectacle","value":"0.007","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a0e36500b7a7359e9342bb","name":"Doge Skateboard","value":"0.007","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"689e1a046c38d5e9f6f13705","name":"Gingerbread Sleigh","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d1fcf6744bf82d9b7eb687","name":"Toxic Barrel","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6a3bcdbe41eb96d50630969e","name":"Street Drifter","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d1af395ddab6f21778bb5e","name":"Emoji Scooter","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"689e1be36c38d5e9f6f13708","name":"Cupid's Coupe","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68c2e36bf9a418ea3b4b0194","name":"Ice Scooter","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d421ab5ddab6f21778bb93","name":"Glass Skateboard","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6a3bcd8d41eb96d50630969d","name":"Regal Roller","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"684f6479f8879759774dcc2e","name":"Royal Crown Carriage","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6858c234f8879759774dcc4f","name":"Rose Petal Carriage","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d422505ddab6f21778bb95","name":"Glass Scooter","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d421f25ddab6f21778bb94","name":"Wood Skateboard","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d421515ddab6f21778bb92","name":"Gold Skateboard","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d421115ddab6f21778bb91","name":"Fidget Skateboard","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d4205e5ddab6f21778bb90","name":"Fissy Skateboard","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d420275ddab6f21778bb8f","name":"Bethink Skateboard","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d4275d5ddab6f21778bb9d","name":"Black Skateboard","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d426aa5ddab6f21778bb9a","name":"Pink Skateboard","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d4237a5ddab6f21778bb98","name":"Black Snowboard","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aad172027f127cc0e8913e5","name":"Gold Scooter","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d4243b5ddab6f21778bb99","name":"White Snowboard","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d427335ddab6f21778bb9c","name":"White Skateboard","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa45e3a27f127cc0e891317","name":"Melon Skateboard","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d164f25ddab6f21778bb4e","name":"Duck Scooter","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d426d25ddab6f21778bb9b","name":"Blue Skateboard","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a117a400b7a7359e9342cb","name":"Snowmobile","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d4298b5ddab6f21778bba1","name":"Blue Scooter","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d85c985ddab6f21778bbaa","name":"Ice Plane","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"685f2e27d9913f89a9a6df6f","name":"Crabby Cruiser","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa44c5b27f127cc0e8912e6","name":"Prehistoric Car","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d429025ddab6f21778bba0","name":"Pink Scooter","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68748676482a5d99a3df6aa4","name":"Shadow Rider","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d422e95ddab6f21778bb97","name":"Wood Scooter","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"684d8a76f8879759774dcc07","name":"Ice Cream Truck","value":"0.005","demand":"Medium","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d428815ddab6f21778bb9f","name":"White Scooter","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa4541527f127cc0e8912f5","name":"Festive Deliveries Present Truck","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d85d4a5ddab6f21778bbac","name":"Headless Horseman's Biplane","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d85c405ddab6f21778bba9","name":"Fossil Paw Helicopter","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"687486ff482a5d99a3df6aa5","name":"Halloween Black Ponycycle","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a115c800b7a7359e9342c7","name":"Daisymobile","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"684f60c6f8879759774dcc2b","name":"Blue Snowboard","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68c18851f9a418ea3b4b0192","name":"Husky Sled","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"689e1aed6c38d5e9f6f13706","name":"Emperor's Chariot","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"689e1e6f6c38d5e9f6f13709","name":"Flower Wagon","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6858c1f0f8879759774dcc4d","name":"Lavender Teapot Carriage","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa44aa727f127cc0e8912e3","name":"Firework Cycle","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a1182600b7a7359e9342cc","name":"Snowblower Toboggan","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"684d9161f8879759774dcc12","name":"Bubble Car","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"693c74dedd8870be9ddcd255","name":"Santa Copter","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68fd0c0397da5e8391352482","name":"Lava Racer","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68748931482a5d99a3df6aaa","name":"Wing Trunk Car","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"684d8c21f8879759774dcc0a","name":"Hoverboard","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa44e3627f127cc0e8912eb","name":"Magical Girl Car","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6851d81bf8879759774dcc3e","name":"Santa's Sleigh","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"684f63d2f8879759774dcc2c","name":"Royal Carriage","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"684f63daf8879759774dcc2d","name":"Princess Carriage","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"684f672af8879759774dcc2f","name":"Prince Carriage","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a0e56800b7a7359e9342bc","name":"Yellow Taxi Cab","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"689e1b516c38d5e9f6f13707","name":"Egg Delivery Machine","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"689ee9286c38d5e9f6f13714","name":"Black Cab","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6874874f482a5d99a3df6aa6","name":"Festive Deliveries Sleigh","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d1badf5ddab6f21778bb6a","name":"Paint Roller Truck","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d288405ddab6f21778bb77","name":"Hovertible","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a1169c00b7a7359e9342c9","name":"Dragonster","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a118a500b7a7359e9342ce","name":"Giant Snowball","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6858c1f6f8879759774dcc4e","name":"Ribcage Carriage","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a1163200b7a7359e9342c8","name":"Unicorn Zombie Ponycycle","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"689e62cd6c38d5e9f6f13713","name":"Traveling House","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"687489e0482a5d99a3df6aab","name":"Tiffany","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6713195b0932eb0782f3e0d4","name":"Axel","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"687488cc482a5d99a3df6aa9","name":"Douglas","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d1ba455ddab6f21778bb69","name":"Ice Queen Sleigh","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68d1b7975ddab6f21778bb62","name":"Shadow Dragon Skateboard","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6874881f482a5d99a3df6aa8","name":"Banana Car","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68c18921f9a418ea3b4b0193","name":"Choo Choo Train","value":"0.0025","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a183c000b7a7359e9342d0","name":"Hovercar","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa44f3d27f127cc0e8912ed","name":"Bee Shuttle","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa44efd27f127cc0e8912ec","name":"Celestial Carrier","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa44f8727f127cc0e8912ee","name":"Wizard Caravan","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa44fbb27f127cc0e8912ef","name":"Dapper Friend Carrier","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa44ca627f127cc0e8912e7","name":"Postie Van","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa4502d27f127cc0e8912f0","name":"Dino Truck","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa4590c27f127cc0e891302","name":"Unstable Triangle Car","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6a760ec841eb96d50630a015","name":"Festive Wagon","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"689e5f1a6c38d5e9f6f13710","name":"Imagination Box","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"68a1191900b7a7359e9342cf","name":"Candy Snowmobile","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45a0827f127cc0e891306","name":"Sunshine Chariot","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa4584227f127cc0e8912ff","name":"Lunar Muscle Car","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45cbe27f127cc0e891310","name":"Chairlift","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45c8c27f127cc0e89130f","name":"Clown Car","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45c6727f127cc0e89130e","name":"Camper Van","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa4588327f127cc0e891300","name":"Charon's Boat","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45ba727f127cc0e89130c","name":"Gingerbread Stunt Plane","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45b3127f127cc0e89130a","name":"Zamboni","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa44d3b27f127cc0e8912e8","name":"Canine Cruiser","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"68d2899f5ddab6f21778bb7d","name":"Hot Rod Sleigh","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"687487ca482a5d99a3df6aa7","name":"SUV","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"689e5eca6c38d5e9f6f1370f","name":"Heart Hoverboard","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"697d13d3fc680d64e0e8633a","name":"Micro Car","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"69d2ccf0d677162ac1d6e84e","name":"Inspector Sherbet Bus","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"69d2cd51d677162ac1d6e84f","name":"Gummy Biplane","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"687485e9482a5d99a3df6aa3","name":"Squirrel Car","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa44bf127f127cc0e8912e5","name":"Motorized Sofa","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"68a1185e00b7a7359e9342cd","name":"Snow Plow","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45cec27f127cc0e891311","name":"Waffle Wagon","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45afe27f127cc0e891309","name":"Hot Air Balloon","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45a8b27f127cc0e891307","name":"Spinning Teacup Vehicle","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45e9d27f127cc0e891319","name":"Speedboat","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa458bf27f127cc0e891301","name":"Bumper Car","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa45d4e27f127cc0e891313","name":"Beachgoer","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6ac4fcbf27f127cc0e8916c1","name":"Ghoul Mobile","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"68d151905ddab6f21778bb4c","name":"RGB Monster Truck","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"68d1506f5ddab6f21778bb4a","name":"RGB UFO","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"689e5f8d6c38d5e9f6f13711","name":"Dolphin Cruiser","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa4559627f127cc0e8912fb","name":"Powerbike","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"69de21e2d677162ac1d6e9da","name":"Latte Motorcycle","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa454c327f127cc0e8912f8","name":"Beach Buggy","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa4549027f127cc0e8912f7","name":"Classic American Car","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa4545327f127cc0e8912f6","name":"Personal Cannon Launcher","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa4538927f127cc0e8912f3","name":"Snow Globetrotter","value":"0.00125","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.524Z"}
+{"section":"vehicles","id":"6aa453c627f127cc0e8912f4","name":"Candy Camper","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T14:03:07.525Z"}
+{"section":"vehicles","id":"6aa45e6227f127cc0e891318","name":"Galactic Hoverboard","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T14:02:52.120Z"}
+{"section":"vehicles","id":"6aa45e0727f127cc0e891316","name":"Rift Rider","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T20:01:11.619Z"}
+{"section":"vehicles","id":"6aa45dc527f127cc0e891315","name":"Soccer Car","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T20:00:05.674Z"}
+{"section":"vehicles","id":"6aa45d1627f127cc0e891312","name":"Corsair Cruiser","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T19:57:10.977Z"}
+{"section":"vehicles","id":"6aa4576127f127cc0e8912fe","name":"Galleon","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T19:32:49.457Z"}
+{"section":"vehicles","id":"6aa45b6427f127cc0e89130b","name":"Landsailer","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T19:49:56.247Z"}
+{"section":"vehicles","id":"6aa45abb27f127cc0e891308","name":"Trireme","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T19:47:07.968Z"}
+{"section":"vehicles","id":"6aa4598b27f127cc0e891304","name":"Harvest Truck","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T19:42:03.956Z"}
+{"section":"vehicles","id":"6aa4595027f127cc0e891303","name":"Tractor","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T14:02:52.120Z"}
+{"section":"vehicles","id":"6aa456b127f127cc0e8912fc","name":"Tundra Exploration Machine","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T19:30:53.380Z"}
+{"section":"vehicles","id":"6aa459d927f127cc0e891305","name":"Camping Van","value":"0.0009","demand":"Low","lastUpdatedAt":"$D2026-10-10T14:02:52.120Z"}
+{"section":"vehicles","id":"6aa4531b27f127cc0e8912f2","name":"Stocked Santa Sleigh","value":"0.0008","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa44d6c27f127cc0e8912e9","name":"Witch's Caravan","value":"0.0008","demand":"Low","lastUpdatedAt":"$D2026-12-04T19:42:13.525Z"}
+{"section":"vehicles","id":"6aa45d9727f127cc0e891314","name":"Medieval Wagon","value":"0.0008","demand":"Low","lastUpdatedAt":"$D2026-09-11T20:48:19.520Z"}
+{"section":"vehicles","id":"6aa4550427f127cc0e8912f9","name":"Ruddy Duck Waddler","value":"0.0006","demand":"Low","lastUpdatedAt":"$D2026-09-11T20:48:19.520Z"}
+{"section":"vehicles","id":"6aa4555227f127cc0e8912fa","name":"Glyptodon Van","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-09-11T19:24:02.679Z"}
+{"section":"food","id":"6588f519d677a0140255eea6","name":"Water Walking Potion","value":"0.24","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:13:34.494Z"}
+{"section":"food","id":"65cf9bb07ca8946035cc572d","name":"Golden Leaf","value":"0.13","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:13:57.989Z"}
+{"section":"food","id":"64f192ae7196b4eb039ac09a","name":"Candy Cane","value":"0.12","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:14:12.518Z"}
+{"section":"food","id":"684464c408e3d3b12d380404","name":"Goldenrod Flower","value":"0.05","demand":"Medium","lastUpdatedAt":"$D2026-02-28T11:41:09.919Z"}
+{"section":"food","id":"6588fcd4d677a0140255eea9","name":"Snowflake Potion","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-04-12T17:55:24.141Z"}
+{"section":"food","id":"683ddcd608e3d3b12d3803dd","name":"Christmas Pudding Pup Bait","value":"0.035","demand":"Medium","lastUpdatedAt":"$D2026-12-03T15:35:09.144Z"}
+{"section":"food","id":"64d503ca53f0d49edb9f1be6","name":"Dim Sum","value":"0.0275","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:08:45.118Z"}
+{"section":"food","id":"69fdfd0641eb96d506308e78","name":"Super Age-Up Potion","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:16:17.703Z"}
+{"section":"food","id":"683ddd5508e3d3b12d3803e0","name":"Chocolate","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:11.773Z"}
+{"section":"food","id":"64f194bc7196b4eb039ac09b","name":"Heart Potion","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:28.839Z"}
+{"section":"food","id":"683ddd6308e3d3b12d3803e1","name":"Chocolate Egg","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:59.659Z"}
+{"section":"food","id":"69d0e4c1d677162ac1d6e7d7","name":"Golden Lettuce","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2026-04-30T12:32:59.692Z"}
+{"section":"food","id":"6739ba040932eb0782f3e0e0","name":"Sugar Skull Potion","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2026-09-06T14:51:31.100Z"}
+{"section":"food","id":"683ddd1a08e3d3b12d3803df","name":"Chocolate Drop","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:13:33.228Z"}
+{"section":"food","id":"69b94990fc680d64e0e86b9e","name":"Levitation Potion","value":"0.015","demand":"Low","lastUpdatedAt":"$D2026-08-29T14:24:07.627Z"}
+{"section":"food","id":"64d4cdc12050d1fdab2b4182","name":"Fly-A-Pet Potion","value":"0.013","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:37.202Z"}
+{"section":"food","id":"6588fb5bd677a0140255eea8","name":"Teleportation Potion","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-09-26T19:34:47.492Z"}
+{"section":"food","id":"685d66c3f8879759774dcc6d","name":"Broken Egg","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:56:47.379Z"}
+{"section":"food","id":"683ddcca08e3d3b12d3803dc","name":"Leaf","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:14:45.110Z"}
+{"section":"food","id":"683ddd9708e3d3b12d3803e2","name":"Chocolate Twist","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:16:19.807Z"}
+{"section":"food","id":"6851ae42f8879759774dcc36","name":"Baked Alaska Bait","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:17:31.710Z"}
+{"section":"food","id":"683ddd0d08e3d3b12d3803de","name":"Ice Tub","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:19:29.628Z"}
+{"section":"food","id":"64d4ce0b2050d1fdab2b4183","name":"Ride-A-Pet Potion","value":"0.007","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:28.474Z"}
+{"section":"food","id":"683ddbc908e3d3b12d3803d5","name":"Maple Leaf Treat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:05.926Z"}
+{"section":"food","id":"66e8f56ae8981c25c181c9c9","name":"Golden Petunia","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:00.674Z"}
+{"section":"food","id":"69f4c8c741eb96d506308d8d","name":"Golden Dandelion","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:51.142Z"}
+{"section":"food","id":"69612a910e2d3da220d65d93","name":"Golden Seed Ball","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:35.328Z"}
+{"section":"food","id":"65cf9c557ca8946035cc572e","name":"Golden Plantain","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:39.296Z"}
+{"section":"food","id":"683ddc9a08e3d3b12d3803db","name":"Golden Goldfish","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:59:08.891Z"}
+{"section":"food","id":"65cf9b687ca8946035cc572c","name":"Golden Clam","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:35.416Z"}
+{"section":"food","id":"65cf9ac97ca8946035cc572b","name":"Golden Bone","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:12.565Z"}
+{"section":"food","id":"683ddc1708e3d3b12d3803d7","name":"Golden Corn","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:09.836Z"}
+{"section":"food","id":"683ddc4608e3d3b12d3803d8","name":"Mud Ball","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-09-03T14:28:55.467Z"}
+{"section":"food","id":"683ddc5408e3d3b12d3803d9","name":"Diamond Lavender","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:49.729Z"}
+{"section":"food","id":"683ddc8908e3d3b12d3803da","name":"Golden Wheat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:42.360Z"}
+{"section":"food","id":"6aad5d8e27f127cc0e891409","name":"Kitty Biscuit","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-09-30T15:13:15.892Z"}
+{"section":"food","id":"69b949d5fc680d64e0e86b9f","name":"Cookie","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-03-17T12:32:21.525Z"}
+{"section":"food","id":"683ddc0908e3d3b12d3803d6","name":"Honey","value":"0.0045","demand":"Medium","lastUpdatedAt":"$D2026-08-09T19:25:44.121Z"}
+{"section":"food","id":"68d5585a5ddab6f21778bba3","name":"Ash Zebra Bait","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:23.497Z"}
+{"section":"food","id":"68d5595b5ddab6f21778bba5","name":"Flaming Zebra Bait","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:00.579Z"}
+{"section":"food","id":"68d559055ddab6f21778bba4","name":"Burnt Bites Bait","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:57:57.138Z"}
+{"section":"food","id":"68660dbfd9913f89a9a6df75","name":"Stars Egg","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:58:13.860Z"}
+{"section":"food","id":"68660d8dd9913f89a9a6df74","name":"Stripes Egg","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:58:24.868Z"}
+{"section":"food","id":"68660e09d9913f89a9a6df76","name":"Patterns Egg","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-04-21T18:47:12.300Z"}
+{"section":"food","id":"6b01704027f127cc0e89213a","name":"2x Bucks Potion","value":"0.0015","demand":"Medium","lastUpdatedAt":"$D2026-11-21T10:19:44.183Z"}
+{"section":"food","id":"689e05646c38d5e9f6f13701","name":"Taco","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:58:57.720Z"}
+{"section":"food","id":"68501ee9f8879759774dcc31","name":"Snapdragon Flower","value":"0.001","demand":"Low","lastUpdatedAt":"$D2025-12-03T21:22:59.838Z"}
+{"section":"food","id":"68d55a1a5ddab6f21778bba7","name":"Subzero Popsicle Bait","value":"0.001","demand":"Low","lastUpdatedAt":"$D2025-12-03T21:23:56.569Z"}
+{"section":"food","id":"68d559bd5ddab6f21778bba6","name":"Winter Deer Bait","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:59:09.581Z"}
+{"section":"food","id":"68d28ab55ddab6f21778bb80","name":"Shiver Cone Bait","value":"0.001","demand":"Low","lastUpdatedAt":"$D2025-12-03T21:22:54.062Z"}
+{"section":"food","id":"6858cbb1f8879759774dcc5b","name":"Strawberry Shortcake","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:59:03.691Z"}
+{"section":"food","id":"698f4b74fc680d64e0e86710","name":"Fire Horse Apple","value":"0.0002","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:59:22.634Z"}
+{"section":"strollers","id":"65cf91da7ca8946035cc5727","name":"Egg Stroller","value":"0.26","demand":"Medium","lastUpdatedAt":"$D2026-06-09T11:22:19.846Z"}
+{"section":"strollers","id":"65782628d92336c2891b6524","name":"Quad Stroller","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-08-30T13:57:18.438Z"}
+{"section":"strollers","id":"65cf930e7ca8946035cc5728","name":"Heart Stroller","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-06-13T11:55:08.968Z"}
+{"section":"strollers","id":"65cf94587ca8946035cc5729","name":"Vampire Stroller","value":"0.02","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"6851b426f8879759774dcc3d","name":"Race Car Stroller","value":"0.0175","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"6aca240727f127cc0e89179b","name":"Airplane Stroller","value":"0.015","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"6822ab31623c4b2f9976d15e","name":"Unicorn Stroller","value":"0.015","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"65cf991e7ca8946035cc572a","name":"Cradle Stroller","value":"0.015","demand":"Low","lastUpdatedAt":"$D2026-08-30T13:56:53.322Z"}
+{"section":"strollers","id":"681f01a1e86a204e8bb964ac","name":"Baby Basket Stroller","value":"0.014","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"6822ab67623c4b2f9976d160","name":"Bunny Stroller","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"684d8ba0f8879759774dcc09","name":"Floating Hand Stroller","value":"0.0125","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"68281a61623c4b2f9976d163","name":"Easter Egg Stroller","value":"0.0125","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"6822aba7623c4b2f9976d162","name":"Duck Stroller","value":"0.0125","demand":"Low","lastUpdatedAt":"$D2026-10-01T12:00:25.425Z"}
+{"section":"strollers","id":"684d4e5df8879759774dcbf8","name":"Half Egg Stroller","value":"0.0125","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"6822ab76623c4b2f9976d161","name":"Rainbow Stroller","value":"0.008","demand":"Low","lastUpdatedAt":"$D2026-11-06T14:11:54.687Z"}
+{"section":"strollers","id":"68d178a65ddab6f21778bb50","name":"Pizza Stroller","value":"0.0075","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"68bf1638f9a418ea3b4b0191","name":"Ice Cream Stroller","value":"0.007","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"6851b355f8879759774dcc3c","name":"Web Stroller","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:53:44.279Z"}
+{"section":"strollers","id":"68a3a663c7cf3791aa9028e0","name":"Cauldron Stroller","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:55:02.983Z"}
+{"section":"strollers","id":"6822ab21623c4b2f9976d15d","name":"French Fries Stroller","value":"0.006","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"683fb0e108e3d3b12d3803ec","name":"Popsicle Stroller","value":"0.0055","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"688b9e3dbb7d23b38231fc0d","name":"Trike Stroller","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"68d28ba85ddab6f21778bb85","name":"Cannon Stroller","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"688b9e30bb7d23b38231fc0c","name":"Flower Stroller","value":"0.0045","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"6822a2e7623c4b2f9976d15a","name":"Kangaroo Stroller","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"68d181085ddab6f21778bb52","name":"Strawberry Stroller","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"68d17a005ddab6f21778bb51","name":"Balloon Stroller","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"68a030636c38d5e9f6f13717","name":"Pumpkin Stroller","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"68d2cbf45ddab6f21778bb88","name":"Elephant Stroller","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"6851af94f8879759774dcc38","name":"Reindeer Stroller","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"6aca205627f127cc0e891789","name":"Palanquin Stroller","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:24:06.849Z"}
+{"section":"strollers","id":"6858bbadf8879759774dcc46","name":"Red Wagon Stroller","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:31:27.441Z"}
+{"section":"strollers","id":"689e5e3f6c38d5e9f6f1370e","name":"Banana Stroller","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"6aca253727f127cc0e8917a0","name":"Throne Stroller","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:44:55.301Z"}
+{"section":"strollers","id":"6aca207c27f127cc0e89178a","name":"Donut Stroller","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:24:44.986Z"}
+{"section":"strollers","id":"6aca24e527f127cc0e89179e","name":"Dog House Stroller","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:43:33.296Z"}
+{"section":"strollers","id":"6aca24c627f127cc0e89179d","name":"Hatched Egg Stroller","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:43:02.830Z"}
+{"section":"strollers","id":"6aca24a627f127cc0e89179c","name":"Egg Basket Stroller","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:42:30.191Z"}
+{"section":"strollers","id":"684d8feef8879759774dcc0e","name":"Triple Stroller","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:23:06.977Z"}
+{"section":"strollers","id":"6aca21f627f127cc0e891792","name":"Wheelbarrow Stroller","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:31:02.623Z"}
+{"section":"strollers","id":"6aca270227f127cc0e8917a9","name":"Droplet Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:52:34.467Z"}
+{"section":"strollers","id":"6aca250c27f127cc0e89179f","name":"Halloween Black Witch Hat Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:44:12.154Z"}
+{"section":"strollers","id":"6aca26dd27f127cc0e8917a8","name":"High Heel Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:51:57.505Z"}
+{"section":"strollers","id":"6aca227f27f127cc0e891793","name":"Drone Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:33:19.704Z"}
+{"section":"strollers","id":"6aca21b127f127cc0e891790","name":"Swan Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:29:53.911Z"}
+{"section":"strollers","id":"6aa4841627f127cc0e89132c","name":"Lunar New Year Rickshaw Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:43:34.408Z"}
+{"section":"strollers","id":"6aa4845827f127cc0e89132d","name":"Scarebear Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:44:40.359Z"}
+{"section":"strollers","id":"6aa483ac27f127cc0e89132b","name":"Tulip Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-09-11T22:41:48.535Z"}
+{"section":"strollers","id":"6aca21d627f127cc0e891791","name":"Tractor Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:30:30.210Z"}
+{"section":"strollers","id":"6aca216b27f127cc0e89178e","name":"Claw Machine Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:28:43.329Z"}
+{"section":"strollers","id":"6aca219227f127cc0e89178f","name":"Lunar Stroller","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:29:22.934Z"}
+{"section":"strollers","id":"6aca25f427f127cc0e8917a2","name":"Rocket Ship Stroller","value":"0.0008","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:48:04.578Z"}
+{"section":"strollers","id":"6aca275027f127cc0e8917ab","name":"Car Stroller","value":"0.0008","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:53:52.567Z"}
+{"section":"strollers","id":"6aca237527f127cc0e891799","name":"Toilet Stroller","value":"0.00075","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:37:25.993Z"}
+{"section":"strollers","id":"6aca239d27f127cc0e89179a","name":"UFO Stroller","value":"0.00075","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:38:05.452Z"}
+{"section":"strollers","id":"6aca235627f127cc0e891798","name":"S'mores Stroller","value":"0.00075","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:36:54.069Z"}
+{"section":"strollers","id":"6aca232d27f127cc0e891797","name":"Pea Pod Stroller","value":"0.00075","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:36:13.164Z"}
+{"section":"strollers","id":"6aca230527f127cc0e891796","name":"Hover Stroller","value":"0.00075","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:35:33.971Z"}
+{"section":"strollers","id":"6aca22df27f127cc0e891795","name":"Catapult Stroller","value":"0.00075","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:34:55.782Z"}
+{"section":"strollers","id":"6aca22a727f127cc0e891794","name":"Woodland Cradle Stroller","value":"0.00075","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:33:59.428Z"}
+{"section":"strollers","id":"6aca25d227f127cc0e8917a1","name":"Flower Cart Stroller","value":"0.0006","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:47:30.493Z"}
+{"section":"strollers","id":"6aca20e427f127cc0e89178c","name":"Snow Mobile Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:26:28.060Z"}
+{"section":"strollers","id":"6aca272e27f127cc0e8917aa","name":"Snow Globe Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:53:18.689Z"}
+{"section":"strollers","id":"6aca277927f127cc0e8917ac","name":"Double Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:54:33.530Z"}
+{"section":"strollers","id":"6aca27c027f127cc0e8917ad","name":"Froggy Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:55:44.192Z"}
+{"section":"strollers","id":"6aca280b27f127cc0e8917af","name":"Apple Barrel Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:56:59.368Z"}
+{"section":"strollers","id":"6aca27e627f127cc0e8917ae","name":"Snowman Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:56:22.942Z"}
+{"section":"strollers","id":"6aca26bf27f127cc0e8917a7","name":"Santa's Helper Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:51:27.912Z"}
+{"section":"strollers","id":"6aca269c27f127cc0e8917a6","name":"Pirate Captain Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:50:52.302Z"}
+{"section":"strollers","id":"6aca267b27f127cc0e8917a5","name":"Crystal Ball Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:50:19.602Z"}
+{"section":"strollers","id":"6aca265e27f127cc0e8917a4","name":"Takoyaki Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:49:50.930Z"}
+{"section":"strollers","id":"6aca262927f127cc0e8917a3","name":"Stocking Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:48:57.272Z"}
+{"section":"strollers","id":"6aca211627f127cc0e89178d","name":"Fall Wheelbarrow Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:27:18.046Z"}
+{"section":"strollers","id":"6aca20b427f127cc0e89178b","name":"Egyptian Chariot Stroller","value":"0.0005","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:25:40.986Z"}
+{"section":"strollers","id":"6aca282627f127cc0e8917b0","name":"Crate Stroller","value":"0.0004","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:57:26.903Z"}
+{"section":"strollers","id":"6aca285027f127cc0e8917b1","name":"Pelican Stroller","value":"0.0004","demand":"Low","lastUpdatedAt":"$D2026-10-10T11:58:08.211Z"}
+{"section":"eggs","id":"64cbbe5e2446bd991c4ed3bd","name":"Safari Egg","value":"1.55","demand":"Medium","lastUpdatedAt":"$D2026-11-19T16:54:38.764Z"}
+{"section":"eggs","id":"64cbbdc82446bd991c4ed3bb","name":"Jungle Egg","value":"0.5","demand":"Medium","lastUpdatedAt":"$D2026-11-06T12:55:50.649Z"}
+{"section":"eggs","id":"64cbbd122446bd991c4ed3b8","name":"Farm Egg","value":"0.475","demand":"Medium","lastUpdatedAt":"$D2026-11-19T16:54:48.308Z"}
+{"section":"eggs","id":"64d49358110e894cb96c268f","name":"Blue Egg","value":"0.24","demand":"Medium","lastUpdatedAt":"$D2026-09-19T14:32:29.436Z"}
+{"section":"eggs","id":"64d4996f110e894cb96c2691","name":"Pink Egg","value":"0.18","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:09:24.497Z"}
+{"section":"eggs","id":"64cbbca52446bd991c4ed3b5","name":"Christmas Egg","value":"0.16","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:14:45.100Z"}
+{"section":"eggs","id":"64cbb91b3f8c3a7a78eede48","name":"Aussie Egg","value":"0.0325","demand":"High","lastUpdatedAt":"$D2026-10-16T13:15:37.270Z"}
+{"section":"eggs","id":"67f0ab9dabae89b678a25c94","name":"Royal Moon Egg","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:11:27.332Z"}
+{"section":"eggs","id":"64de16d37021949cb9ab9fba","name":"Easter 2020 Egg","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-11-03T15:50:10.913Z"}
+{"section":"eggs","id":"670bd41a0932eb0782f3e0d2","name":"Royal Desert Egg","value":"0.008","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:11:48.610Z"}
+{"section":"eggs","id":"64ccea262446bd991c4ed3c3","name":"Fool Egg","value":"0.007","demand":"Medium","lastUpdatedAt":"$D2026-11-25T15:34:25.013Z"}
+{"section":"eggs","id":"689b9016011629b7bb7f1aaa","name":"Royal Aztec Egg","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-09-17T22:39:31.917Z"}
+{"section":"eggs","id":"64cbbcd42446bd991c4ed3b6","name":"Danger Egg","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-08-05T20:49:36.170Z"}
+{"section":"eggs","id":"6534e47c94eac817d6b67459","name":"Urban Egg","value":"0.0055","demand":"Medium","lastUpdatedAt":"$D2026-08-05T20:55:28.069Z"}
+{"section":"eggs","id":"6a0af49c41eb96d506308fc4","name":"Wrapped Doll","value":"0.005","demand":"Low","lastUpdatedAt":"$D2026-08-05T21:13:04.997Z"}
+{"section":"eggs","id":"64cbbd472446bd991c4ed3b9","name":"Fossil Egg","value":"0.005","demand":"Medium","lastUpdatedAt":"$D2026-08-05T20:43:23.574Z"}
+{"section":"eggs","id":"689b9432011629b7bb7f1aab","name":"Christmas Future Egg","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:12:37.590Z"}
+{"section":"eggs","id":"6a0af3f541eb96d506308fc1","name":"Dylan","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-05-18T14:03:16.515Z"}
+{"section":"eggs","id":"6a0af42d41eb96d506308fc2","name":"Pistachio","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-05-18T14:03:21.258Z"}
+{"section":"eggs","id":"6a0af45941eb96d506308fc3","name":"River","value":"0.004","demand":"Low","lastUpdatedAt":"$D2026-05-18T14:03:13.134Z"}
+{"section":"eggs","id":"64cce77e2446bd991c4ed3bf","name":"Mythic Egg","value":"0.0035","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:13:42.964Z"}
+{"section":"eggs","id":"6ab5296627f127cc0e8914de","name":"Gemstone Egg","value":"0.0035","demand":"Medium","lastUpdatedAt":"$D2026-11-17T18:43:14.235Z"}
+{"section":"eggs","id":"64cbbcf72446bd991c4ed3b7","name":"Diamond Egg","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:59:32.315Z"}
+{"section":"eggs","id":"64cce8b52446bd991c4ed3c2","name":"Woodland Egg","value":"0.0035","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:03:27.101Z"}
+{"section":"eggs","id":"64cce84c2446bd991c4ed3c1","name":"Southeast Asia Egg","value":"0.0035","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:02:42.239Z"}
+{"section":"eggs","id":"64cbbe2e2446bd991c4ed3bc","name":"Ocean Egg","value":"0.0035","demand":"Medium","lastUpdatedAt":"$D2026-08-05T20:47:19.878Z"}
+{"section":"eggs","id":"64cce8022446bd991c4ed3c0","name":"Japan Egg","value":"0.002","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:14:42.993Z"}
+{"section":"eggs","id":"66dda98ae8981c25c181c9c5","name":"Desert Egg","value":"0.002","demand":"Medium","lastUpdatedAt":"$D2026-08-06T19:45:01.267Z"}
+{"section":"eggs","id":"64cbbd692446bd991c4ed3ba","name":"Golden Egg","value":"0.002","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:59:56.744Z"}
+{"section":"eggs","id":"64df8af813794a76fe0bc03b","name":"Zodiac Minion Egg","value":"0.00175","demand":"Low","lastUpdatedAt":"$D2025-12-03T19:00:41.605Z"}
+{"section":"eggs","id":"6aa450fe27f127cc0e8912f1","name":"Royal Fairytale Egg","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-11-24T14:10:20.318Z"}
+{"section":"eggs","id":"66dda977e8981c25c181c9c4","name":"Garden Egg","value":"0.0007","demand":"Low","lastUpdatedAt":"$D2026-11-21T17:59:08.300Z"}
+{"section":"eggs","id":"67f0abb3abae89b678a25c95","name":"Moon Egg","value":"0.00065","demand":"Low","lastUpdatedAt":"$D2026-08-06T19:51:20.358Z"}
+{"section":"eggs","id":"68c578c3f9a418ea3b4b0198","name":"Crystal Egg","value":"0.0004","demand":"Medium","lastUpdatedAt":"$D2026-08-17T20:51:48.518Z"}
+{"section":"eggs","id":"69ac64d3fc680d64e0e86a8c","name":"Admin Abuse Egg","value":"0.0004","demand":"Medium","lastUpdatedAt":"$D2026-08-22T17:34:26.025Z"}
+{"section":"eggs","id":"68a0966771a354b4863276c1","name":"Aztec Egg","value":"0.00035","demand":"Low","lastUpdatedAt":"$D2026-08-06T19:54:56.405Z"}
+{"section":"eggs","id":"64cbbe822446bd991c4ed3be","name":"Royal Egg","value":"0.0003","demand":"Low","lastUpdatedAt":"$D2026-06-17T10:48:13.526Z"}
+{"section":"eggs","id":"66dda9b8e8981c25c181c9c6","name":"Retired Egg","value":"0.0002","demand":"Low","lastUpdatedAt":"$D2026-06-22T10:52:06.761Z"}
+{"section":"eggs","id":"69a333cefc680d64e0e8692b","name":"Endangered Egg","value":"0.0002","demand":"Low","lastUpdatedAt":"$D2026-06-22T10:52:35.691Z"}
+{"section":"eggs","id":"6a930e8027f127cc0e891064","name":"Fairytale Egg","value":"0.0002","demand":"Low","lastUpdatedAt":"$D2026-08-30T21:04:22.407Z"}
+{"section":"eggs","id":"66dda9cee8981c25c181c9c7","name":"Pet Egg","value":"0.00015","demand":"Low","lastUpdatedAt":"$D2026-06-17T10:48:28.213Z"}
+{"section":"eggs","id":"6aad165e27f127cc0e8913e4","name":"Throwback Egg","value":"0.00013","demand":"Low","lastUpdatedAt":"$D2026-10-10T13:47:55.022Z"}
+{"section":"eggs","id":"68c5793af9a418ea3b4b0199","name":"Basic Egg","value":"0.00012","demand":"Low","lastUpdatedAt":"$D2026-10-10T13:48:18.053Z"}
+{"section":"eggs","id":"68c6aed45ddab6f21778bb41","name":"Cracked Egg","value":"0.0001","demand":"Low","lastUpdatedAt":"$D2025-12-03T19:04:38.816Z"}
