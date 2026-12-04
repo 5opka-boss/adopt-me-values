@@ -1,9 +1,13 @@
 {
   "name": "amvgg-parser",
-  "version": "1.0.0",
-  "description": "AMVGG Pet Value Parser",
+  "version": "2.0.0",
+  "description": " value ",
+  "type": "module",
   "main": "scraper.js",
-  "dependencies": {
-    "puppeteer": "^22.0.0"
+  "scripts": {
+    "scrape": "node scraper.js"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
