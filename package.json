@@ -1,11 +1,12 @@
 {
   "name": "amvgg-parser",
-  "version": "2.0.0",
-  "description": " value ",
+  "version": "3.0.0",
+  "description": "AMVGG pets RSC extractor and matrix scraper",
   "type": "module",
-  "main": "scraper.js",
   "scripts": {
-    "scrape": "node scraper.js"
+    "fetch-pets": "node fetch-pets.js",
+    "scrape": "node scraper.js",
+    "all": "node fetch-pets.js && node scraper.js"
   },
   "engines": {
     "node": ">=20"
