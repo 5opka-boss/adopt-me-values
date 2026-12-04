@@ -8,8 +8,10 @@ const CHUNK_REGEX = /\/_next\/static\/chunks\/app\/values\/pets\/page-[a-zA-Z0-9
 
 const PETS_FILE = path.resolve('AMVGG_ALL_PETS.txt');
 const MATRIX_FILE = path.resolve('matrix.js');
+const META_FILE = path.resolve('meta.js');
 const HISTORY_FILE = path.resolve('history.jsonl');
 
+const SAVE_META_FILE = true; // поставь false, если временно не нужно обновлять meta.js
 const HISTORY_INTERVAL_MS = 6 * 60 * 60 * 1000;
 const DISPLAY_MODE = 'ridePotion'; // 'baseless' | 'frostDragon' | 'ridePotion'
 
@@ -96,14 +98,9 @@ async function fetchPageChunkUrl() {
   return new URL(match[0], BASE_URL).toString();
 }
 
-/**
- * Извлекает таблицу коэффициентов из module 134 скачанного Webpack/Turbopack JS-чанка.
- * Нормализует ключи к { NP, R, F, NNP, NR, NF, MNP, MR, MF }.
- */
 function extractCoefficientsFromChunk(jsCode) {
   const table = {};
 
-  // Ищем блок module 134 (в минифицированном или читаемом виде)
   const modMarkers = ['134:', '"134"', 'module 134', '134,'];
   let searchStart = 0;
   for (const marker of modMarkers) {
@@ -115,9 +112,6 @@ function extractCoefficientsFromChunk(jsCode) {
   }
 
   const scope = jsCode.slice(searchStart, searchStart + 120000);
-
-  // Пытаемся найти объекты вида { NP: ..., R: ..., F: ..., NNP: ..., NR: ..., NF: ..., MNP: ..., MR: ..., MF: ... }
-  // или их нижний регистр / эквиваленты
   const objRegex = /\{[^{}]*(?:\bNP\b|\bnp\b)[^{}]*(?:\bNNP\b|\bnnp\b)[^{}]*(?:\bMNP\b|\bmnp\b)[^{}]*\}/g;
   const matches = [...scope.matchAll(objRegex)];
 
@@ -125,7 +119,6 @@ function extractCoefficientsFromChunk(jsCode) {
     const rawObjStr = m[0];
     const matchIndex = m.index ?? 0;
 
-    // Пытаемся найти ключ категории перед объектом (например, 11: { ... } или "11": { ... })
     const prefix = scope.slice(Math.max(0, matchIndex - 40), matchIndex);
     const catMatch = prefix.match(/["']?(\d+)["']?\s*:\s*$/);
     if (!catMatch) continue;
@@ -316,7 +309,6 @@ async function loadPetsFromFile() {
 
 function formatMatrixJs(entries) {
   const lines = [];
-  const meta = {};
 
   for (const [name, row] of Object.entries(entries)) {
     const dSummary = [
@@ -333,6 +325,14 @@ function formatMatrixJs(entries) {
     ].filter(Boolean);
 
     lines.push(`  ${JSON.stringify(name)}: [${row.values.join(', ')}], // ${extra.join(' | ')}`);
+  }
+
+  return `window.amvggMatrix = {\n${lines.join('\n')}\n};\n`;
+}
+
+function formatMetaJs(entries) {
+  const meta = {};
+  for (const [name, row] of Object.entries(entries)) {
     meta[name] = {
       demand: row.demand,
       category: row.category,
@@ -340,12 +340,23 @@ function formatMatrixJs(entries) {
       lastUpdatedAt: row.lastUpdatedAt,
     };
   }
+  return `window.amvggMeta = ${JSON.stringify(meta, null, 2)};\n`;
+}
 
-  return [
-    `window.amvggMatrix = {\n${lines.join('\n')}\n};`,
-    `window.amvggMeta = ${JSON.stringify(meta, null, 2)};`,
-    '',
-  ].join('\n');
+async function writeIfChanged(filePath, nextContent, label) {
+  let prevContent = '';
+  try {
+    prevContent = await fs.readFile(filePath, 'utf8');
+  } catch (err) {
+    if (err.code !== 'ENOENT') throw err;
+  }
+
+  if (nextContent !== prevContent) {
+    await fs.writeFile(filePath, nextContent, 'utf8');
+    console.log(`${label} обновлён.`);
+  } else {
+    console.log(`${label} без изменений.`);
+  }
 }
 
 async function readLastHistoryEntry() {
@@ -393,19 +404,10 @@ async function main() {
     historyItems[name] = { v: values, d: demand };
   }
 
-  const nextMatrix = formatMatrixJs(entries);
-  let prevMatrix = '';
-  try {
-    prevMatrix = await fs.readFile(MATRIX_FILE, 'utf8');
-  } catch (err) {
-    if (err.code !== 'ENOENT') throw err;
-  }
+  await writeIfChanged(MATRIX_FILE, formatMatrixJs(entries), 'matrix.js');
 
-  if (nextMatrix !== prevMatrix) {
-    await fs.writeFile(MATRIX_FILE, nextMatrix, 'utf8');
-    console.log(`matrix.js обновлён (${Object.keys(entries).length} записей).`);
-  } else {
-    console.log('matrix.js без изменений.');
+  if (SAVE_META_FILE) {
+    await writeIfChanged(META_FILE, formatMetaJs(entries), 'meta.js');
   }
 
   const lastHistory = await readLastHistoryEntry();
