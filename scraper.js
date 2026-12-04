@@ -90,7 +90,6 @@ async function getVisibleKeys(page) {
 async function parseCard(page, entry, multiplier) {
   return page.evaluate(
     async ({ entry, states, multiplier }) => {
-      const wait = (ms) => new Promise((r) => setTimeout(r, ms));
       const toRidePots = (num) => {
         if (!Number.isFinite(num) || num === 0) return 0;
         return Number((num * multiplier).toFixed(2));
@@ -166,33 +165,54 @@ async function parseCard(page, entry, multiplier) {
       const name = h2 ? h2.innerText.trim() : entry.attrName.replace(/-/g, ' ');
       const demand = readDemandFromCard(card);
 
-      const isActive = (toggleLabel) => {
-        const btn = card.querySelector(
-          `button[aria-label="Toggle ${toggleLabel}"]`
-        );
-        return btn ? !btn.className.includes('bg-white/5') : false;
-      };
+      const getToggleBtn = (toggleLabel) =>
+        card.querySelector(`button[aria-label="Toggle ${toggleLabel}"]`);
 
-      const setToggle = async (toggleLabel, want) => {
-        const btn = card.querySelector(
-          `button[aria-label="Toggle ${toggleLabel}"]`
-        );
-        if (!btn) return;
-        if (isActive(toggleLabel) !== want) {
+      const isActive = (btn) =>
+        btn ? !btn.className.includes('bg-white/5') : false;
+
+      const setToggle = (toggleLabel, want) => {
+        const btn = getToggleBtn(toggleLabel);
+        if (!btn) return false;
+        if (isActive(btn) !== want) {
           btn.click();
-          await wait(8);
+          return true;
         }
+        return false;
       };
 
-      const waitForValueChange = async (oldValue, timeout = 75) => {
-        const start = performance.now();
-        while (performance.now() - start < timeout) {
-          const current = readValueFromCard(card);
-          if (current !== oldValue) return current;
-          await wait(8);
-        }
-        return readValueFromCard(card);
-      };
+      const waitForValueChange = (oldValue, timeout = 35) =>
+        new Promise((resolve) => {
+          const immediate = readValueFromCard(card);
+          if (immediate !== oldValue) {
+            resolve(immediate);
+            return;
+          }
+
+          let done = false;
+          const finish = (val) => {
+            if (done) return;
+            done = true;
+            observer.disconnect();
+            clearTimeout(timer);
+            resolve(val);
+          };
+
+          const observer = new MutationObserver(() => {
+            const current = readValueFromCard(card);
+            if (current !== oldValue) finish(current);
+          });
+
+          observer.observe(card, {
+            childList: true,
+            subtree: true,
+            characterData: true,
+          });
+
+          const timer = setTimeout(() => {
+            finish(readValueFromCard(card));
+          }, timeout);
+        });
 
       const hasToggles = Boolean(
         card.querySelector('button[aria-label^="Toggle "]')
@@ -211,14 +231,17 @@ async function parseCard(page, entry, multiplier) {
 
       for (const st of states) {
         const before = readValueFromCard(card);
-        await setToggle('Neon', st.n);
-        await setToggle('Mega', st.m);
-        await setToggle('Fly', st.f);
-        await setToggle('Ride', st.r);
+        const c1 = setToggle('Neon', st.n);
+        const c2 = setToggle('Mega', st.m);
+        const c3 = setToggle('Fly', st.f);
+        const c4 = setToggle('Ride', st.r);
+        const didToggle = c1 || c2 || c3 || c4;
 
-        await wait(5);
-        await waitForValueChange(before, 75);
-        values[st.idx] = toRidePots(readValueFromCard(card));
+        const currentVal = didToggle
+          ? await waitForValueChange(before, 35)
+          : before;
+
+        values[st.idx] = toRidePots(currentVal);
       }
 
       return { name, values, demand };
