@@ -104,7 +104,6 @@ window.amvggMatrix = {
   "Christmas Pudding Pup": [5.45, 4.85, 4.7, 4.3, 17.5, 17.1, 16.65, 16.1, 70.05, 69.5, 69, 68.3], // demand(base:Medium/neon:Medium/mega:Medium) | cat:19 | origin:Winter Festival (2023) | upd:2026-12-05T15:09:14.220Z
   "Field Mouse": [5.15, 4.6, 4.6, 4, 20.75, 20.2, 19.7, 19.1, 82.95, 82.3, 81.7, 82.95], // demand(base:Medium/neon:Medium/mega:Medium) | cat:20 | origin:Spring Festival (2023) | upd:2026-11-27T13:53:42.566Z
   "Phantom Dragon": [5.15, 4.6, 4.6, 4, 19.3, 18.8, 18.35, 17.75, 75.8, 75.2, 74.65, 75.8], // demand(base:Medium/neon:Medium/mega:Medium) | cat:20 | origin:Halloween Event (2025 | upd:2026-11-21T14:06:45.129Z
-  "Velocirooster": [5.15, 4.6, 4.45, 4, 20.4, 19.85, 19.35, 18.75, 81.5, 80.85, 80.3, 79.45], // demand(base:Medium/neon:Medium/mega:Medium) | cat:19 | origin:Admin Abuse Egg | upd:2026-12-05T15:06:16.624Z
   "Nessie": [5, 4.6, 4.45, 4, 20, 19.5, 19, 18.4, 80.1, 79.45, 78.9, 80.1], // demand(base:Medium/neon:Medium/mega:Medium) | cat:20 | origin:Scottish Pets Update (2023) | upd:2026-11-29T13:26:05.644Z
   "Groundhog": [5, 4.6, 4.45, 4, 20, 19.5, 19, 18.4, 80.1, 79.45, 78.9, 80.1], // demand(base:Medium/neon:Medium/mega:Medium) | cat:20 | origin:Groundhog Stand | upd:2026-11-28T15:32:14.447Z
   "Ballet Swan": [4.85, 4.45, 4.3, 3.85, 19.65, 19.15, 18.7, 18.1, 78.65, 78, 77.45, 76.7], // demand(base:Medium/neon:Medium/mega:Medium) | cat:19 | upd:2026-11-16T12:26:42.258Z
@@ -114,6 +113,7 @@ window.amvggMatrix = {
   "Jester Dragon": [4.7, 4.3, 4.15, 3.7, 17.15, 16.75, 16.3, 15.8, 64.35, 63.85, 63.4, 62.75], // demand(base:Medium/neon:Medium/mega:Medium) | cat:19 | upd:2026-11-25T15:15:01.509Z
   "Ring-Tailed Lemur": [4.7, 4.3, 4.15, 3.7, 18.95, 18.45, 18, 17.45, 75.8, 75.2, 74.65, 73.9], // demand(base:Medium/neon:Medium/mega:Medium) | cat:19 | origin:Jungle Zone | upd:2026-11-16T12:26:42.258Z
   "Meerkat": [4.7, 4.3, 4.3, 3.7, 18.95, 18.4, 18.2, 17.55, 75.8, 75.05, 74.25, 79.6], // demand(base:Medium/neon:Medium/mega:Medium) | cat:10 | origin:Safari Egg | upd:2026-11-16T12:26:42.258Z
+  "Velocirooster": [4.7, 4.15, 4, 3.7, 18.6, 18.15, 17.65, 17.1, 74.35, 73.75, 73.25, 72.5], // demand(base:Medium/neon:Medium/mega:Medium) | cat:19 | origin:Admin Abuse Egg | upd:2026-12-05T21:09:14.446Z
   "Puffin": [4.7, 4.15, 4, 3.7, 18.6, 18.15, 17.65, 17.1, 74.35, 73.75, 73.25, 74.35], // demand(base:Medium/neon:Medium/mega:Medium) | cat:20 | origin:Winter Holiday (2021) | upd:2026-12-05T15:08:14.841Z
   "Flash Weasel": [4.45, 4, 3.85, 3.45, 17.9, 17.45, 17, 16.45, 71.5, 70.95, 70.45, 69.7], // demand(base:Medium/neon:Medium/mega:Medium) | cat:19 | upd:2026-12-05T20:41:51.083Z
   "Arctic Dusk Dragon": [4.3, 3.7, 3.7, 3.3, 14.65, 13.95, 13.65, 13.2, 57.2, 56.65, 56.05, 55.5], // demand(base:Medium/neon:Medium/mega:Medium) | cat:22 | origin:Winter Event (2025) | upd:2026-12-05T15:14:58.071Z
@@ -846,11 +846,11 @@ window.amvggMatrix = {
   "Pancake Stack": [0, 0, 0, 2.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-22T15:22:20.515Z
   "Spring Bunny Nose": [0, 0, 0, 2.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-22T15:06:40.448Z
   "Propeller Hat": [0, 0, 0, 2.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-05-27T12:29:17.824Z
+  "Admin Vision Cap": [0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-11-22T11:28:05.846Z
+  "Admin Vision Glasses": [0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-11-22T11:27:26.185Z
+  "Admin Vision Wings": [0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-11-22T11:26:51.454Z
   "Elf Hat": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-11-23T15:42:42.890Z
-  "Admin Vision Cap": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-05T20:23:14.560Z
-  "Admin Vision Glasses": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-05T20:23:14.560Z
   "Sailor Cap": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:34:57.460Z
-  "Admin Vision Wings": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-05T20:23:14.560Z
   "Rain Boots": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-29T18:14:29.943Z
   "Sandwich Hat": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-30T13:56:03.937Z
   "Eco Brown Hiking Backpack": [0, 0, 0, 1.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:39:41.493Z
