@@ -810,7 +810,7 @@ window.amvggMatrix = {
   "Buzzing Honeypot Hat": [0, 0, 0, 101.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-04T15:05:07.850Z
   "Strawberry Plushie Rider": [0, 0, 0, 87.25, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-04T15:04:00.627Z
   "Queen Bee Slippers": [0, 0, 0, 67.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-04T15:05:00.576Z
-  "Rainbow Maker": [0, 0, 0, 61.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-05T15:49:48.655Z
+  "Rainbow Maker": [0, 0, 0, 60.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-04T15:03:15.246Z
   "Giraffe Backpack": [0, 0, 0, 54.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-20T13:43:59.380Z
   "Hive Backpack": [0, 0, 0, 50.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-04T15:05:20.029Z
   "Giraffe Hat": [0, 0, 0, 35.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-20T13:44:03.185Z
@@ -1105,147 +1105,148 @@ window.amvggMatrix = {
   "Pumpkin": [0, 0, 0, 10.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-04-12T17:45:59.363Z
   "Chinese Lantern": [0, 0, 0, 7.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-04-19T12:10:58.622Z
   "Cherry Blossom Hang Glider": [0, 0, 0, 5.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-06-27T12:17:31.526Z
-  "Tea Party Set": [0, 0, 0, 3.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2025-12-03T14:31:30.961Z
   "Teddy Skele": [0, 0, 0, 3.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-05-28T12:35:38.371Z
+  "Tea Party Set": [0, 0, 0, 3.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2025-12-03T14:31:30.961Z
   "Heart Rattle": [0, 0, 0, 2.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2025-12-03T14:35:26.095Z
-  "Wing Hang Glider": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-06-27T12:17:35.302Z
   "Unicorn Plush": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-09-22T14:50:37.119Z
+  "Wing Hang Glider": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-06-27T12:17:35.302Z
   "Hugging Egg": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-06T14:58:03.709Z
   "Tea Party Chair": [0, 0, 0, 2.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2025-12-03T14:37:53.725Z
   "Glider": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-06-16T17:26:49.977Z
-  "Sunrise Hang Glider": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-03-01T20:10:17.870Z
-  "Skeleton Winged Glider": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-03-05T12:19:10.244Z
   "Panda Pal": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-06-16T17:27:57.629Z
+  "Skeleton Winged Glider": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-03-05T12:19:10.244Z
+  "Sunrise Hang Glider": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-03-01T20:10:17.870Z
   "Pumpkin Rattle": [0, 0, 0, 1.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:27:00.131Z
   "Witches Wand": [0, 0, 0, 1.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:29:07.714Z
-  "Frosty Glow Mega Neon Paint": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:28:45.643Z
   "Candyfloss Mega Neon Paint": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:29:20.566Z
   "Campfire Stories Mega Neon Paint": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
+  "Frosty Glow Mega Neon Paint": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:28:45.643Z
+  "Cat Plush": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-13T13:38:10.164Z
+  "Golden Goblet": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T12:12:56.096Z
+  "Hot Cocoa Stand": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-09-26T09:57:00.676Z
   "Staff Ingredient": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2025-12-03T15:06:51.264Z
   "Zombie Buffalo Plush": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:26:05.963Z
   "Celebration Firework Launcher": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:28:39.916Z
-  "Hot Cocoa Stand": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-09-26T09:57:00.676Z
-  "Cat Plush": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-13T13:38:10.164Z
-  "Golden Goblet": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T12:12:56.096Z
   "Creator Rattle (NewFissy)": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2025-12-03T15:08:10.492Z
   "Creator Rattle (Bethink)": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2025-12-03T15:07:34.629Z
-  "Hooray Pink Mega Neon Paint": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:25:56.085Z
+  "Mermaid Splash Mega Neon Paint": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-12-05T16:32:38.723Z
   "Halloween Slime Mega Neon Paint": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:32:26.011Z
   "Solar Burst Mega Neon Paint": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-21T10:23:28.762Z
   "Crimson Heatwave Mega Neon Paint": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:25:33.013Z
+  "Hooray Pink Mega Neon Paint": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:25:56.085Z
   "Homeing Rocket": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:30:09.563Z
   "Blue Boohoo Mega Neon Paint": [0, 0, 0, 0.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-10-19T13:08:43.756Z
   "Santa Throne": [0, 0, 0, 0.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:32:44.533Z
-  "Jackhammer": [0, 0, 0, 0.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:45:22.897Z
   "Banjo": [0, 0, 0, 0.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-01T11:57:20.985Z
   "Dance Arcade Stand": [0, 0, 0, 0.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-26T09:57:00.676Z
   "Magic House Door": [0, 0, 0, 0.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-09-17T22:33:40.449Z
+  "Jackhammer": [0, 0, 0, 0.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:45:22.897Z
   "Rose Quartz Glow Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
-  "Tropical Surge Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
-  "Velvet Fuchsia Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
-  "Amethyst Skies Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
-  "Electric Tide Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
   "Candy Flare Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
-  "Anna Rattle": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:28:37.658Z
+  "Electric Tide Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
+  "Amethyst Skies Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
+  "Velvet Fuchsia Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
+  "Tropical Surge Mega Neon Paint": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:toys | upd:2026-11-27T16:30:18.554Z
   "Discosplosion": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-06-16T17:32:09.385Z
   "Ice Saber": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:31:35.267Z
-  "Whoopee Cushion": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:30:06.197Z
-  "Elephant Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:27:29.479Z
-  "Bunny Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:28:48.985Z
-  "Puppy Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:31:46.323Z
-  "Llama Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:30:26.053Z
-  "Chick Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:29:50.110Z
-  "Crossbow Grappling Hook": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
+  "Anna Rattle": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:28:37.658Z
   "Compass": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-09T14:15:05.037Z
+  "Elephant Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:27:29.479Z
+  "Whoopee Cushion": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:30:06.197Z
+  "Puppy Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:31:46.323Z
+  "Bunny Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:28:48.985Z
+  "Llama Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:30:26.053Z
+  "Phoenix Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-17T22:34:08.998Z
+  "Easter Bunny Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:28:24.959Z
+  "Chick Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:29:50.110Z
   "Fancy Umbrella": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:46:26.831Z
   "Croc Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:30:34.441Z
-  "Easter Bunny Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:28:24.959Z
-  "Phoenix Plush": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-17T22:34:08.998Z
-  "Donut Throw Toy": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:37:32.915Z
-  "Rainbow Wand": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:32:00.397Z
-  "Starpower Wand": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:15.587Z
-  "Football Throw Toy": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:47:58.369Z
-  "Cotton Candy Stand": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-26T09:57:00.676Z
-  "Ferris Wheel Propeller": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
+  "Crossbow Grappling Hook": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
   "Unicorn Leash": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
   "Netzooka": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T15:45:41.276Z
-  "Polar Bear Plush": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:30:56.185Z
+  "Cotton Candy Stand": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-26T09:57:00.676Z
+  "Rainbow Wand": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:32:00.397Z
+  "Donut Throw Toy": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:37:32.915Z
+  "Football Throw Toy": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:47:58.369Z
+  "Ferris Wheel Propeller": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
+  "Starpower Wand": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:15.587Z
   "Skeleton Pogo Stick": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
   "Pro Ghost Blaster": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-10-13T18:18:01.309Z
-  "Octopus Plush": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:32:20.145Z
-  "Horse Plush": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:18:00.961Z
-  "Fancy Balloon": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:05:32.403Z
-  "Balloons": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:45.097Z
-  "Inflatable Sword": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:01:44.242Z
-  "Wooden Pogo": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:00:49.785Z
-  "Chocolate Bunny Balloon": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:49:43.906Z
+  "Skull Drum": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:36:40.820Z
   "Scarab Crossbow Grappling Hook": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:31:08.366Z
   "Ukulele": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:34:07.122Z
-  "Skull Drum": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:36:40.820Z
-  "Noob Balloon": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:48:45.055Z
-  "Rib Guitar": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:44:19.484Z
+  "Balloons": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:45.097Z
+  "Horse Plush": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:18:00.961Z
+  "Polar Bear Plush": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:30:56.185Z
   "Marshmallow Stand": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:38:47.728Z
-  "Caticorn Rattle": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2025-12-03T15:20:28.277Z
+  "Rib Guitar": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:44:19.484Z
+  "Fancy Balloon": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:05:32.403Z
+  "Noob Balloon": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:48:45.055Z
+  "Chocolate Bunny Balloon": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:49:43.906Z
+  "Wooden Pogo": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:00:49.785Z
+  "Inflatable Sword": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:01:44.242Z
+  "Octopus Plush": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:32:20.145Z
   "Snow Cone Stand": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-26T09:57:00.676Z
-  "Classic Trade Stand": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-11-14T11:45:40.553Z
   "Axe Rattle": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
-  "Marsh Plush": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:30:10.414Z
+  "Caticorn Rattle": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2025-12-03T15:20:28.277Z
   "Egg Rattle": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:15.587Z
   "Christmas Cat Rattle": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2025-12-03T15:20:08.161Z
   "Christmas Doge Rattle": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2025-12-03T15:23:27.940Z
+  "Marsh Plush": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:30:10.414Z
+  "Classic Trade Stand": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-11-14T11:45:40.553Z
   "Ice Grapple": [0, 0, 0, 0.4, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:32:46.283Z
   "Balloon": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:50:52.238Z
   "Rocket Pogo": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:51:39.253Z
   "Premium Camping Tent": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:43:12.551Z
-  "Dandelion Propeller": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:40:12.410Z
   "Banana Pogo": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:06:22.862Z
-  "Vampire Teeth Grappling Hook": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:35:14.248Z
-  "Throwing Pumpkin": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
+  "Dandelion Propeller": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:40:12.410Z
   "Squid Plush": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:13:51.705Z
+  "Throwing Pumpkin": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
+  "Vampire Teeth Grappling Hook": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:35:14.248Z
   "Slimingo Feather Teleporter": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-10-13T18:18:01.309Z
   "Creepy Balloon": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
   "Money Rattle": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:31:36.521Z
   "Carrot Rattle": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:07:32.734Z
   "Cookie Dough Plush": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:33:46.911Z
   "Telescope Pogo": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:53:20.607Z
-  "Festive Bells Balloon": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:52:42.435Z
   "Reindeer Plush": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:15:07.863Z
+  "Festive Bells Balloon": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:52:42.435Z
   "Fall Corn Grappling Hook": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:26:30.513Z
   "Stygian Hang Glider": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
-  "Heart Plushie": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T14:07:46.204Z
-  "Turkey Plush": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:15.587Z
-  "Orbweaver Glider": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-11T17:03:24.905Z
-  "Sour Glider": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
   "Hotdog Stand": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-26T09:57:00.676Z
-  "Ornament Throw Toy": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:09:13.929Z
-  "Banana Plush": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:15:07.864Z
-  "Candle": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:18:56.904Z
-  "Elf Plush": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:15:42.562Z
+  "Heart Plushie": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T14:07:46.204Z
+  "Sour Glider": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
+  "Orbweaver Glider": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-11T17:03:24.905Z
+  "Turkey Plush": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:15.587Z
   "Dragon Balloon": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-06-16T17:33:28.086Z
+  "Elf Plush": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:15:42.562Z
+  "Ornament Throw Toy": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:09:13.929Z
   "Marsh Balloon": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:40:50.911Z
   "Lemonade Stand": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-26T09:57:00.676Z
   "Heart Balloon": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-13T18:18:01.309Z
-  "Premium Fire Pit": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:43:42.824Z
   "Moon Viewing Bench": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:42:12.860Z
-  "Briefcase Ingredient": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:54:42.497Z
+  "Candle": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:18:56.904Z
+  "Banana Plush": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:15:07.864Z
+  "Premium Fire Pit": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:43:42.824Z
   "Cymbal Ingredient": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:55:11.753Z
-  "Kangaroo Pogo": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:57:29.764Z
-  "Santa Rattle": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:09:41.636Z
-  "Elf Rattle": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:10:16.608Z
-  "Donut Rattle": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:11:09.489Z
-  "Ice Cream Plush": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:11:47.342Z
+  "Briefcase Ingredient": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:54:42.497Z
   "Strawberry Toast Flying Disc": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:15.587Z
-  "Gift Throw Toy": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:14:29.022Z
-  "Duck Balloon": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:56:49.078Z
   "Sock Chew Toy": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:17:09.921Z
+  "Gift Throw Toy": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:14:29.022Z
+  "Santa Rattle": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:09:41.636Z
+  "Ice Cream Plush": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:11:47.342Z
+  "Donut Rattle": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:11:09.489Z
+  "Elf Rattle": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:10:16.608Z
   "Sleigh Bells Rattle": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:58:39.981Z
+  "Kangaroo Pogo": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:57:29.764Z
+  "Duck Balloon": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:56:49.078Z
   "Camping Tent": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:12:46.144Z
   "Snowball Launcher": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:16:26.176Z
   "Paint Sealer": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-09-17T22:37:50.410Z
   "Teddy Bear": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:04:15.587Z
+  "S'mores Pogo Stick": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:59:41.013Z
   "Carrot Friend Plushie": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T11:20:02.962Z
   "Aestus Kite": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:55:57.115Z
-  "S'mores Pogo Stick": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-10-10T10:59:41.013Z
   "Wallet Chew Toy": [0, 0, 0, 0.014, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:toys | upd:2026-09-11T22:29:43.995Z
   "Neon Black Scooter": [0, 0, 0, 357.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:vehicles | upd:2026-11-06T12:57:00.427Z
   "Ghost Vehicle": [0, 0, 0, 27.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:vehicles | upd:2026-08-14T13:44:12.966Z
@@ -1451,7 +1452,7 @@ window.amvggMatrix = {
   "Candy Cane": [0, 0, 0, 17.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-08-05T22:14:12.518Z
   "Goldenrod Flower": [0, 0, 0, 7.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-02-28T11:41:09.919Z
   "Snowflake Potion": [0, 0, 0, 5.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-04-12T17:55:24.141Z
-  "Christmas Pudding Pup Bait": [0, 0, 0, 4.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-12-05T15:09:32.692Z
+  "Christmas Pudding Pup Bait": [0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-12-03T15:35:09.144Z
   "Dim Sum": [0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2025-12-03T21:08:45.118Z
   "Super Age-Up Potion": [0, 0, 0, 3.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-11-27T13:16:17.703Z
   "Chocolate": [0, 0, 0, 3.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2025-12-03T21:11:11.773Z
