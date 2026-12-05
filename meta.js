@@ -7348,9 +7348,9 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 6,
+    "category": 5,
     "origin": null,
-    "lastUpdatedAt": "2026-12-05T15:31:49.130Z"
+    "lastUpdatedAt": "2026-12-05T20:03:56.263Z"
   },
   "Mirai Moth": {
     "demand": {
@@ -7386,9 +7386,9 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 6,
+    "category": 5,
     "origin": null,
-    "lastUpdatedAt": "2026-12-05T15:31:54.967Z"
+    "lastUpdatedAt": "2026-12-05T20:03:56.263Z"
   },
   "Lunar Gold Tiger": {
     "demand": {
@@ -16092,63 +16092,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-05-27T12:29:17.824Z"
   },
-  "Admin Vision Cap": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-22T11:28:05.846Z"
-  },
-  "Admin Vision Glasses": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-22T11:27:26.185Z"
-  },
-  "Admin Vision Wings": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-22T11:26:51.454Z"
-  },
   "Elf Hat": {
     "demand": {
       "fr": "Medium",
@@ -16168,6 +16111,44 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-23T15:42:42.890Z"
   },
+  "Admin Vision Cap": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-05T20:23:14.560Z"
+  },
+  "Admin Vision Glasses": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-05T20:23:14.560Z"
+  },
   "Sailor Cap": {
     "demand": {
       "fr": "Medium",
@@ -16186,6 +16167,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:34:57.460Z"
+  },
+  "Admin Vision Wings": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-05T20:23:14.560Z"
   },
   "Rain Boots": {
     "demand": {
