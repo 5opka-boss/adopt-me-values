@@ -670,23 +670,24 @@
 {"section":"food","id":"69612a910e2d3da220d65d93","name":"Golden Seed Ball","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:35.328Z"}
 {"section":"food","id":"65cf9c557ca8946035cc572e","name":"Golden Plantain","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:39.296Z"}
 {"section":"food","id":"683ddc9a08e3d3b12d3803db","name":"Golden Goldfish","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:59:08.891Z"}
-{"section":"food","id":"65cf9b687ca8946035cc572c","name":"Golden Clam","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:35.416Z"}
-{"section":"food","id":"65cf9ac97ca8946035cc572b","name":"Golden Bone","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:12.565Z"}
-{"section":"food","id":"683ddc1708e3d3b12d3803d7","name":"Golden Corn","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:09.836Z"}
-{"section":"food","id":"683ddc4608e3d3b12d3803d8","name":"Mud Ball","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-09-03T14:28:55.467Z"}
-{"section":"food","id":"683ddc5408e3d3b12d3803d9","name":"Diamond Lavender","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:49.729Z"}
 {"section":"food","id":"683ddc8908e3d3b12d3803da","name":"Golden Wheat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:42.360Z"}
+{"section":"food","id":"683ddc5408e3d3b12d3803d9","name":"Diamond Lavender","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:49.729Z"}
+{"section":"food","id":"683ddc1708e3d3b12d3803d7","name":"Golden Corn","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:09.836Z"}
+{"section":"food","id":"65cf9ac97ca8946035cc572b","name":"Golden Bone","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:12.565Z"}
+{"section":"food","id":"683ddc4608e3d3b12d3803d8","name":"Mud Ball","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-09-03T14:28:55.467Z"}
+{"section":"food","id":"65cf9b687ca8946035cc572c","name":"Golden Clam","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:35.416Z"}
 {"section":"food","id":"6aad5d8e27f127cc0e891409","name":"Kitty Biscuit","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-09-30T15:13:15.892Z"}
 {"section":"food","id":"69b949d5fc680d64e0e86b9f","name":"Cookie","value":"0.006","demand":"Medium","lastUpdatedAt":"$D2026-03-17T12:32:21.525Z"}
 {"section":"food","id":"683ddc0908e3d3b12d3803d6","name":"Honey","value":"0.0045","demand":"Medium","lastUpdatedAt":"$D2026-08-09T19:25:44.121Z"}
 {"section":"food","id":"68d5585a5ddab6f21778bba3","name":"Ash Zebra Bait","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:23.497Z"}
 {"section":"food","id":"68d5595b5ddab6f21778bba5","name":"Flaming Zebra Bait","value":"0.004","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:00.579Z"}
 {"section":"food","id":"68d559055ddab6f21778bba4","name":"Burnt Bites Bait","value":"0.0035","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:57:57.138Z"}
-{"section":"food","id":"68660dbfd9913f89a9a6df75","name":"Stars Egg","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:58:13.860Z"}
-{"section":"food","id":"68660d8dd9913f89a9a6df74","name":"Stripes Egg","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:58:24.868Z"}
+{"section":"food","id":"6b1574e127f127cc0e892464","name":"2x XP & Bucks Potion","value":"0.003","demand":"Medium","lastUpdatedAt":"$D2026-12-06T14:44:49.109Z"}
 {"section":"food","id":"68660e09d9913f89a9a6df76","name":"Patterns Egg","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-04-21T18:47:12.300Z"}
-{"section":"food","id":"6b01704027f127cc0e89213a","name":"2x Bucks Potion","value":"0.0015","demand":"Medium","lastUpdatedAt":"$D2026-11-21T10:19:44.183Z"}
+{"section":"food","id":"68660d8dd9913f89a9a6df74","name":"Stripes Egg","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:58:24.868Z"}
+{"section":"food","id":"68660dbfd9913f89a9a6df75","name":"Stars Egg","value":"0.003","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:58:13.860Z"}
 {"section":"food","id":"689e05646c38d5e9f6f13701","name":"Taco","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:58:57.720Z"}
+{"section":"food","id":"6b01704027f127cc0e89213a","name":"2x Bucks Potion","value":"0.0015","demand":"Medium","lastUpdatedAt":"$D2026-11-21T10:19:44.183Z"}
 {"section":"food","id":"68501ee9f8879759774dcc31","name":"Snapdragon Flower","value":"0.001","demand":"Low","lastUpdatedAt":"$D2025-12-03T21:22:59.838Z"}
 {"section":"food","id":"68d55a1a5ddab6f21778bba7","name":"Subzero Popsicle Bait","value":"0.001","demand":"Low","lastUpdatedAt":"$D2025-12-03T21:23:56.569Z"}
 {"section":"food","id":"68d559bd5ddab6f21778bba6","name":"Winter Deer Bait","value":"0.001","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:59:09.581Z"}
