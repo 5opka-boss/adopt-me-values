@@ -1480,23 +1480,24 @@ window.amvggMatrix = {
   "Golden Seed Ball": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:57:35.328Z
   "Golden Plantain": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:57:39.296Z
   "Golden Goldfish": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:59:08.891Z
-  "Golden Clam": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:58:35.416Z
-  "Golden Bone": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:57:12.565Z
-  "Golden Corn": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:58:09.836Z
-  "Mud Ball": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-09-03T14:28:55.467Z
-  "Diamond Lavender": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:56:49.729Z
   "Golden Wheat": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:58:42.360Z
+  "Diamond Lavender": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:56:49.729Z
+  "Golden Corn": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:58:09.836Z
+  "Golden Bone": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:57:12.565Z
+  "Mud Ball": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-09-03T14:28:55.467Z
+  "Golden Clam": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:58:35.416Z
   "Kitty Biscuit": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-09-30T15:13:15.892Z
   "Cookie": [0, 0, 0, 0.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-03-17T12:32:21.525Z
   "Honey": [0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-08-09T19:25:44.121Z
   "Ash Zebra Bait": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:57:23.497Z
   "Flaming Zebra Bait": [0, 0, 0, 0.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-06-16T16:58:00.579Z
   "Burnt Bites Bait": [0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2026-06-16T16:57:57.138Z
-  "Stars Egg": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2026-06-16T16:58:13.860Z
-  "Stripes Egg": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2026-06-16T16:58:24.868Z
+  "2x XP & Bucks Potion": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-12-06T14:44:49.109Z
   "Patterns Egg": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2026-04-21T18:47:12.300Z
-  "2x Bucks Potion": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-11-21T10:19:44.183Z
+  "Stripes Egg": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2026-06-16T16:58:24.868Z
+  "Stars Egg": [0, 0, 0, 0.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2026-06-16T16:58:13.860Z
   "Taco": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2026-06-16T16:58:57.720Z
+  "2x Bucks Potion": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:food | upd:2026-11-21T10:19:44.183Z
   "Snapdragon Flower": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2025-12-03T21:22:59.838Z
   "Subzero Popsicle Bait": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2025-12-03T21:23:56.569Z
   "Winter Deer Bait": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:food | upd:2026-06-16T16:59:09.581Z

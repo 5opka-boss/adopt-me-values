@@ -28138,7 +28138,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:59:08.891Z"
   },
-  "Golden Clam": {
+  "Golden Wheat": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -28155,64 +28155,7 @@ window.amvggMeta = {
     },
     "category": "food",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:58:35.416Z"
-  },
-  "Golden Bone": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "food",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:57:12.565Z"
-  },
-  "Golden Corn": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "food",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:58:09.836Z"
-  },
-  "Mud Ball": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "food",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-03T14:28:55.467Z"
+    "lastUpdatedAt": "2026-06-16T16:58:42.360Z"
   },
   "Diamond Lavender": {
     "demand": {
@@ -28233,7 +28176,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:56:49.729Z"
   },
-  "Golden Wheat": {
+  "Golden Corn": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -28250,7 +28193,64 @@ window.amvggMeta = {
     },
     "category": "food",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:58:42.360Z"
+    "lastUpdatedAt": "2026-06-16T16:58:09.836Z"
+  },
+  "Golden Bone": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "food",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:57:12.565Z"
+  },
+  "Mud Ball": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "food",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-03T14:28:55.467Z"
+  },
+  "Golden Clam": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "food",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:58:35.416Z"
   },
   "Kitty Biscuit": {
     "demand": {
@@ -28366,43 +28366,24 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:57:57.138Z"
   },
-  "Stars Egg": {
+  "2x XP & Bucks Potion": {
     "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": "food",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:58:13.860Z"
-  },
-  "Stripes Egg": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "food",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:58:24.868Z"
+    "lastUpdatedAt": "2026-12-06T14:44:49.109Z"
   },
   "Patterns Egg": {
     "demand": {
@@ -28423,24 +28404,43 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-04-21T18:47:12.300Z"
   },
-  "2x Bucks Potion": {
+  "Stripes Egg": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
     },
     "category": "food",
     "origin": null,
-    "lastUpdatedAt": "2026-11-21T10:19:44.183Z"
+    "lastUpdatedAt": "2026-06-16T16:58:24.868Z"
+  },
+  "Stars Egg": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "food",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:58:13.860Z"
   },
   "Taco": {
     "demand": {
@@ -28460,6 +28460,25 @@ window.amvggMeta = {
     "category": "food",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:58:57.720Z"
+  },
+  "2x Bucks Potion": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "food",
+    "origin": null,
+    "lastUpdatedAt": "2026-11-21T10:19:44.183Z"
   },
   "Snapdragon Flower": {
     "demand": {
