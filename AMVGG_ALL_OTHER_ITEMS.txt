@@ -4,7 +4,7 @@
 {"section":"petwear","id":"6a760c4841eb96d50630a00a","name":"Buzzing Honeypot Hat","value":"0.71","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:05:07.850Z"}
 {"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.61","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:04:00.627Z"}
 {"section":"petwear","id":"6a760c6441eb96d50630a00b","name":"Queen Bee Slippers","value":"0.47","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:05:00.576Z"}
-{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.43","demand":"High","lastUpdatedAt":"$D2026-12-05T15:49:48.655Z"}
+{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.435","demand":"High","lastUpdatedAt":"$D2026-12-06T13:13:12.171Z"}
 {"section":"petwear","id":"6918def097da5e839135248a","name":"Giraffe Backpack","value":"0.38","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:43:59.380Z"}
 {"section":"petwear","id":"6a760c3241eb96d50630a009","name":"Hive Backpack","value":"0.35","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:05:20.029Z"}
 {"section":"petwear","id":"6918dee397da5e8391352489","name":"Giraffe Hat","value":"0.245","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:44:03.185Z"}
@@ -646,7 +646,7 @@
 {"section":"food","id":"64f192ae7196b4eb039ac09a","name":"Candy Cane","value":"0.12","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:14:12.518Z"}
 {"section":"food","id":"684464c408e3d3b12d380404","name":"Goldenrod Flower","value":"0.05","demand":"Medium","lastUpdatedAt":"$D2026-02-28T11:41:09.919Z"}
 {"section":"food","id":"6588fcd4d677a0140255eea9","name":"Snowflake Potion","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-04-12T17:55:24.141Z"}
-{"section":"food","id":"683ddcd608e3d3b12d3803dd","name":"Christmas Pudding Pup Bait","value":"0.0325","demand":"Medium","lastUpdatedAt":"$D2026-12-05T15:09:32.692Z"}
+{"section":"food","id":"683ddcd608e3d3b12d3803dd","name":"Christmas Pudding Pup Bait","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-12-06T12:54:42.356Z"}
 {"section":"food","id":"64d503ca53f0d49edb9f1be6","name":"Dim Sum","value":"0.0275","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:08:45.118Z"}
 {"section":"food","id":"69fdfd0641eb96d506308e78","name":"Super Age-Up Potion","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:16:17.703Z"}
 {"section":"food","id":"683ddd5508e3d3b12d3803e0","name":"Chocolate","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:11.773Z"}
