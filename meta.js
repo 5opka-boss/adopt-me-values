@@ -244,7 +244,7 @@ window.amvggMeta = {
     },
     "category": 13,
     "origin": "Campfire Cookie Lure",
-    "lastUpdatedAt": "2026-12-08T15:13:00.076Z"
+    "lastUpdatedAt": "2026-12-08T15:42:32.912Z"
   },
   "Evil Unicorn": {
     "demand": {
@@ -356,9 +356,9 @@ window.amvggMeta = {
       "mr": "High",
       "mnopot": "High"
     },
-    "category": 79,
+    "category": 47,
     "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-12-08T15:13:29.089Z"
+    "lastUpdatedAt": "2026-12-08T15:51:14.844Z"
   },
   "Diamond Butterfly": {
     "demand": {
@@ -432,9 +432,9 @@ window.amvggMeta = {
       "mr": "High",
       "mnopot": "High"
     },
-    "category": 79,
+    "category": 47,
     "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-12-08T15:13:46.730Z"
+    "lastUpdatedAt": "2026-12-08T15:51:14.844Z"
   },
   "Goose": {
     "demand": {
