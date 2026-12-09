@@ -814,7 +814,7 @@ window.amvggMatrix = {
   "Buzzing Honeypot Hat": [0, 0, 0, 101.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-04T15:05:07.850Z
   "Strawberry Plushie Rider": [0, 0, 0, 87.25, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-04T15:04:00.627Z
   "Queen Bee Slippers": [0, 0, 0, 67.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-04T15:05:00.576Z
-  "Rainbow Maker": [0, 0, 0, 62.9, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-07T15:10:22.441Z
+  "Rainbow Maker": [0, 0, 0, 63.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-08T15:30:59.698Z
   "Giraffe Backpack": [0, 0, 0, 54.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-20T13:43:59.380Z
   "Hive Backpack": [0, 0, 0, 50.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-04T15:05:20.029Z
   "Giraffe Hat": [0, 0, 0, 35.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-20T13:44:03.185Z
