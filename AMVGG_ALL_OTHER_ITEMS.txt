@@ -4,7 +4,7 @@
 {"section":"petwear","id":"6a760c4841eb96d50630a00a","name":"Buzzing Honeypot Hat","value":"0.72","demand":"Medium","lastUpdatedAt":"$D2026-12-09T14:50:34.679Z"}
 {"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.64","demand":"Medium","lastUpdatedAt":"$D2026-12-09T14:50:03.275Z"}
 {"section":"petwear","id":"6a760c6441eb96d50630a00b","name":"Queen Bee Slippers","value":"0.49","demand":"Medium","lastUpdatedAt":"$D2026-12-09T14:50:14.592Z"}
-{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.455","demand":"High","lastUpdatedAt":"$D2026-12-09T14:50:43.130Z"}
+{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.46","demand":"High","lastUpdatedAt":"$D2026-12-10T14:34:12.895Z"}
 {"section":"petwear","id":"6918def097da5e839135248a","name":"Giraffe Backpack","value":"0.38","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:43:59.380Z"}
 {"section":"petwear","id":"6a760c3241eb96d50630a009","name":"Hive Backpack","value":"0.35","demand":"Medium","lastUpdatedAt":"$D2026-12-04T15:05:20.029Z"}
 {"section":"petwear","id":"6918dee397da5e8391352489","name":"Giraffe Hat","value":"0.245","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:44:03.185Z"}
