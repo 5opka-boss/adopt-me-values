@@ -646,9 +646,9 @@
 {"section":"food","id":"64f192ae7196b4eb039ac09a","name":"Candy Cane","value":"0.12","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:14:12.518Z"}
 {"section":"food","id":"684464c408e3d3b12d380404","name":"Goldenrod Flower","value":"0.05","demand":"Medium","lastUpdatedAt":"$D2026-02-28T11:41:09.919Z"}
 {"section":"food","id":"6588fcd4d677a0140255eea9","name":"Snowflake Potion","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-04-12T17:55:24.141Z"}
-{"section":"food","id":"683ddcd608e3d3b12d3803dd","name":"Christmas Pudding Pup Bait","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-12-06T12:54:42.356Z"}
 {"section":"food","id":"64d503ca53f0d49edb9f1be6","name":"Dim Sum","value":"0.0275","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:08:45.118Z"}
 {"section":"food","id":"69fdfd0641eb96d506308e78","name":"Super Age-Up Potion","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:16:17.703Z"}
+{"section":"food","id":"683ddcd608e3d3b12d3803dd","name":"Christmas Pudding Pup Bait","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-12-10T14:28:57.833Z"}
 {"section":"food","id":"683ddd5508e3d3b12d3803e0","name":"Chocolate","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:11.773Z"}
 {"section":"food","id":"64f194bc7196b4eb039ac09b","name":"Heart Potion","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:28.839Z"}
 {"section":"food","id":"683ddd6308e3d3b12d3803e1","name":"Chocolate Egg","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:59.659Z"}
