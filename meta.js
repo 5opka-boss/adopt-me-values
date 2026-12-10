@@ -356,9 +356,9 @@ window.amvggMeta = {
       "mr": "High",
       "mnopot": "High"
     },
-    "category": 47,
+    "category": 79,
     "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-12-09T14:24:00.938Z"
+    "lastUpdatedAt": "2026-12-10T18:16:07.047Z"
   },
   "Arctic Reindeer": {
     "demand": {
@@ -432,9 +432,9 @@ window.amvggMeta = {
       "mr": "High",
       "mnopot": "High"
     },
-    "category": 47,
+    "category": 79,
     "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-12-09T14:24:21.181Z"
+    "lastUpdatedAt": "2026-12-10T18:16:07.047Z"
   },
   "Goose": {
     "demand": {
