@@ -15558,7 +15558,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-12T14:33:08.343Z"
+    "lastUpdatedAt": "2026-12-11T13:54:49.915Z"
   },
   "Giraffe Backpack": {
     "demand": {
