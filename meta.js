@@ -1059,9 +1059,9 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 97,
+    "category": 96,
     "origin": "Homepass",
-    "lastUpdatedAt": "2026-12-11T13:35:32.538Z"
+    "lastUpdatedAt": "2026-12-13T17:44:38.436Z"
   },
   "Jellyfish": {
     "demand": {

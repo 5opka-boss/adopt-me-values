@@ -54,7 +54,7 @@ window.amvggMatrix = {
   "Frost Unicorn": [12.6, 12.15, 11.85, 11.3, 37.2, 37.2, 37.2, 35.7, 146.55, 146.55, 146.55, 153.9], // demand(base:Medium/neon:Medium/mega:Medium) | cat:67 | origin:Event Stand | upd:2026-12-13T14:15:21.759Z
   "Shark Puppy": [12.15, 11.85, 11.6, 11, 37.2, 37.2, 37.2, 35.7, 131.55, 131.55, 131.55, 131.55], // demand(base:High/neon:Medium/mega:Medium) | cat:69 | origin:Summer Festival (2023) | upd:2026-12-11T13:35:37.164Z
   "Blue Dog": [11.85, 11.45, 11.15, 10.6, 46.5, 46.5, 46.5, 47.85, 177.3, 177.3, 177.3, 195.05], // demand(base:Medium/neon:Medium/mega:Medium) | cat:12 | origin:Blue Egg | upd:2026-12-04T15:02:21.891Z
-  "Munchkin Cat": [11.45, 10.6, 10.3, 9.6, 30.75, 30.75, 30.75, 29.2, 81.5, 81, 80.7, 81.5], // demand(base:High/neon:High/mega:Medium) | cat:97 | origin:Homepass | upd:2026-12-11T13:35:32.538Z
+  "Munchkin Cat": [11.45, 10.6, 10.3, 9.6, 30.75, 30.75, 30.75, 29.2, 81.5, 81, 80.7, 80.45], // demand(base:High/neon:High/mega:Medium) | cat:96 | origin:Homepass | upd:2026-12-13T17:44:38.436Z
   "Jellyfish": [11.15, 10.15, 10, 9.3, 32.9, 32.9, 32.9, 31.25, 131.55, 131.55, 131.55, 138.15], // demand(base:High/neon:Medium/mega:Medium) | cat:99 | origin:UGC Event | upd:2026-12-11T13:35:51.967Z
   "Winged Tiger": [11.15, 10.85, 10.6, 10, 43.6, 43.6, 43.6, 41.85, 174.45, 174.45, 174.45, 178.8], // demand(base:Medium/neon:Medium/mega:Medium) | cat:68 | origin:Lunar New Year (2023) | upd:2026-11-27T13:09:46.207Z
   "Royal Mistletroll": [11.15, 10.85, 10.6, 10.45, 45.05, 45.05, 45.05, 43.7, 182.3, 182.3, 182.3, 186.9], // demand(base:Medium/neon:Medium/mega:Medium) | cat:71 | origin:Winter Festival (2024) | upd:2026-12-13T14:14:52.120Z
