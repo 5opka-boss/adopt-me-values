@@ -7008,7 +7008,7 @@ window.amvggMeta = {
     },
     "category": 6,
     "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-06-17T21:12:56.025Z"
+    "lastUpdatedAt": "2026-12-13T19:21:05.638Z"
   },
   "Halloween Golden Mummy Cat": {
     "demand": {
@@ -8851,7 +8851,7 @@ window.amvggMeta = {
     },
     "category": 5,
     "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
+    "lastUpdatedAt": "2026-12-13T19:20:53.907Z"
   },
   "Trapdoor Snail": {
     "demand": {
