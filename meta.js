@@ -4954,9 +4954,9 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 8,
+    "category": 7,
     "origin": null,
-    "lastUpdatedAt": "2026-12-11T16:21:12.639Z"
+    "lastUpdatedAt": "2026-12-13T10:52:30.318Z"
   },
   "Mushroom Friend": {
     "demand": {
