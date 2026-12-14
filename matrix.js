@@ -997,9 +997,9 @@ window.amvggMatrix = {
   "Burger Bun Hat": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-26T09:52:41.894Z
   "Halloween Evil Barrel Backpack": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-26T09:52:41.894Z
   "Star Sunglasses": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-26T09:52:41.894Z
-  "Buttoned Ushanka": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:41:23.191Z
-  "Halloween Orange Pumpkin Friend Hat": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-01-18T12:57:12.954Z
   "Bunny Ear Tiara": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:35:12.549Z
+  "Halloween Orange Pumpkin Friend Hat": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-01-18T12:57:12.954Z
+  "Buttoned Ushanka": [0, 0, 0, 0.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:41:23.191Z
   "Mule Baskets": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-10-10T19:33:28.536Z
   "Pink Butterfly Wings": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-27T16:42:57.884Z
   "Winter Bow Wings": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-26T15:50:26.609Z

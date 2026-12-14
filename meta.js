@@ -18961,7 +18961,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Buttoned Ushanka": {
+  "Bunny Ear Tiara": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18978,7 +18978,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:41:23.191Z"
+    "lastUpdatedAt": "2026-06-16T16:35:12.549Z"
   },
   "Halloween Orange Pumpkin Friend Hat": {
     "demand": {
@@ -18999,7 +18999,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-01-18T12:57:12.954Z"
   },
-  "Bunny Ear Tiara": {
+  "Buttoned Ushanka": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19016,7 +19016,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:35:12.549Z"
+    "lastUpdatedAt": "2026-06-16T16:41:23.191Z"
   },
   "Mule Baskets": {
     "demand": {
