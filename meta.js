@@ -15465,25 +15465,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-14T15:16:40.573Z"
   },
-  "Frost Dragon Backpack": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-14T16:22:31.269Z"
-  },
   "SSBD Sunnies": {
     "demand": {
       "fr": "Medium",
@@ -15502,6 +15483,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-12-14T15:16:55.997Z"
+  },
+  "Frost Dragon Backpack": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-14T19:07:11.123Z"
   },
   "Buzzing Honeypot Hat": {
     "demand": {
@@ -15522,25 +15522,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-11T13:54:00.520Z"
   },
-  "Frost Dragon Collar": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-14T16:22:31.269Z"
-  },
   "Strawberry Plushie Rider": {
     "demand": {
       "fr": "Medium",
@@ -15559,6 +15540,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-12-14T15:17:12.012Z"
+  },
+  "Frost Dragon Collar": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-14T19:07:11.124Z"
   },
   "Queen Bee Slippers": {
     "demand": {
@@ -15615,7 +15615,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-14T16:22:31.269Z"
+    "lastUpdatedAt": "2026-12-14T19:07:11.124Z"
   },
   "Giraffe Backpack": {
     "demand": {
@@ -15959,25 +15959,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-27T13:14:36.134Z"
   },
-  "Santa Hat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-27T13:16:04.009Z"
-  },
   "Ice Cream Cone Hat": {
     "demand": {
       "fr": "Medium",
@@ -15997,7 +15978,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-12T16:03:32.356Z"
   },
-  "Head Chef": {
+  "Santa Hat": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16014,7 +15995,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-07-22T13:22:26.471Z"
+    "lastUpdatedAt": "2026-11-27T13:16:04.009Z"
   },
   "Strawberry Shortcake Bat Dragon Backpack": {
     "demand": {
@@ -16034,6 +16015,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-09-27T16:49:39.390Z"
+  },
+  "Head Chef": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-07-22T13:22:26.471Z"
   },
   "Spring Bunny Hood": {
     "demand": {
@@ -16168,25 +16168,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-22T15:22:20.515Z"
   },
-  "Propeller Hat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-05-27T12:29:17.824Z"
-  },
   "Spring Bunny Nose": {
     "demand": {
       "fr": "Medium",
@@ -16206,7 +16187,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-22T15:06:40.448Z"
   },
-  "Sailor Cap": {
+  "Propeller Hat": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16223,45 +16204,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:34:57.460Z"
-  },
-  "Admin Vision Glasses": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-05T20:23:14.560Z"
-  },
-  "Admin Vision Wings": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-05T20:23:14.560Z"
+    "lastUpdatedAt": "2026-05-27T12:29:17.824Z"
   },
   "Elf Hat": {
     "demand": {
@@ -16282,6 +16225,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-23T15:42:42.890Z"
   },
+  "Sailor Cap": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:34:57.460Z"
+  },
   "Rain Boots": {
     "demand": {
       "fr": "Medium",
@@ -16300,25 +16262,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-09-29T18:14:29.943Z"
-  },
-  "Admin Vision Cap": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-05T20:23:14.560Z"
   },
   "Sandwich Hat": {
     "demand": {
@@ -16339,25 +16282,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-08-30T13:56:03.937Z"
   },
-  "Copter Hat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-07-22T13:23:08.920Z"
-  },
   "Eco Brown Hiking Backpack": {
     "demand": {
       "fr": "Medium",
@@ -16377,7 +16301,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:39:41.493Z"
   },
-  "Sushi Skateboard": {
+  "Copter Hat": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16394,7 +16318,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T10:01:20.156Z"
+    "lastUpdatedAt": "2026-07-22T13:23:08.920Z"
   },
   "Halloween Black Axe Guitar Accessory": {
     "demand": {
@@ -16415,7 +16339,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:36:05.811Z"
   },
-  "Cloud Wings": {
+  "Sushi Skateboard": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16432,7 +16356,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+    "lastUpdatedAt": "2026-09-26T10:01:20.156Z"
   },
   "Shadow Aura": {
     "demand": {
@@ -16452,25 +16376,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:33:31.900Z"
-  },
-  "Clockwork Wings": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
   "Monkey King Crown": {
     "demand": {
@@ -16510,26 +16415,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-22T15:06:51.720Z"
   },
-  "Invisible Wings": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2025-12-03T19:33:38.602Z"
-  },
-  "Magpie Wings": {
+  "Clockwork Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16548,7 +16434,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Eco Orange Pumpkin Pie Wings": {
+  "Cloud Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16565,9 +16451,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2025-12-03T19:36:19.435Z"
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Chef Hat": {
+  "Invisible Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16584,7 +16470,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-15T15:56:54.612Z"
+    "lastUpdatedAt": "2025-12-03T19:33:38.602Z"
   },
   "Eco Brown Earth-Wizard Hat": {
     "demand": {
@@ -16605,7 +16491,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:33:05.878Z"
   },
-  "Banana Hat": {
+  "Eco Orange Pumpkin Pie Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16622,9 +16508,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-08-22T13:50:11.837Z"
+    "lastUpdatedAt": "2025-12-03T19:36:19.435Z"
   },
-  "Jeff's Nametag": {
+  "Magpie Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16641,9 +16527,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:38:45.001Z"
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Pink Heart Glasses": {
+  "Chef Hat": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16660,7 +16546,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-17T10:42:49.040Z"
+    "lastUpdatedAt": "2026-09-15T15:56:54.612Z"
   },
   "Pink Cat Ear Headphones": {
     "demand": {
@@ -16681,6 +16567,63 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-26T16:07:43.206Z"
   },
+  "Jeff's Nametag": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:38:45.001Z"
+  },
+  "Banana Hat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-08-22T13:50:11.837Z"
+  },
+  "Pink Heart Glasses": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-17T10:42:49.040Z"
+  },
   "Strawberry Hat": {
     "demand": {
       "fr": "Medium",
@@ -16700,7 +16643,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-01-01T16:00:44.563Z"
   },
-  "Respectful Mustache": {
+  "Admin Vision Cap": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16717,9 +16660,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-07-28T18:39:51.010Z"
+    "lastUpdatedAt": "2026-12-14T19:10:51.855Z"
   },
-  "Bready Necklace": {
+  "Admin Vision Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16736,7 +16679,64 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-08T15:42:04.296Z"
+    "lastUpdatedAt": "2026-12-14T19:10:51.855Z"
+  },
+  "Admin Vision Glasses": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-14T19:10:51.855Z"
+  },
+  "Jade Moth Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-17T22:30:02.038Z"
+  },
+  "Demon Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-01T14:45:19.447Z"
   },
   "Fairy Wings": {
     "demand": {
@@ -16756,6 +16756,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+  },
+  "Alien Eyes Hat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-29T19:57:23.110Z"
   },
   "Black Designer Backpack": {
     "demand": {
@@ -16814,6 +16833,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-08-30T13:57:49.879Z"
   },
+  "Respectful Mustache": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-07-28T18:39:51.010Z"
+  },
   "Eco Brown Branch Headphones": {
     "demand": {
       "fr": "Low",
@@ -16832,63 +16870,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:42:57.633Z"
-  },
-  "Alien Eyes Hat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-29T19:57:23.110Z"
-  },
-  "Dancing Tube Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:46:30.502Z"
-  },
-  "Thinking Hat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-08-03T14:01:57.639Z"
   },
   "Icey Aura": {
     "demand": {
@@ -16928,25 +16909,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-09T15:09:41.010Z"
   },
-  "Jade Moth Wings": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-17T22:30:02.038Z"
-  },
   "Cowboy Saddle": {
     "demand": {
       "fr": "Medium",
@@ -16985,26 +16947,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-08-03T14:01:57.639Z"
   },
-  "Demon Wings": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-01T14:45:19.447Z"
-  },
-  "Blue Butterfly Wings": {
+  "Bready Necklace": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -17021,7 +16964,45 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-10-06T18:32:38.712Z"
+    "lastUpdatedAt": "2026-09-08T15:42:04.296Z"
+  },
+  "Thinking Hat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-08-03T14:01:57.639Z"
+  },
+  "Dancing Tube Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:46:30.502Z"
   },
   "Aviator Hat": {
     "demand": {
@@ -17042,7 +17023,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-08-03T14:01:57.639Z"
   },
-  "Rainbow Cloud Wings": {
+  "Blue Butterfly Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -17059,45 +17040,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-29T18:14:37.189Z"
-  },
-  "2022 Birthday 5 Badge": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-22T14:53:00.578Z"
-  },
-  "Cotton Candy Hat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:48:44.414Z"
+    "lastUpdatedAt": "2026-10-06T18:32:38.712Z"
   },
   "Ice Cream Heels": {
     "demand": {
@@ -17118,25 +17061,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-03-16T13:05:28.966Z"
   },
-  "Steampunk Clock Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-01-30T21:52:54.224Z"
-  },
   "Chicken Hat": {
     "demand": {
       "fr": "Low",
@@ -17156,7 +17080,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:53:09.277Z"
   },
-  "Dumpling Friend Hat": {
+  "Cotton Candy Hat": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -17173,7 +17097,45 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-07-12T22:07:49.002Z"
+    "lastUpdatedAt": "2026-06-16T16:48:44.414Z"
+  },
+  "Hero Mask": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:40:40.693Z"
+  },
+  "2022 Birthday 5 Badge": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-22T14:53:00.578Z"
   },
   "Butter Knife": {
     "demand": {
@@ -17213,7 +17175,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-01-18T12:51:42.043Z"
   },
-  "Hero Mask": {
+  "Steampunk Clock Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -17230,26 +17192,45 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:40:40.693Z"
+    "lastUpdatedAt": "2026-01-30T21:52:54.224Z"
   },
-  "Chocolate Chip Bat Dragon Backpack": {
+  "Rainbow Cloud Wings": {
     "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-04T18:51:59.238Z"
+    "lastUpdatedAt": "2026-09-29T18:14:37.189Z"
+  },
+  "Dumpling Friend Hat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-07-12T22:07:49.002Z"
   },
   "Blue Cat Ear Headphones": {
     "demand": {
@@ -17270,6 +17251,101 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:46:13.503Z"
   },
+  "Chocolate Chip Bat Dragon Backpack": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-04T18:51:59.238Z"
+  },
+  "Pirate Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:45:43.375Z"
+  },
+  "Fishbowl Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:47:03.237Z"
+  },
+  "Clam Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+  },
+  "Pterodactyl Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T09:53:33.491Z"
+  },
   "Lava Lamp Hat": {
     "demand": {
       "fr": "Low",
@@ -17288,6 +17364,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:46:37.720Z"
+  },
+  "Flower Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
   "Brain Jar": {
     "demand": {
@@ -17365,101 +17460,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-07-28T18:38:59.700Z"
   },
-  "Flower Wings": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
-  },
-  "Pirate Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:45:43.375Z"
-  },
-  "Clam Wings": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
-  },
-  "Fishbowl Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:47:03.237Z"
-  },
-  "Pterodactyl Wings": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:53:33.491Z"
-  },
   "Music Box Hat": {
     "demand": {
       "fr": "Low",
@@ -17474,25 +17474,6 @@ window.amvggMeta = {
       "mf": "Low",
       "mr": "Low",
       "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
-  },
-  "Cupcake Sprinkle Wings": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
     },
     "category": "petwear",
     "origin": null,
@@ -17517,7 +17498,26 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-07-28T18:40:24.910Z"
   },
-  "Golden Walrus Crown": {
+  "Cupcake Sprinkle Wings": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+  },
+  "Bewitched Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -17534,9 +17534,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+    "lastUpdatedAt": "2026-06-16T16:42:29.620Z"
   },
-  "Headband": {
+  "Waterfall Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -17574,6 +17574,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
+  "Golden Walrus Crown": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+  },
   "Satellite Spinner": {
     "demand": {
       "fr": "Low",
@@ -17592,25 +17611,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:41:03.860Z"
-  },
-  "Bewitched Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:42:29.620Z"
   },
   "Venus Flytrap Hat": {
     "demand": {
@@ -17650,25 +17650,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Waterfall Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
-  },
   "Lightbulb Hat": {
     "demand": {
       "fr": "Low",
@@ -17688,7 +17669,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:47:48.254Z"
   },
-  "Mandarin's Hat": {
+  "Headband": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -17705,9 +17686,28 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-02T22:33:15.183Z"
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Sakura Wings": {
+  "Cutlass": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-07-28T18:40:56.554Z"
+  },
+  "Energy Aura Feet": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -17724,26 +17724,26 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-17T22:20:23.331Z"
+    "lastUpdatedAt": "2026-09-13T13:35:34.335Z"
   },
-  "Midnight Wings": {
+  "Ruff": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-08-14T20:47:27.678Z"
+    "lastUpdatedAt": "2026-07-28T18:41:32.630Z"
   },
   "Ferris Wheel Hat": {
     "demand": {
@@ -17802,7 +17802,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:47:35.621Z"
   },
-  "Energy Aura Feet": {
+  "Midnight Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -17819,66 +17819,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-13T13:35:34.335Z"
+    "lastUpdatedAt": "2026-08-14T20:47:27.678Z"
   },
-  "Ruff": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-07-28T18:41:32.630Z"
-  },
-  "Cutlass": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-07-28T18:40:56.554Z"
-  },
-  "Puddleducks Hood": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
-  },
-  "Tutu": {
+  "Sakura Wings": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -17895,9 +17838,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2025-12-03T20:02:05.876Z"
+    "lastUpdatedAt": "2026-09-17T22:20:23.331Z"
   },
-  "Golden Hair": {
+  "Mandarin's Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -17914,7 +17857,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+    "lastUpdatedAt": "2026-09-02T22:33:15.183Z"
   },
   "Strawberry Clip": {
     "demand": {
@@ -17935,7 +17878,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Jetpack": {
+  "Golden Hair": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -17973,7 +17916,26 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2025-12-03T20:07:30.087Z"
   },
-  "Summer Walrus Sunhat": {
+  "Tutu": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2025-12-03T20:02:05.876Z"
+  },
+  "Jetpack": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -17990,7 +17952,83 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:48:58.415Z"
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+  },
+  "Puddleducks Hood": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+  },
+  "Nest of Eggs": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:42:38.481Z"
+  },
+  "Firey Aura": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-08-16T17:15:13.422Z"
+  },
+  "Science Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:51:05.942Z"
   },
   "Duck Floatie": {
     "demand": {
@@ -18030,44 +18068,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-20T15:04:43.671Z"
   },
-  "Nature's Crown": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-08-10T14:26:03.049Z"
-  },
-  "Ghost Kitty Backpack": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:40:42.540Z"
-  },
   "Ponytail": {
     "demand": {
       "fr": "Low",
@@ -18106,6 +18106,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
+  "Nature's Crown": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-08-10T14:26:03.049Z"
+  },
   "Easter Egg Friends": {
     "demand": {
       "fr": "Low",
@@ -18124,25 +18143,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-08-07T16:50:56.818Z"
-  },
-  "Science Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:51:05.942Z"
   },
   "Summer Straw Hat": {
     "demand": {
@@ -18163,7 +18163,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:44:04.439Z"
   },
-  "Firey Aura": {
+  "Summer Walrus Sunhat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18180,7 +18180,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-08-16T17:15:13.422Z"
+    "lastUpdatedAt": "2026-06-16T16:48:58.415Z"
   },
   "Watery Wings": {
     "demand": {
@@ -18201,6 +18201,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
+  "Ghost Kitty Backpack": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:40:42.540Z"
+  },
   "Rubber Ducks": {
     "demand": {
       "fr": "Low",
@@ -18219,25 +18238,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-09-03T12:21:01.495Z"
-  },
-  "Nest of Eggs": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:42:38.481Z"
   },
   "Jester Hat": {
     "demand": {
@@ -18277,7 +18277,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-05-18T11:21:55.374Z"
   },
-  "Gold Fairy Crown": {
+  "Glamicorn Purse Pet": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18294,7 +18294,26 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+    "lastUpdatedAt": "2026-05-18T11:21:06.950Z"
+  },
+  "Lunar New Year Collar": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:35:59.544Z"
   },
   "Balloon Dog": {
     "demand": {
@@ -18315,7 +18334,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Shark Swimcap": {
+  "Picnic Basket": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18332,26 +18351,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-10-07T17:48:19.211Z"
-  },
-  "Glamicorn Purse Pet": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-05-18T11:21:06.950Z"
+    "lastUpdatedAt": "2026-07-28T19:08:53.022Z"
   },
   "Halloween White Skull Hat": {
     "demand": {
@@ -18372,7 +18372,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
   },
-  "Lunar New Year Collar": {
+  "Gold Fairy Crown": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18389,7 +18389,26 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:35:59.544Z"
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+  },
+  "Pink Instant Camera": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-11T17:01:01.444Z"
   },
   "Rain Hat": {
     "demand": {
@@ -18429,7 +18448,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Picnic Basket": {
+  "Shark Swimcap": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18446,26 +18465,26 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-07-28T19:08:53.022Z"
+    "lastUpdatedAt": "2026-10-07T17:48:19.211Z"
   },
-  "Yellow Instant Camera": {
+  "Top Hat": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-10-11T17:01:01.444Z"
+    "lastUpdatedAt": "2026-06-16T16:43:57.638Z"
   },
   "Heart Bow": {
     "demand": {
@@ -18524,43 +18543,24 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-08-07T16:58:22.551Z"
   },
-  "Personal Controller": {
+  "Yellow Instant Camera": {
     "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:43:25.528Z"
-  },
-  "Top Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:43:57.638Z"
+    "lastUpdatedAt": "2026-10-11T17:01:01.444Z"
   },
   "Pink Designer Backpack": {
     "demand": {
@@ -18580,6 +18580,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-09-17T22:25:24.383Z"
+  },
+  "Personal Controller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:43:25.528Z"
   },
   "Watermelon Backpack": {
     "demand": {
@@ -18619,25 +18638,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2025-12-03T20:07:41.699Z"
   },
-  "Pink Instant Camera": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-11T17:01:01.444Z"
-  },
   "Fishbone Badge": {
     "demand": {
       "fr": "Medium",
@@ -18676,7 +18676,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:35:29.296Z"
   },
-  "Grinder Hat": {
+  "Volcano Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18693,45 +18693,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:39:15.825Z"
-  },
-  "City Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:39:30.232Z"
-  },
-  "Kraken Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:40:08.191Z"
+    "lastUpdatedAt": "2026-06-16T16:38:08.082Z"
   },
   "Volcanic Boots": {
     "demand": {
@@ -18752,7 +18714,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:38:15.929Z"
   },
-  "Volcano Hat": {
+  "Grinder Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18769,9 +18731,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:38:08.082Z"
+    "lastUpdatedAt": "2026-06-16T16:39:15.825Z"
   },
-  "Star Sunglasses": {
+  "Kraken Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18788,7 +18750,45 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
+    "lastUpdatedAt": "2026-06-16T16:40:08.191Z"
+  },
+  "City Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:39:30.232Z"
+  },
+  "Purple Heart Glasses": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-07-28T19:02:49.427Z"
   },
   "Festive Light Crown": {
     "demand": {
@@ -18810,25 +18810,6 @@ window.amvggMeta = {
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
   "Three Egg Basket": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
-  },
-  "Burger Bun Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18904,25 +18885,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-17T22:31:29.012Z"
   },
-  "Purple Heart Glasses": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-07-28T19:02:49.427Z"
-  },
   "Puppeteer Hand": {
     "demand": {
       "fr": "Low",
@@ -18942,7 +18904,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:47:47.335Z"
   },
-  "Bunny Ear Tiara": {
+  "Burger Bun Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18959,7 +18921,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:35:12.549Z"
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
   "Halloween Evil Barrel Backpack": {
     "demand": {
@@ -18980,7 +18942,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
-  "Halloween Orange Pumpkin Friend Hat": {
+  "Star Sunglasses": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -18997,7 +18959,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-01-18T12:57:12.954Z"
+    "lastUpdatedAt": "2026-09-26T09:52:41.894Z"
   },
   "Buttoned Ushanka": {
     "demand": {
@@ -19018,7 +18980,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:41:23.191Z"
   },
-  "Heart Lock Necklace": {
+  "Halloween Orange Pumpkin Friend Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19035,9 +18997,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:37:20.215Z"
+    "lastUpdatedAt": "2026-01-18T12:57:12.954Z"
   },
-  "Santa's Bow": {
+  "Bunny Ear Tiara": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19054,9 +19016,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-01-01T14:40:07.013Z"
+    "lastUpdatedAt": "2026-06-16T16:35:12.549Z"
   },
-  "Bee Hive": {
+  "Mule Baskets": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19073,7 +19035,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2025-12-03T20:14:04.340Z"
+    "lastUpdatedAt": "2026-10-10T19:33:28.536Z"
   },
   "Pink Butterfly Wings": {
     "demand": {
@@ -19132,25 +19094,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T15:50:26.608Z"
   },
-  "Sakura Scythe": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-08-14T20:36:21.436Z"
-  },
   "Energy Wings": {
     "demand": {
       "fr": "Low",
@@ -19169,44 +19112,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-08-14T20:37:46.252Z"
-  },
-  "Galaxy Explorer Helmet": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-24T19:42:28.761Z"
-  },
-  "Modern Jetpack": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-08-14T20:45:43.770Z"
   },
   "Chick Hat": {
     "demand": {
@@ -19227,7 +19132,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-14T15:09:19.193Z"
   },
-  "Mule Baskets": {
+  "Modern Jetpack": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19244,7 +19149,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T19:33:28.536Z"
+    "lastUpdatedAt": "2026-08-14T20:45:43.770Z"
   },
   "Candy Cane Wings": {
     "demand": {
@@ -19322,82 +19227,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-11T22:09:32.804Z"
   },
-  "Unfortunate Eyelashes": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-11T09:48:02.275Z"
-  },
-  "Glormy Backpack": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-05-18T11:16:37.329Z"
-  },
-  "Elf Bandana": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-08-07T16:54:17.943Z"
-  },
-  "Elf Shoes": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-08-07T16:53:42.581Z"
-  },
   "Bear Hood": {
     "demand": {
       "fr": "Low",
@@ -19417,7 +19246,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-01-23T14:17:53.462Z"
   },
-  "Heart Ribbon": {
+  "Bee Hive": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19434,9 +19263,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:38:22.127Z"
+    "lastUpdatedAt": "2025-12-03T20:14:04.340Z"
   },
-  "Heart Hat": {
+  "Sakura Scythe": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19453,7 +19282,45 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-01-01T14:39:55.026Z"
+    "lastUpdatedAt": "2026-08-14T20:36:21.436Z"
+  },
+  "Galaxy Explorer Helmet": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-24T19:42:28.761Z"
+  },
+  "Santa's Bow": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-01-01T14:40:07.013Z"
   },
   "Eaten Donut": {
     "demand": {
@@ -19474,6 +19341,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:35:20.563Z"
   },
+  "Unfortunate Eyelashes": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-11T09:48:02.275Z"
+  },
   "Candy Cane (Pet Wear)": {
     "demand": {
       "fr": "Low",
@@ -19493,7 +19379,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:33:56.734Z"
   },
-  "Growing Flower Hat": {
+  "Heart Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19510,9 +19396,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-10-24T19:44:03.072Z"
+    "lastUpdatedAt": "2026-01-01T14:39:55.026Z"
   },
-  "Festive Antlers": {
+  "Heart Ribbon": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19529,9 +19415,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-08-07T16:57:39.930Z"
+    "lastUpdatedAt": "2026-06-16T16:38:22.127Z"
   },
-  "Halloween Green Zombie Bat Wings": {
+  "Elf Shoes": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19548,9 +19434,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-11T22:24:51.069Z"
+    "lastUpdatedAt": "2026-08-07T16:53:42.581Z"
   },
-  "Gingerbread Wings": {
+  "Elf Bandana": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19567,9 +19453,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-11T22:31:51.924Z"
+    "lastUpdatedAt": "2026-08-07T16:54:17.943Z"
   },
-  "Candy Corn Hat": {
+  "Heart Lock Necklace": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19586,9 +19472,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T10:58:19.224Z"
+    "lastUpdatedAt": "2026-06-16T16:37:20.215Z"
   },
-  "RB Battles Trophy Hat": {
+  "Glormy Backpack": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19605,9 +19491,9 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-11T22:34:50.001Z"
+    "lastUpdatedAt": "2026-05-18T11:16:37.329Z"
   },
-  "Mystic Wing Crown": {
+  "Eco Orange Maple Cape": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19624,64 +19510,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2025-12-03T20:13:47.080Z"
-  },
-  "Bone Wings": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-24T19:39:51.979Z"
-  },
-  "Crescent Moon Head Ornament": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-24T19:41:17.575Z"
-  },
-  "Flying Fairy": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
+    "lastUpdatedAt": "2026-10-24T19:52:10.582Z"
   },
   "Culinary Wizard Hat": {
     "demand": {
@@ -19702,7 +19531,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-24T19:45:40.331Z"
   },
-  "Eco Orange Maple Cape": {
+  "Flying Fairy": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19719,7 +19548,159 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-10-24T19:52:10.582Z"
+    "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
+  },
+  "Growing Flower Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-24T19:44:03.072Z"
+  },
+  "Crescent Moon Head Ornament": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-24T19:41:17.575Z"
+  },
+  "Bone Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-24T19:39:51.979Z"
+  },
+  "Mystic Wing Crown": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2025-12-03T20:13:47.080Z"
+  },
+  "RB Battles Trophy Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-11T22:34:50.001Z"
+  },
+  "Gingerbread Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-11T22:31:51.924Z"
+  },
+  "Halloween Green Zombie Bat Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-11T22:24:51.069Z"
+  },
+  "Festive Antlers": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-08-07T16:57:39.930Z"
   },
   "Leaf Hat": {
     "demand": {
@@ -19778,6 +19759,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-08-18T21:50:34.416Z"
   },
+  "Candy Corn Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T10:58:19.224Z"
+  },
   "Cheesecake Hat": {
     "demand": {
       "fr": "Low",
@@ -19816,7 +19816,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
   },
-  "Marshmallow Friend": {
+  "Knitted Pumpkin Hat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19833,7 +19833,45 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2025-12-03T20:17:04.096Z"
+    "lastUpdatedAt": "2026-01-01T12:58:50.811Z"
+  },
+  "Human Feet Shoes": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:46:37.393Z"
+  },
+  "Festive Stocking Shoes": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:36:35.188Z"
   },
   "Cat Backpack": {
     "demand": {
@@ -19892,62 +19930,24 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-07-12T19:21:53.242Z"
   },
-  "Festive Stocking Shoes": {
+  "Gold Circle Glasses": {
     "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:36:35.188Z"
-  },
-  "Knitted Pumpkin Hat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-01-01T12:58:50.811Z"
-  },
-  "Snow Cloud Wings": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-11T22:10:10.567Z"
+    "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
   },
   "Solar System Necklace": {
     "demand": {
@@ -20025,26 +20025,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-24T19:46:43.264Z"
   },
-  "Gold Circle Glasses": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
-  },
-  "Human Feet Shoes": {
+  "Snow Cloud Wings": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -20061,7 +20042,45 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:46:37.393Z"
+    "lastUpdatedAt": "2026-09-11T22:10:10.567Z"
+  },
+  "Marshmallow Friend": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2025-12-03T20:17:04.096Z"
+  },
+  "Black Hightops": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:46:43.807Z"
   },
   "Security Spotlight": {
     "demand": {
@@ -20101,6 +20120,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
   },
+  "Swamp Mist Wings": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-11T22:32:41.360Z"
+  },
   "Red & Yellow Beads": {
     "demand": {
       "fr": "Low",
@@ -20138,44 +20176,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-07-28T19:04:51.471Z"
-  },
-  "Swamp Mist Wings": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-11T22:32:41.360Z"
-  },
-  "Black Hightops": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:46:43.807Z"
   },
   "Festive Scarf": {
     "demand": {
