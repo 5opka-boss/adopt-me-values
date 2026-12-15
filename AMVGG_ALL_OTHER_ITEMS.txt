@@ -1,15 +1,15 @@
 {"section":"petwear","id":"6a6f727041eb96d506309d88","name":"Panda Cap","value":"10","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:16:09.457Z"}
 {"section":"petwear","id":"69aeb5aefc680d64e0e86ac5","name":"Strawberry Cupcake Shoes","value":"1.1","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:16:40.573Z"}
 {"section":"petwear","id":"69aeb5f0fc680d64e0e86ac7","name":"SSBD Sunnies","value":"0.89","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:16:55.997Z"}
-{"section":"petwear","id":"6b1fed2227f127cc0e8925e2","name":"Frost Dragon Backpack","value":"0.75","demand":"High","lastUpdatedAt":"$D2026-12-15T00:36:09.030Z"}
+{"section":"petwear","id":"6b1fed2227f127cc0e8925e2","name":"Frost Dragon Backpack","value":"0.82","demand":"High","lastUpdatedAt":"$D2026-12-14T19:07:11.123Z"}
 {"section":"petwear","id":"6a760c4841eb96d50630a00a","name":"Buzzing Honeypot Hat","value":"0.725","demand":"Medium","lastUpdatedAt":"$D2026-12-11T13:54:00.520Z"}
 {"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.69","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:17:12.012Z"}
-{"section":"petwear","id":"6b1fed2c27f127cc0e8925e3","name":"Frost Dragon Collar","value":"0.53","demand":"High","lastUpdatedAt":"$D2026-12-15T00:36:14.092Z"}
+{"section":"petwear","id":"6b1fed2c27f127cc0e8925e3","name":"Frost Dragon Collar","value":"0.62","demand":"High","lastUpdatedAt":"$D2026-12-14T19:07:11.124Z"}
 {"section":"petwear","id":"6a760c6441eb96d50630a00b","name":"Queen Bee Slippers","value":"0.52","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:18:40.048Z"}
 {"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.49","demand":"High","lastUpdatedAt":"$D2026-12-14T15:16:24.335Z"}
+{"section":"petwear","id":"6b1fed3f27f127cc0e8925e4","name":"Frost Dragon Headband","value":"0.41","demand":"High","lastUpdatedAt":"$D2026-12-14T19:07:11.124Z"}
 {"section":"petwear","id":"6918def097da5e839135248a","name":"Giraffe Backpack","value":"0.38","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:43:59.380Z"}
 {"section":"petwear","id":"6a760c3241eb96d50630a009","name":"Hive Backpack","value":"0.36","demand":"Medium","lastUpdatedAt":"$D2026-12-11T13:55:03.375Z"}
-{"section":"petwear","id":"6b1fed3f27f127cc0e8925e4","name":"Frost Dragon Headband","value":"0.35","demand":"High","lastUpdatedAt":"$D2026-12-15T00:36:20.602Z"}
 {"section":"petwear","id":"6918dee397da5e8391352489","name":"Giraffe Hat","value":"0.245","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:44:03.185Z"}
 {"section":"petwear","id":"681b7ef6df6b075db726f0c0","name":"Halo","value":"0.225","demand":"High","lastUpdatedAt":"$D2026-12-11T13:59:22.540Z"}
 {"section":"petwear","id":"69aeb5e3fc680d64e0e86ac6","name":"SSBD Beanie","value":"0.22","demand":"Medium","lastUpdatedAt":"$D2026-10-12T16:02:29.084Z"}

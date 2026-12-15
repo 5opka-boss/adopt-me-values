@@ -814,15 +814,15 @@ window.amvggMatrix = {
   "Panda Cap": [0, 0, 0, 1430, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-14T15:16:09.457Z
   "Strawberry Cupcake Shoes": [0, 0, 0, 157.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-14T15:16:40.573Z
   "SSBD Sunnies": [0, 0, 0, 127.25, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-14T15:16:55.997Z
-  "Frost Dragon Backpack": [0, 0, 0, 107.25, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-15T00:36:09.030Z
+  "Frost Dragon Backpack": [0, 0, 0, 117.25, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-14T19:07:11.123Z
   "Buzzing Honeypot Hat": [0, 0, 0, 103.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-11T13:54:00.520Z
   "Strawberry Plushie Rider": [0, 0, 0, 98.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-14T15:17:12.012Z
-  "Frost Dragon Collar": [0, 0, 0, 75.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-15T00:36:14.092Z
+  "Frost Dragon Collar": [0, 0, 0, 88.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-14T19:07:11.124Z
   "Queen Bee Slippers": [0, 0, 0, 74.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-14T15:18:40.048Z
   "Rainbow Maker": [0, 0, 0, 70.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-14T15:16:24.335Z
+  "Frost Dragon Headband": [0, 0, 0, 58.65, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-14T19:07:11.124Z
   "Giraffe Backpack": [0, 0, 0, 54.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-20T13:43:59.380Z
   "Hive Backpack": [0, 0, 0, 51.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-11T13:55:03.375Z
-  "Frost Dragon Headband": [0, 0, 0, 50.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-15T00:36:20.602Z
   "Giraffe Hat": [0, 0, 0, 35.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-20T13:44:03.185Z
   "Halo": [0, 0, 0, 32.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-11T13:59:22.540Z
   "SSBD Beanie": [0, 0, 0, 31.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-10-12T16:02:29.084Z

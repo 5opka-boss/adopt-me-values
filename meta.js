@@ -15501,7 +15501,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-15T00:36:09.030Z"
+    "lastUpdatedAt": "2026-12-14T19:07:11.123Z"
   },
   "Buzzing Honeypot Hat": {
     "demand": {
@@ -15558,7 +15558,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-15T00:36:14.092Z"
+    "lastUpdatedAt": "2026-12-14T19:07:11.124Z"
   },
   "Queen Bee Slippers": {
     "demand": {
@@ -15598,6 +15598,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-14T15:16:24.335Z"
   },
+  "Frost Dragon Headband": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-14T19:07:11.124Z"
+  },
   "Giraffe Backpack": {
     "demand": {
       "fr": "Medium",
@@ -15635,25 +15654,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-12-11T13:55:03.375Z"
-  },
-  "Frost Dragon Headband": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-15T00:36:20.602Z"
   },
   "Giraffe Hat": {
     "demand": {
