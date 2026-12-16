@@ -165,7 +165,7 @@ window.amvggMatrix = {
   "Glormy Hound": [2.15, 1.85, 1.7, 1.55, 8.6, 8, 7.7, 7.4, 34.3, 33.8, 33.1, 32.6], // demand(base:Medium/neon:Medium/mega:Medium) | cat:23 | origin:Celestial Summer Event (2024) | upd:2026-08-05T17:22:55.654Z
   "Golden Chow-Chow": [2, 1.7, 1.6, 1.4, 8.2, 7.65, 7.4, 7.05, 32.9, 32.4, 31.75, 31.25], // demand(base:Medium/neon:Medium/mega:Medium) | cat:23 | origin:Golden Bone | upd:2026-08-18T16:35:31.729Z
   "Husky": [2, 1.7, 1.6, 1.4, 8.2, 7.65, 7.4, 7.05, 32.9, 32.4, 31.75, 31.25], // demand(base:Medium/neon:Medium/mega:Medium) | cat:23 | origin:Winter Holiday (2021) | upd:2026-12-05T15:10:33.800Z
-  "Royal Corgi": [2, 1.7, 1.6, 1.4, 8.2, 7.65, 7.4, 7.05, 32.9, 32.4, 31.75, 31.25], // demand(base:Medium/neon:Medium/mega:Medium) | cat:23 | origin:Royal Tea Party Event | upd:2026-11-16T12:26:42.259Z
+  "Royal Corgi": [2, 1.7, 1.6, 1.4, 8.2, 7.65, 7.4, 7.05, 32.9, 32.4, 31.75, 31.25], // demand(base:Medium/neon:Medium/mega:Medium) | cat:23 | origin:Royal Tea Party Event | upd:2026-12-16T19:17:56.256Z
   "Gaelic Fae": [2, 1.7, 1.6, 1.4, 8.2, 7.65, 7.4, 7.05, 32.9, 32.4, 31.75, 31.25], // demand(base:Medium/neon:Medium/mega:Medium) | cat:23 | origin:St. Patrick's Day Update | upd:2026-11-16T12:26:42.259Z
   "Turkey": [2, 1.85, 1.8, 1.6, 8.2, 8, 7.9, 7.6, 32.9, 32.55, 32.25, 34.55], // demand(base:Medium/neon:Medium/mega:Medium) | cat:10 | origin:Farm Egg | upd:2026-07-28T14:53:55.697Z
   "Harp Seal": [2, 1.7, 1.6, 1.35, 6.45, 6.05, 5.9, 5.3, 25, 24.4, 23.75, 23.15], // demand(base:Medium/neon:Medium/mega:Medium) | cat:9 | origin:Winter Festival (2023) | upd:2026-12-11T13:41:14.139Z

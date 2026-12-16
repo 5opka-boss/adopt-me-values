@@ -3170,7 +3170,7 @@ window.amvggMeta = {
     },
     "category": 23,
     "origin": "Royal Tea Party Event",
-    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
+    "lastUpdatedAt": "2026-12-16T19:17:56.256Z"
   },
   "Gaelic Fae": {
     "demand": {
