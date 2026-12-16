@@ -15539,7 +15539,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-16T15:02:54.499Z"
+    "lastUpdatedAt": "2026-12-15T15:27:56.534Z"
   },
   "Queen Bee Slippers": {
     "demand": {
@@ -15577,7 +15577,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-16T15:02:44.617Z"
+    "lastUpdatedAt": "2026-12-15T15:27:39.487Z"
   },
   "Frost Dragon Collar": {
     "demand": {
@@ -15596,7 +15596,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-16T15:03:05.510Z"
+    "lastUpdatedAt": "2026-12-15T15:28:05.642Z"
   },
   "Giraffe Backpack": {
     "demand": {
@@ -15653,7 +15653,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-16T15:03:08.196Z"
+    "lastUpdatedAt": "2026-12-15T15:28:14.064Z"
   },
   "Giraffe Hat": {
     "demand": {
