@@ -36,7 +36,7 @@ window.amvggMatrix = {
   "Jekyll Hydra": [25.75, 25.3, 25.15, 25, 94.4, 94.4, 94.4, 94.4, 364.65, 364.65, 364.65, 382.9], // demand(base:Medium/neon:Medium/mega:Medium) | cat:79 | origin:Día De Los Muertos Event (2024) | upd:2026-12-15T15:21:34.714Z
   "Turtle": [25.75, 25, 24.65, 23.95, 49.35, 48.6, 48.6, 48.6, 104.4, 104.4, 104.4, 157.3], // demand(base:High/neon:High/mega:Medium) | cat:13 | origin:Aussie Egg | upd:2026-12-17T13:17:15.839Z
   "Fairy Bat Dragon": [25, 24.6, 24, 23.6, 59.35, 59.35, 59.35, 57.55, 164.45, 164.45, 164.45, 168.55], // demand(base:Medium/neon:Medium/mega:Medium) | cat:71 | origin:Winter Festival (2024) | upd:2026-12-14T15:06:22.657Z
-  "Siamese Cat": [24.75, 24, 23.45, 22.15, 54.35, 54.35, 54.35, 52.15, 153.7, 153.7, 153.7, 153.7], // demand(base:High/neon:High/mega:High) | cat:69 | origin:Homepass | upd:2026-12-17T13:17:43.763Z
+  "Siamese Cat": [24.75, 24.15, 23.75, 23.15, 54.35, 54.35, 54.35, 52.7, 153.7, 153.7, 153.7, 153.7], // demand(base:High/neon:High/mega:High) | cat:70 | origin:Homepass | upd:2026-12-17T14:51:22.617Z
   "Candyfloss Chick": [21.15, 20.75, 20.3, 19.9, 72.95, 72.95, 72.95, 70.75, 282.45, 282.45, 282.45, 289.5], // demand(base:High/neon:High/mega:High) | cat:71 | origin:Easter Event (2024) | upd:2026-12-17T13:18:06.902Z
   "Flamingo": [20.45, 20, 19.6, 19.15, 58.65, 58.65, 58.65, 56.85, 231.65, 231.65, 231.65, 243.25], // demand(base:High/neon:Medium/mega:Medium) | cat:72 | origin:Safari Egg | upd:2026-12-17T13:18:27.990Z
   "Kangaroo": [19.3, 18.95, 18.25, 17.9, 36.45, 35.75, 35.75, 35.75, 82.95, 82.95, 82.95, 108.7], // demand(base:High/neon:High/mega:Medium) | cat:13 | origin:Aussie Egg | upd:2026-12-17T13:18:38.285Z
@@ -699,7 +699,7 @@ window.amvggMatrix = {
   "Bali Starling": [0.5, 0.3, 0.25, 0.04, 1, 0.65, 0.6, 0.2, 2.85, 2, 1.7, 1.2], // demand(base:Low/neon:Low/mega:Low) | cat:1 | origin:Southeast Asia Egg | upd:2026-08-05T21:00:52.381Z
   "Snowy Mammoth": [0.5, 0.3, 0.25, 0.04, 1, 0.65, 0.6, 0.2, 2.85, 2, 1.7, 1.2], // demand(base:Low/neon:Low/mega:Low) | cat:1 | origin:Ice Soup Bait | upd:2026-08-31T21:09:49.531Z
   "Wolpertinger": [0.5, 0.3, 0.25, 0.04, 1, 0.65, 0.6, 0.2, 2.85, 2, 1.7, 1.2], // demand(base:Low/neon:Low/mega:Low) | cat:1 | origin:Mythic Egg | upd:2026-10-15T13:48:47.385Z
-  "Samoyed": [0.5, 0.3, 0.25, 0.04, 0.95, 0.6, 0.55, 0.2, 2.5, 1.75, 1.5, 1.05], // demand(base:Low/neon:Low/mega:Low) | cat:1 | origin:Winter Event (2025) | upd:2026-11-08T12:17:56.378Z
+  "Samoyed": [0.5, 0.3, 0.25, 0.04, 1, 0.65, 0.6, 0.2, 2.85, 2, 1.7, 1.2], // demand(base:Low/neon:Low/mega:Low) | cat:1 | origin:Winter Event (2025) | upd:2026-12-17T16:26:37.604Z
   "Armadillo": [0.5, 0.3, 0.25, 0.04, 1, 0.65, 0.6, 0.2, 2.85, 2, 1.7, 1.2], // demand(base:Low/neon:Low/mega:Low) | cat:1 | origin:Desert Egg | upd:2026-11-08T12:17:56.378Z
   "Pomeranian": [0.5, 0.3, 0.25, 0.04, 1, 0.65, 0.6, 0.2, 2.85, 2, 1.7, 1.2], // demand(base:Low/neon:Low/mega:Low) | cat:1 | origin:Star Rewards | upd:2026-10-12T13:25:38.947Z
   "Angler Fish": [0.5, 0.3, 0.25, 0.04, 1, 0.65, 0.6, 0.2, 2.85, 2, 1.7, 1.2], // demand(base:Low/neon:Low/mega:Low) | cat:1 | origin:Danger Egg | upd:2026-08-05T17:23:28.831Z
