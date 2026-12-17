@@ -1,31 +1,31 @@
-{"section":"petwear","id":"6a6f727041eb96d506309d88","name":"Panda Cap","value":"10","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:16:09.457Z"}
-{"section":"petwear","id":"69aeb5aefc680d64e0e86ac5","name":"Strawberry Cupcake Shoes","value":"1.1","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:16:40.573Z"}
-{"section":"petwear","id":"69aeb5f0fc680d64e0e86ac7","name":"SSBD Sunnies","value":"0.89","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:16:55.997Z"}
-{"section":"petwear","id":"6a760c4841eb96d50630a00a","name":"Buzzing Honeypot Hat","value":"0.725","demand":"Medium","lastUpdatedAt":"$D2026-12-11T13:54:00.520Z"}
-{"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.69","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:17:12.012Z"}
-{"section":"petwear","id":"6b1fed2227f127cc0e8925e2","name":"Frost Dragon Backpack","value":"0.575","demand":"High","lastUpdatedAt":"$D2026-12-16T15:02:54.499Z"}
-{"section":"petwear","id":"6a760c6441eb96d50630a00b","name":"Queen Bee Slippers","value":"0.52","demand":"Medium","lastUpdatedAt":"$D2026-12-14T15:18:40.048Z"}
-{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.505","demand":"High","lastUpdatedAt":"$D2026-12-16T15:02:44.617Z"}
-{"section":"petwear","id":"6b1fed2c27f127cc0e8925e3","name":"Frost Dragon Collar","value":"0.4","demand":"High","lastUpdatedAt":"$D2026-12-16T15:03:05.510Z"}
+{"section":"petwear","id":"6a6f727041eb96d506309d88","name":"Panda Cap","value":"10.5","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:32:48.573Z"}
+{"section":"petwear","id":"69aeb5aefc680d64e0e86ac5","name":"Strawberry Cupcake Shoes","value":"1.175","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:32:56.212Z"}
+{"section":"petwear","id":"69aeb5f0fc680d64e0e86ac7","name":"SSBD Sunnies","value":"0.95","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:33:05.370Z"}
+{"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.75","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:33:50.593Z"}
+{"section":"petwear","id":"6a760c4841eb96d50630a00a","name":"Buzzing Honeypot Hat","value":"0.74","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:34:03.984Z"}
+{"section":"petwear","id":"6a760c6441eb96d50630a00b","name":"Queen Bee Slippers","value":"0.56","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:34:11.623Z"}
+{"section":"petwear","id":"6b1fed2227f127cc0e8925e2","name":"Frost Dragon Backpack","value":"0.525","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:35:31.160Z"}
+{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.52","demand":"High","lastUpdatedAt":"$D2026-12-17T13:34:27.596Z"}
 {"section":"petwear","id":"6918def097da5e839135248a","name":"Giraffe Backpack","value":"0.38","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:43:59.380Z"}
+{"section":"petwear","id":"6b1fed2c27f127cc0e8925e3","name":"Frost Dragon Collar","value":"0.36","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:35:56.210Z"}
 {"section":"petwear","id":"6a760c3241eb96d50630a009","name":"Hive Backpack","value":"0.36","demand":"Medium","lastUpdatedAt":"$D2026-12-11T13:55:03.375Z"}
-{"section":"petwear","id":"6b1fed3f27f127cc0e8925e4","name":"Frost Dragon Headband","value":"0.27","demand":"High","lastUpdatedAt":"$D2026-12-16T15:03:08.196Z"}
+{"section":"petwear","id":"6b1fed3f27f127cc0e8925e4","name":"Frost Dragon Headband","value":"0.25","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:36:09.577Z"}
 {"section":"petwear","id":"6918dee397da5e8391352489","name":"Giraffe Hat","value":"0.245","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:44:03.185Z"}
+{"section":"petwear","id":"69aeb5e3fc680d64e0e86ac6","name":"SSBD Beanie","value":"0.23","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:33:20.499Z"}
 {"section":"petwear","id":"681b7ef6df6b075db726f0c0","name":"Halo","value":"0.225","demand":"High","lastUpdatedAt":"$D2026-12-11T13:59:22.540Z"}
-{"section":"petwear","id":"69aeb5e3fc680d64e0e86ac6","name":"SSBD Beanie","value":"0.22","demand":"Medium","lastUpdatedAt":"$D2026-10-12T16:02:29.084Z"}
 {"section":"petwear","id":"689e5d7a6c38d5e9f6f1370d","name":"Angel Wings","value":"0.2","demand":"High","lastUpdatedAt":"$D2026-12-11T13:59:28.889Z"}
 {"section":"petwear","id":"678e6c7a3cdc9ccd52f98847","name":"Cherry-On-Top","value":"0.195","demand":"Medium","lastUpdatedAt":"$D2026-09-19T14:25:32.802Z"}
 {"section":"petwear","id":"6822aaf9623c4b2f9976d15b","name":"2022 Birthday Party Hat","value":"0.1625","demand":"High","lastUpdatedAt":"$D2026-08-28T11:56:35.941Z"}
 {"section":"petwear","id":"68163eee53b3a66a31bd0378","name":"2022 Birthday Cake","value":"0.145","demand":"High","lastUpdatedAt":"$D2026-09-19T14:26:08.594Z"}
-{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.135","demand":"High","lastUpdatedAt":"$D2026-12-09T14:51:22.891Z"}
+{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.14","demand":"High","lastUpdatedAt":"$D2026-12-17T13:34:54.972Z"}
+{"section":"petwear","id":"681b7661df6b075db726f0bf","name":"2022 Birthday Cupcake Shoes","value":"0.1325","demand":"High","lastUpdatedAt":"$D2026-12-17T13:35:06.810Z"}
 {"section":"petwear","id":"681b7329df6b075db726f0ba","name":"Magic Girl Wings","value":"0.13","demand":"Medium","lastUpdatedAt":"$D2026-12-09T14:58:08.981Z"}
-{"section":"petwear","id":"681b7661df6b075db726f0bf","name":"2022 Birthday Cupcake Shoes","value":"0.1275","demand":"High","lastUpdatedAt":"$D2026-12-11T13:55:23.716Z"}
 {"section":"petwear","id":"681b729edf6b075db726f0b9","name":"Rain Cloud Hat","value":"0.105","demand":"High","lastUpdatedAt":"$D2026-12-09T14:51:46.216Z"}
 {"section":"petwear","id":"681b739adf6b075db726f0bc","name":"2022 Birthday Confetti Cannon","value":"0.0825","demand":"High","lastUpdatedAt":"$D2026-08-07T15:43:18.567Z"}
 {"section":"petwear","id":"6822ab0c623c4b2f9976d15c","name":"2022 Birthday Party Horn","value":"0.0825","demand":"High","lastUpdatedAt":"$D2026-08-07T15:43:24.199Z"}
 {"section":"petwear","id":"681c72e1df6b075db726f0c1","name":"Dragonfly Fairy Wings","value":"0.07","demand":"Medium","lastUpdatedAt":"$D2026-09-26T15:36:11.682Z"}
+{"section":"petwear","id":"68207ac5e86a204e8bb964ad","name":"Tiny Wings","value":"0.07","demand":"High","lastUpdatedAt":"$D2026-12-17T13:35:13.202Z"}
 {"section":"petwear","id":"681b756adf6b075db726f0be","name":"Toaster Hat","value":"0.0675","demand":"High","lastUpdatedAt":"$D2026-09-19T14:26:43.172Z"}
-{"section":"petwear","id":"68207ac5e86a204e8bb964ad","name":"Tiny Wings","value":"0.0675","demand":"High","lastUpdatedAt":"$D2026-11-27T13:14:36.134Z"}
 {"section":"petwear","id":"65d9c334412a333b3bd41399","name":"Ice Cream Cone Hat","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-10-12T16:03:32.356Z"}
 {"section":"petwear","id":"65d9bc84412a333b3bd41398","name":"Santa Hat","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:16:04.009Z"}
 {"section":"petwear","id":"67b4ea6524f815546f60a967","name":"Strawberry Shortcake Bat Dragon Backpack","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:49:39.390Z"}
@@ -651,29 +651,29 @@
 {"section":"food","id":"64f192ae7196b4eb039ac09a","name":"Candy Cane","value":"0.12","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:14:12.518Z"}
 {"section":"food","id":"684464c408e3d3b12d380404","name":"Goldenrod Flower","value":"0.05","demand":"Medium","lastUpdatedAt":"$D2026-02-28T11:41:09.919Z"}
 {"section":"food","id":"6588fcd4d677a0140255eea9","name":"Snowflake Potion","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-04-12T17:55:24.141Z"}
+{"section":"food","id":"69fdfd0641eb96d506308e78","name":"Super Age-Up Potion","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-12-17T13:36:18.222Z"}
 {"section":"food","id":"64d503ca53f0d49edb9f1be6","name":"Dim Sum","value":"0.0275","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:08:45.118Z"}
-{"section":"food","id":"69fdfd0641eb96d506308e78","name":"Super Age-Up Potion","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:16:17.703Z"}
 {"section":"food","id":"683ddcd608e3d3b12d3803dd","name":"Christmas Pudding Pup Bait","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-12-10T14:28:57.833Z"}
 {"section":"food","id":"683ddd5508e3d3b12d3803e0","name":"Chocolate","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:11.773Z"}
 {"section":"food","id":"64f194bc7196b4eb039ac09b","name":"Heart Potion","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:28.839Z"}
-{"section":"food","id":"683ddd6308e3d3b12d3803e1","name":"Chocolate Egg","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:59.659Z"}
 {"section":"food","id":"69d0e4c1d677162ac1d6e7d7","name":"Golden Lettuce","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2026-04-30T12:32:59.692Z"}
+{"section":"food","id":"683ddd6308e3d3b12d3803e1","name":"Chocolate Egg","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:59.659Z"}
 {"section":"food","id":"6739ba040932eb0782f3e0e0","name":"Sugar Skull Potion","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2026-09-06T14:51:31.100Z"}
 {"section":"food","id":"683ddd1a08e3d3b12d3803df","name":"Chocolate Drop","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:13:33.228Z"}
 {"section":"food","id":"69b94990fc680d64e0e86b9e","name":"Levitation Potion","value":"0.015","demand":"Low","lastUpdatedAt":"$D2026-08-29T14:24:07.627Z"}
-{"section":"food","id":"64d4cdc12050d1fdab2b4182","name":"Fly-A-Pet Potion","value":"0.013","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:37.202Z"}
 {"section":"food","id":"6588fb5bd677a0140255eea8","name":"Teleportation Potion","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-09-26T19:34:47.492Z"}
 {"section":"food","id":"685d66c3f8879759774dcc6d","name":"Broken Egg","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:56:47.379Z"}
+{"section":"food","id":"64d4cdc12050d1fdab2b4182","name":"Fly-A-Pet Potion","value":"0.013","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:37.202Z"}
 {"section":"food","id":"683ddcca08e3d3b12d3803dc","name":"Leaf","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:14:45.110Z"}
 {"section":"food","id":"683ddd9708e3d3b12d3803e2","name":"Chocolate Twist","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:16:19.807Z"}
-{"section":"food","id":"6851ae42f8879759774dcc36","name":"Baked Alaska Bait","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:17:31.710Z"}
 {"section":"food","id":"683ddd0d08e3d3b12d3803de","name":"Ice Tub","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:19:29.628Z"}
+{"section":"food","id":"6851ae42f8879759774dcc36","name":"Baked Alaska Bait","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:17:31.710Z"}
 {"section":"food","id":"64d4ce0b2050d1fdab2b4183","name":"Ride-A-Pet Potion","value":"0.007","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:28.474Z"}
-{"section":"food","id":"683ddbc908e3d3b12d3803d5","name":"Maple Leaf Treat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:05.926Z"}
-{"section":"food","id":"66e8f56ae8981c25c181c9c9","name":"Golden Petunia","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:00.674Z"}
 {"section":"food","id":"69f4c8c741eb96d506308d8d","name":"Golden Dandelion","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:51.142Z"}
-{"section":"food","id":"69612a910e2d3da220d65d93","name":"Golden Seed Ball","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:35.328Z"}
 {"section":"food","id":"65cf9c557ca8946035cc572e","name":"Golden Plantain","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:39.296Z"}
+{"section":"food","id":"69612a910e2d3da220d65d93","name":"Golden Seed Ball","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:35.328Z"}
+{"section":"food","id":"66e8f56ae8981c25c181c9c9","name":"Golden Petunia","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:00.674Z"}
+{"section":"food","id":"683ddbc908e3d3b12d3803d5","name":"Maple Leaf Treat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:05.926Z"}
 {"section":"food","id":"683ddc9a08e3d3b12d3803db","name":"Golden Goldfish","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:59:08.891Z"}
 {"section":"food","id":"683ddc8908e3d3b12d3803da","name":"Golden Wheat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:42.360Z"}
 {"section":"food","id":"683ddc5408e3d3b12d3803d9","name":"Diamond Lavender","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:49.729Z"}
