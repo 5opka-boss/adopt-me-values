@@ -717,9 +717,9 @@ window.amvggMeta = {
       "mr": "High",
       "mnopot": "High"
     },
-    "category": 70,
+    "category": 69,
     "origin": "Homepass",
-    "lastUpdatedAt": "2026-12-17T14:51:22.617Z"
+    "lastUpdatedAt": "2026-12-17T13:17:43.763Z"
   },
   "Candyfloss Chick": {
     "demand": {

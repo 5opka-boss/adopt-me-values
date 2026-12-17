@@ -36,7 +36,7 @@ window.amvggMatrix = {
   "Jekyll Hydra": [25.75, 25.3, 25.15, 25, 94.4, 94.4, 94.4, 94.4, 364.65, 364.65, 364.65, 382.9], // demand(base:Medium/neon:Medium/mega:Medium) | cat:79 | origin:Día De Los Muertos Event (2024) | upd:2026-12-15T15:21:34.714Z
   "Turtle": [25.75, 25, 24.65, 23.95, 49.35, 48.6, 48.6, 48.6, 104.4, 104.4, 104.4, 157.3], // demand(base:High/neon:High/mega:Medium) | cat:13 | origin:Aussie Egg | upd:2026-12-17T13:17:15.839Z
   "Fairy Bat Dragon": [25, 24.6, 24, 23.6, 59.35, 59.35, 59.35, 57.55, 164.45, 164.45, 164.45, 168.55], // demand(base:Medium/neon:Medium/mega:Medium) | cat:71 | origin:Winter Festival (2024) | upd:2026-12-14T15:06:22.657Z
-  "Siamese Cat": [24.75, 24.15, 23.75, 23.15, 54.35, 54.35, 54.35, 52.7, 153.7, 153.7, 153.7, 153.7], // demand(base:High/neon:High/mega:High) | cat:70 | origin:Homepass | upd:2026-12-17T14:51:22.617Z
+  "Siamese Cat": [24.75, 24, 23.45, 22.15, 54.35, 54.35, 54.35, 52.15, 153.7, 153.7, 153.7, 153.7], // demand(base:High/neon:High/mega:High) | cat:69 | origin:Homepass | upd:2026-12-17T13:17:43.763Z
   "Candyfloss Chick": [21.15, 20.75, 20.3, 19.9, 72.95, 72.95, 72.95, 70.75, 282.45, 282.45, 282.45, 289.5], // demand(base:High/neon:High/mega:High) | cat:71 | origin:Easter Event (2024) | upd:2026-12-17T13:18:06.902Z
   "Flamingo": [20.45, 20, 19.6, 19.15, 58.65, 58.65, 58.65, 56.85, 231.65, 231.65, 231.65, 243.25], // demand(base:High/neon:Medium/mega:Medium) | cat:72 | origin:Safari Egg | upd:2026-12-17T13:18:27.990Z
   "Kangaroo": [19.3, 18.95, 18.25, 17.9, 36.45, 35.75, 35.75, 35.75, 82.95, 82.95, 82.95, 108.7], // demand(base:High/neon:High/mega:Medium) | cat:13 | origin:Aussie Egg | upd:2026-12-17T13:18:38.285Z
