@@ -3873,7 +3873,7 @@ window.amvggMeta = {
     },
     "category": 9,
     "origin": null,
-    "lastUpdatedAt": "2026-12-18T16:32:15.065Z"
+    "lastUpdatedAt": "2026-12-18T18:23:10.104Z"
   },
   "French Bulldog": {
     "demand": {
@@ -20975,6 +20975,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:34:55.656Z"
   },
+  "Spider Gift": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "gifts",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-18T18:32:39.444Z"
+  },
   "Kaijunior Box": {
     "demand": {
       "fr": "Low",
@@ -20993,25 +21012,6 @@ window.amvggMeta = {
     "category": "gifts",
     "origin": null,
     "lastUpdatedAt": "2026-10-09T18:43:00.266Z"
-  },
-  "Ice Tray": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "gifts",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-09T18:45:20.728Z"
   },
   "Kelp Raider Box": {
     "demand": {
@@ -21032,7 +21032,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-09T18:46:48.130Z"
   },
-  "Spider Gift": {
+  "Ice Tray": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -21049,7 +21049,7 @@ window.amvggMeta = {
     },
     "category": "gifts",
     "origin": null,
-    "lastUpdatedAt": "2026-10-09T18:47:34.385Z"
+    "lastUpdatedAt": "2026-10-09T18:45:20.728Z"
   },
   "Box of Jokes": {
     "demand": {
@@ -21070,6 +21070,63 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-09T18:50:39.633Z"
   },
+  "Snow Globe Box": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "gifts",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-18T18:32:09.212Z"
+  },
+  "Aberdeen Angus Box": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "gifts",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-18T18:32:09.212Z"
+  },
+  "Poltergeist Box": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "gifts",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-18T18:32:09.212Z"
+  },
   "Admin Abuse Box": {
     "demand": {
       "fr": "Low",
@@ -21089,82 +21146,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-24T11:58:11.225Z"
   },
-  "Aberdeen Angus Box": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "gifts",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-09T18:44:15.521Z"
-  },
-  "Snow Globe Box": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "gifts",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-18T16:33:38.253Z"
-  },
-  "Poltergeist Box": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "gifts",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-15T11:48:55.006Z"
-  },
-  "Rubber Ducky Box": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "gifts",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-09T18:49:02.089Z"
-  },
   "Oakee Box": {
     "demand": {
       "fr": "Low",
@@ -21182,7 +21163,7 @@ window.amvggMeta = {
     },
     "category": "gifts",
     "origin": null,
-    "lastUpdatedAt": "2026-10-09T15:28:09.657Z"
+    "lastUpdatedAt": "2026-12-18T18:32:17.037Z"
   },
   "Choccybunny Box": {
     "demand": {
@@ -21201,7 +21182,26 @@ window.amvggMeta = {
     },
     "category": "gifts",
     "origin": null,
-    "lastUpdatedAt": "2026-10-09T15:27:21.125Z"
+    "lastUpdatedAt": "2026-12-18T18:32:17.037Z"
+  },
+  "Rubber Ducky Box": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "gifts",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-18T18:32:09.212Z"
   },
   "Rainbow Rattle": {
     "demand": {

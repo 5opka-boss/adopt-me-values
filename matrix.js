@@ -202,7 +202,7 @@ window.amvggMatrix = {
   "Chicken": [1.5, 1.25, 1.2, 1, 5.7, 5.4, 5.25, 4.7, 22.9, 22.3, 21.75, 21.15], // demand(base:Medium/neon:Medium/mega:Medium) | cat:9 | origin:Farm Egg | upd:2026-08-05T20:19:48.061Z
   "Phoenix": [1.5, 1.25, 1.2, 1, 5.35, 5.05, 4.95, 4.4, 21.45, 20.9, 20.4, 19.85], // demand(base:Medium/neon:Medium/mega:Medium) | cat:9 | origin:Mythic Egg | upd:2026-08-05T17:13:35.534Z
   "Green Butterfly": [1.5, 1.25, 1.2, 1, 5.7, 5.4, 5.25, 4.7, 22.9, 22.3, 21.75, 21.15], // demand(base:Medium/neon:Medium/mega:Medium) | cat:9 | origin:Butterfly Sanctuary | upd:2026-11-08T14:45:02.876Z
-  "Lebkuchilla": [1.5, 1.25, 1.2, 1, 6.1, 5.7, 5.6, 5, 24.3, 23.7, 23.1, 22.5], // demand(base:High/neon:High/mega:High) | cat:9 | upd:2026-12-18T16:32:15.065Z
+  "Lebkuchilla": [1.5, 1.25, 1.2, 1, 6.1, 5.7, 5.6, 5, 24.3, 23.7, 23.1, 22.5], // demand(base:High/neon:High/mega:High) | cat:9 | upd:2026-12-18T18:23:10.104Z
   "French Bulldog": [1.5, 1.25, 1.2, 1, 4.85, 4.55, 4.45, 4, 18.6, 18.15, 17.65, 17.2], // demand(base:Medium/neon:Medium/mega:Medium) | cat:9 | origin:Homepass | upd:2026-10-16T12:55:09.002Z
   "Golden Rat": [1.5, 1.25, 1.2, 1, 5.7, 5.4, 5.25, 4.7, 22.9, 22.3, 21.75, 21.15], // demand(base:Medium/neon:Medium/mega:Medium) | cat:9 | origin:Lunar New Year (2020) | upd:2026-08-05T17:14:38.775Z
   "Mini Schnauzer": [1.5, 1.25, 1.2, 1, 4.85, 4.55, 4.45, 4, 18.6, 18.15, 17.65, 17.2], // demand(base:Medium/neon:Medium/mega:Medium) | cat:9 | origin:Homepass | upd:2026-10-16T12:55:01.662Z
@@ -1103,18 +1103,18 @@ window.amvggMatrix = {
   "Standard Gorilla Box": [0, 0, 0, 0.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2025-12-03T20:31:26.521Z
   "Standard Gibbon Box": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2025-12-03T20:34:59.651Z
   "2D Box": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-06-16T17:34:55.656Z
+  "Spider Gift": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-12-18T18:32:39.444Z
   "Kaijunior Box": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T18:43:00.266Z
-  "Ice Tray": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T18:45:20.728Z
   "Kelp Raider Box": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T18:46:48.130Z
-  "Spider Gift": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T18:47:34.385Z
+  "Ice Tray": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T18:45:20.728Z
   "Box of Jokes": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T18:50:39.633Z
+  "Snow Globe Box": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-12-18T18:32:09.212Z
+  "Aberdeen Angus Box": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-12-18T18:32:09.212Z
+  "Poltergeist Box": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-12-18T18:32:09.212Z
   "Admin Abuse Box": [0, 0, 0, 0.043, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-06-24T11:58:11.225Z
-  "Aberdeen Angus Box": [0, 0, 0, 0.036, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T18:44:15.521Z
-  "Snow Globe Box": [0, 0, 0, 0.029, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-12-18T16:33:38.253Z
-  "Poltergeist Box": [0, 0, 0, 0.029, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-15T11:48:55.006Z
-  "Rubber Ducky Box": [0, 0, 0, 0.021, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T18:49:02.089Z
-  "Oakee Box": [0, 0, 0, 0.014, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T15:28:09.657Z
-  "Choccybunny Box": [0, 0, 0, 0.014, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-10-09T15:27:21.125Z
+  "Oakee Box": [0, 0, 0, 0.036, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-12-18T18:32:17.037Z
+  "Choccybunny Box": [0, 0, 0, 0.036, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-12-18T18:32:17.037Z
+  "Rubber Ducky Box": [0, 0, 0, 0.029, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:gifts | upd:2026-12-18T18:32:09.212Z
   "Rainbow Rattle": [0, 0, 0, 1680.25, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-11-06T12:56:23.472Z
   "Candy Cannon": [0, 0, 0, 185.9, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-09-01T14:34:43.164Z
   "Flying Broomstick": [0, 0, 0, 72.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:toys | upd:2026-10-16T13:16:40.058Z
