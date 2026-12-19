@@ -16774,7 +16774,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-14T19:10:51.855Z"
+    "lastUpdatedAt": "2026-12-19T15:12:34.338Z"
   },
   "Admin Vision Wings": {
     "demand": {
@@ -16793,7 +16793,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-14T19:10:51.855Z"
+    "lastUpdatedAt": "2026-12-19T15:12:34.338Z"
   },
   "Admin Vision Glasses": {
     "demand": {
@@ -16812,7 +16812,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-14T19:10:51.855Z"
+    "lastUpdatedAt": "2026-12-19T15:12:34.338Z"
   },
   "Jade Moth Wings": {
     "demand": {

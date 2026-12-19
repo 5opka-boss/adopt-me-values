@@ -62,9 +62,9 @@
 {"section":"petwear","id":"6822ab45623c4b2f9976d15f","name":"Banana Hat","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-08-22T13:50:11.837Z"}
 {"section":"petwear","id":"67028ad50932eb0782f3e0ca","name":"Pink Heart Glasses","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:42:49.040Z"}
 {"section":"petwear","id":"684d915af8879759774dcc11","name":"Strawberry Hat","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-01-01T16:00:44.563Z"}
-{"section":"petwear","id":"6b02d1c527f127cc0e892177","name":"Admin Vision Cap","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-12-14T19:10:51.855Z"}
-{"section":"petwear","id":"6b02d17b27f127cc0e892175","name":"Admin Vision Wings","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-12-14T19:10:51.855Z"}
-{"section":"petwear","id":"6b02d19e27f127cc0e892176","name":"Admin Vision Glasses","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-12-14T19:10:51.855Z"}
+{"section":"petwear","id":"6b02d1c527f127cc0e892177","name":"Admin Vision Cap","value":"0.007","demand":"Medium","lastUpdatedAt":"$D2026-12-19T15:12:34.338Z"}
+{"section":"petwear","id":"6b02d17b27f127cc0e892175","name":"Admin Vision Wings","value":"0.007","demand":"Medium","lastUpdatedAt":"$D2026-12-19T15:12:34.338Z"}
+{"section":"petwear","id":"6b02d19e27f127cc0e892176","name":"Admin Vision Glasses","value":"0.007","demand":"Medium","lastUpdatedAt":"$D2026-12-19T15:12:34.338Z"}
 {"section":"petwear","id":"685cc0c1f8879759774dcc68","name":"Jade Moth Wings","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-17T22:30:02.038Z"}
 {"section":"petwear","id":"6858bc61f8879759774dcc48","name":"Demon Wings","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-01T14:45:19.447Z"}
 {"section":"petwear","id":"6aa47d0c27f127cc0e89131c","name":"Fairy Wings","value":"0.0065","demand":"Low","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}

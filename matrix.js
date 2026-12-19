@@ -881,9 +881,9 @@ window.amvggMatrix = {
   "Banana Hat": [0, 0, 0, 1.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-22T13:50:11.837Z
   "Pink Heart Glasses": [0, 0, 0, 1.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-17T10:42:49.040Z
   "Strawberry Hat": [0, 0, 0, 1.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-01-01T16:00:44.563Z
-  "Admin Vision Cap": [0, 0, 0, 1.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-14T19:10:51.855Z
-  "Admin Vision Wings": [0, 0, 0, 1.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-14T19:10:51.855Z
-  "Admin Vision Glasses": [0, 0, 0, 1.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-14T19:10:51.855Z
+  "Admin Vision Cap": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-19T15:12:34.338Z
+  "Admin Vision Wings": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-19T15:12:34.338Z
+  "Admin Vision Glasses": [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-19T15:12:34.338Z
   "Jade Moth Wings": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-17T22:30:02.038Z
   "Demon Wings": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-01T14:45:19.447Z
   "Fairy Wings": [0, 0, 0, 0.95, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-26T09:52:41.894Z
