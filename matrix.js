@@ -824,17 +824,17 @@ window.amvggMatrix = {
   "Buzzing Honeypot Hat": [0, 0, 0, 105.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-17T13:34:03.984Z
   "Queen Bee Slippers": [0, 0, 0, 80.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-17T13:34:11.623Z
   "Rainbow Maker": [0, 0, 0, 75.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-19T12:24:26.319Z
-  "Frost Dragon Backpack": [0, 0, 0, 61.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-19T12:25:20.689Z
   "Giraffe Backpack": [0, 0, 0, 54.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-20T13:43:59.380Z
+  "Frost Dragon Backpack": [0, 0, 0, 52.9, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-20T11:03:17.965Z
   "Hive Backpack": [0, 0, 0, 51.5, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-11T13:55:03.375Z
-  "Frost Dragon Collar": [0, 0, 0, 44.35, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-19T12:25:29.784Z
+  "Frost Dragon Collar": [0, 0, 0, 37.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-20T11:03:24.386Z
   "Giraffe Hat": [0, 0, 0, 35.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-20T13:44:03.185Z
   "SSBD Beanie": [0, 0, 0, 33.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-19T12:24:17.318Z
   "Halo": [0, 0, 0, 32.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-11T13:59:22.540Z
   "Angel Wings": [0, 0, 0, 28.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-11T13:59:28.889Z
-  "Frost Dragon Headband": [0, 0, 0, 28.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-19T12:25:37.017Z
   "Cherry-On-Top": [0, 0, 0, 27.9, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-19T14:25:32.802Z
   "2022 Birthday Party Hat": [0, 0, 0, 23.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-08-28T11:56:35.941Z
+  "Frost Dragon Headband": [0, 0, 0, 22.9, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-20T11:03:33.805Z
   "2022 Birthday Cake": [0, 0, 0, 20.75, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-09-19T14:26:08.594Z
   "Unicorn Horn": [0, 0, 0, 20.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-19T12:24:35.174Z
   "2022 Birthday Cupcake Shoes": [0, 0, 0, 19.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-19T12:24:47.502Z

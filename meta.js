@@ -15674,25 +15674,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-19T12:24:26.319Z"
   },
-  "Frost Dragon Backpack": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-19T12:25:20.689Z"
-  },
   "Giraffe Backpack": {
     "demand": {
       "fr": "Medium",
@@ -15711,6 +15692,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-08-20T13:43:59.380Z"
+  },
+  "Frost Dragon Backpack": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-20T11:03:17.965Z"
   },
   "Hive Backpack": {
     "demand": {
@@ -15748,7 +15748,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-19T12:25:29.784Z"
+    "lastUpdatedAt": "2026-12-20T11:03:24.386Z"
   },
   "Giraffe Hat": {
     "demand": {
@@ -15826,25 +15826,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-11T13:59:28.889Z"
   },
-  "Frost Dragon Headband": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-19T12:25:37.017Z"
-  },
   "Cherry-On-Top": {
     "demand": {
       "fr": "Medium",
@@ -15882,6 +15863,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-08-28T11:56:35.941Z"
+  },
+  "Frost Dragon Headband": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-20T11:03:33.805Z"
   },
   "2022 Birthday Cake": {
     "demand": {
