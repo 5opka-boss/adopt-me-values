@@ -1652,6 +1652,25 @@ window.amvggMeta = {
     "origin": "Summer Festival (2023)",
     "lastUpdatedAt": "2026-12-19T12:22:07.150Z"
   },
+  "Silverback Gorilla": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 92,
+    "origin": "Crystal Egg and Basic Egg",
+    "lastUpdatedAt": "2026-11-16T16:03:57.965Z"
+  },
   "Frost Fury": {
     "demand": {
       "fr": "High",
@@ -1670,25 +1689,6 @@ window.amvggMeta = {
     "category": 10,
     "origin": "Winter Holiday (2020)",
     "lastUpdatedAt": "2026-12-17T13:28:41.364Z"
-  },
-  "Silverback Gorilla": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 92,
-    "origin": "Crystal Egg and Basic Egg",
-    "lastUpdatedAt": "2026-12-21T12:13:30.035Z"
   },
   "Many Mackerel": {
     "demand": {
@@ -2526,25 +2526,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-21T12:09:16.750Z"
   },
-  "Diamond King Penguin": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 22,
-    "origin": "Golden Goldfish",
-    "lastUpdatedAt": "2026-12-21T12:12:36.240Z"
-  },
   "Moose Calf": {
     "demand": {
       "fr": "Medium",
@@ -2563,6 +2544,25 @@ window.amvggMeta = {
     "category": 22,
     "origin": "Camping Shop",
     "lastUpdatedAt": "2026-11-27T12:54:49.331Z"
+  },
+  "Diamond King Penguin": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 22,
+    "origin": "Golden Goldfish",
+    "lastUpdatedAt": "2026-12-17T13:27:17.818Z"
   },
   "Alley Cat": {
     "demand": {
