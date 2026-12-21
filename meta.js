@@ -16,7 +16,7 @@ window.amvggMeta = {
     },
     "category": 13,
     "origin": "Halloween Event (2019)",
-    "lastUpdatedAt": "2026-12-19T12:08:05.069Z"
+    "lastUpdatedAt": "2026-12-21T16:32:31.195Z"
   },
   "Shadow Dragon": {
     "demand": {

@@ -1,5 +1,5 @@
 window.amvggMatrix = {
-  "Bat Dragon": [811.5, 811.5, 811.5, 818.65, 1851.85, 1887.6, 1880.45, 1944.8, 5248.1, 5291, 5276.7, 5891.6], // demand(base:High/neon:High/mega:High) | cat:13 | origin:Halloween Event (2019) | upd:2026-12-19T12:08:05.069Z
+  "Bat Dragon": [811.5, 811.5, 811.5, 818.65, 1851.85, 1887.6, 1880.45, 1944.8, 5248.1, 5291, 5276.7, 5920.2], // demand(base:High/neon:High/mega:High) | cat:13 | origin:Halloween Event (2019) | upd:2026-12-21T16:32:31.195Z
   "Shadow Dragon": [561.25, 561.25, 561.25, 664.95, 1101.1, 1151.15, 1186.9, 1515.8, 2645.5, 2745.6, 2860, 4454.45], // demand(base:High/neon:High/mega:High) | cat:13 | origin:Halloween Event (2019) | upd:2026-12-19T12:08:24.242Z
   "Giraffe": [388.95, 388.95, 388.95, 398.95, 747.15, 757.9, 750.75, 883.05, 2295.15, 2366.65, 2338.05, 3532.1], // demand(base:High/neon:High/mega:High) | cat:13 | origin:Safari Egg | upd:2026-12-19T12:08:34.475Z
   "Frost Dragon": [275.3, 275.3, 275.3, 289.55, 461.9, 471.9, 468.35, 561.25, 1251.25, 1344.2, 1337.05, 2187.9], // demand(base:High/neon:High/mega:High) | cat:13 | origin:Christmas Event (2019) | upd:2026-12-19T12:07:51.429Z
