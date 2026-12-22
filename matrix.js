@@ -835,8 +835,8 @@ window.amvggMatrix = {
   "Cherry-On-Top": [0, 0, 0, 27.9, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-19T14:25:32.802Z
   "2022 Birthday Party Hat": [0, 0, 0, 23.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-08-28T11:56:35.941Z
   "Frost Dragon Headband": [0, 0, 0, 22.9, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-20T11:03:33.805Z
-  "2022 Birthday Cake": [0, 0, 0, 20.75, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-09-19T14:26:08.594Z
-  "Unicorn Horn": [0, 0, 0, 20.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-19T12:24:35.174Z
+  "2022 Birthday Cake": [0, 0, 0, 21.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-22T12:03:47.997Z
+  "Unicorn Horn": [0, 0, 0, 20.75, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-22T12:03:38.208Z
   "2022 Birthday Cupcake Shoes": [0, 0, 0, 19.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-19T12:24:47.502Z
   "Magic Girl Wings": [0, 0, 0, 18.6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-09T14:58:08.981Z
   "Rain Cloud Hat": [0, 0, 0, 15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-09T14:51:46.216Z
@@ -846,7 +846,7 @@ window.amvggMatrix = {
   "Tiny Wings": [0, 0, 0, 10, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-12-17T13:35:13.202Z
   "Toaster Hat": [0, 0, 0, 9.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(High) | cat:petwear | upd:2026-09-19T14:26:43.172Z
   "Ice Cream Cone Hat": [0, 0, 0, 6.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-10-12T16:03:32.356Z
-  "Santa Hat": [0, 0, 0, 6.45, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-11-27T13:16:04.009Z
+  "Santa Hat": [0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-22T12:03:26.520Z
   "Strawberry Shortcake Bat Dragon Backpack": [0, 0, 0, 5.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-27T16:49:39.390Z
   "Head Chef": [0, 0, 0, 5.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-07-22T13:22:26.471Z
   "Spring Bunny Hood": [0, 0, 0, 4.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-27T16:42:57.884Z
@@ -856,17 +856,17 @@ window.amvggMatrix = {
   "Goth Shoes": [0, 0, 0, 3.3, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-10-25T15:14:39.880Z
   "Shadow Wings": [0, 0, 0, 2.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:30:04.121Z
   "Pancake Stack": [0, 0, 0, 2.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-22T15:22:20.515Z
-  "Spring Bunny Nose": [0, 0, 0, 2.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-22T15:06:40.448Z
   "Propeller Hat": [0, 0, 0, 2.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-05-27T12:29:17.824Z
-  "Elf Hat": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-11-23T15:42:42.890Z
-  "Sailor Cap": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:34:57.460Z
+  "Spring Bunny Nose": [0, 0, 0, 2.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-22T15:06:40.448Z
   "Rain Boots": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-29T18:14:29.943Z
+  "Sailor Cap": [0, 0, 0, 1.85, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:34:57.460Z
   "Sandwich Hat": [0, 0, 0, 1.8, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-30T13:56:03.937Z
+  "Sushi Skateboard": [0, 0, 0, 1.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-26T10:01:20.156Z
+  "Halloween Black Axe Guitar Accessory": [0, 0, 0, 1.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:36:05.811Z
   "Eco Brown Hiking Backpack": [0, 0, 0, 1.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:39:41.493Z
   "Copter Hat": [0, 0, 0, 1.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-07-22T13:23:08.920Z
-  "Halloween Black Axe Guitar Accessory": [0, 0, 0, 1.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:36:05.811Z
-  "Sushi Skateboard": [0, 0, 0, 1.7, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-26T10:01:20.156Z
   "Shadow Aura": [0, 0, 0, 1.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-06-16T16:33:31.900Z
+  "Elf Hat": [0, 0, 0, 1.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-12-22T12:03:32.569Z
   "Monkey King Crown": [0, 0, 0, 1.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-08-03T14:01:57.639Z
   "Spring Bunny Feet": [0, 0, 0, 1.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-22T15:06:51.720Z
   "Clockwork Wings": [0, 0, 0, 1.55, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-26T09:52:41.894Z

@@ -16,8 +16,8 @@
 {"section":"petwear","id":"678e6c7a3cdc9ccd52f98847","name":"Cherry-On-Top","value":"0.195","demand":"Medium","lastUpdatedAt":"$D2026-09-19T14:25:32.802Z"}
 {"section":"petwear","id":"6822aaf9623c4b2f9976d15b","name":"2022 Birthday Party Hat","value":"0.1625","demand":"High","lastUpdatedAt":"$D2026-08-28T11:56:35.941Z"}
 {"section":"petwear","id":"6b1fed3f27f127cc0e8925e4","name":"Frost Dragon Headband","value":"0.16","demand":"Medium","lastUpdatedAt":"$D2026-12-20T11:03:33.805Z"}
-{"section":"petwear","id":"68163eee53b3a66a31bd0378","name":"2022 Birthday Cake","value":"0.145","demand":"High","lastUpdatedAt":"$D2026-09-19T14:26:08.594Z"}
-{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.1425","demand":"High","lastUpdatedAt":"$D2026-12-19T12:24:35.174Z"}
+{"section":"petwear","id":"68163eee53b3a66a31bd0378","name":"2022 Birthday Cake","value":"0.1475","demand":"High","lastUpdatedAt":"$D2026-12-22T12:03:47.997Z"}
+{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.145","demand":"High","lastUpdatedAt":"$D2026-12-22T12:03:38.208Z"}
 {"section":"petwear","id":"681b7661df6b075db726f0bf","name":"2022 Birthday Cupcake Shoes","value":"0.135","demand":"High","lastUpdatedAt":"$D2026-12-19T12:24:47.502Z"}
 {"section":"petwear","id":"681b7329df6b075db726f0ba","name":"Magic Girl Wings","value":"0.13","demand":"Medium","lastUpdatedAt":"$D2026-12-09T14:58:08.981Z"}
 {"section":"petwear","id":"681b729edf6b075db726f0b9","name":"Rain Cloud Hat","value":"0.105","demand":"High","lastUpdatedAt":"$D2026-12-09T14:51:46.216Z"}
@@ -27,7 +27,7 @@
 {"section":"petwear","id":"68207ac5e86a204e8bb964ad","name":"Tiny Wings","value":"0.07","demand":"High","lastUpdatedAt":"$D2026-12-17T13:35:13.202Z"}
 {"section":"petwear","id":"681b756adf6b075db726f0be","name":"Toaster Hat","value":"0.0675","demand":"High","lastUpdatedAt":"$D2026-09-19T14:26:43.172Z"}
 {"section":"petwear","id":"65d9c334412a333b3bd41399","name":"Ice Cream Cone Hat","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-10-12T16:03:32.356Z"}
-{"section":"petwear","id":"65d9bc84412a333b3bd41398","name":"Santa Hat","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:16:04.009Z"}
+{"section":"petwear","id":"65d9bc84412a333b3bd41398","name":"Santa Hat","value":"0.042","demand":"Medium","lastUpdatedAt":"$D2026-12-22T12:03:26.520Z"}
 {"section":"petwear","id":"67b4ea6524f815546f60a967","name":"Strawberry Shortcake Bat Dragon Backpack","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:49:39.390Z"}
 {"section":"petwear","id":"684d91edf8879759774dcc13","name":"Head Chef","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-07-22T13:22:26.471Z"}
 {"section":"petwear","id":"681b7442df6b075db726f0bd","name":"Spring Bunny Hood","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
@@ -37,17 +37,17 @@
 {"section":"petwear","id":"684f10e6f8879759774dcc25","name":"Goth Shoes","value":"0.0225","demand":"Medium","lastUpdatedAt":"$D2026-10-25T15:14:39.880Z"}
 {"section":"petwear","id":"681ca779e86a204e8bb964a8","name":"Shadow Wings","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:30:04.121Z"}
 {"section":"petwear","id":"684d4e8ff8879759774dcbf9","name":"Pancake Stack","value":"0.019","demand":"Medium","lastUpdatedAt":"$D2026-09-22T15:22:20.515Z"}
-{"section":"petwear","id":"681c7398df6b075db726f0c5","name":"Spring Bunny Nose","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2026-09-22T15:06:40.448Z"}
 {"section":"petwear","id":"683dde4c08e3d3b12d3803e8","name":"Propeller Hat","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2026-05-27T12:29:17.824Z"}
-{"section":"petwear","id":"65d9bc6f412a333b3bd41397","name":"Elf Hat","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-11-23T15:42:42.890Z"}
-{"section":"petwear","id":"6867c1d1d9913f89a9a6df77","name":"Sailor Cap","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:34:57.460Z"}
+{"section":"petwear","id":"681c7398df6b075db726f0c5","name":"Spring Bunny Nose","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2026-09-22T15:06:40.448Z"}
 {"section":"petwear","id":"68b0baadbf89349218f57953","name":"Rain Boots","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-09-29T18:14:29.943Z"}
+{"section":"petwear","id":"6867c1d1d9913f89a9a6df77","name":"Sailor Cap","value":"0.013","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:34:57.460Z"}
 {"section":"petwear","id":"6822a2da623c4b2f9976d159","name":"Sandwich Hat","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2026-08-30T13:56:03.937Z"}
+{"section":"petwear","id":"684d4ee6f8879759774dcbfc","name":"Sushi Skateboard","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-09-26T10:01:20.156Z"}
+{"section":"petwear","id":"689e16376c38d5e9f6f13702","name":"Halloween Black Axe Guitar Accessory","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:36:05.811Z"}
 {"section":"petwear","id":"689e18b36c38d5e9f6f13704","name":"Eco Brown Hiking Backpack","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:39:41.493Z"}
 {"section":"petwear","id":"6851b244f8879759774dcc3b","name":"Copter Hat","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-07-22T13:23:08.920Z"}
-{"section":"petwear","id":"689e16376c38d5e9f6f13702","name":"Halloween Black Axe Guitar Accessory","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:36:05.811Z"}
-{"section":"petwear","id":"684d4ee6f8879759774dcbfc","name":"Sushi Skateboard","value":"0.012","demand":"Medium","lastUpdatedAt":"$D2026-09-26T10:01:20.156Z"}
 {"section":"petwear","id":"684188b708e3d3b12d3803f3","name":"Shadow Aura","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:33:31.900Z"}
+{"section":"petwear","id":"65d9bc6f412a333b3bd41397","name":"Elf Hat","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-12-22T12:03:32.569Z"}
 {"section":"petwear","id":"683c388108e3d3b12d3803cf","name":"Monkey King Crown","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-08-03T14:01:57.639Z"}
 {"section":"petwear","id":"681c73a4df6b075db726f0c6","name":"Spring Bunny Feet","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-09-22T15:06:51.720Z"}
 {"section":"petwear","id":"6858ca35f8879759774dcc59","name":"Clockwork Wings","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2026-09-26T09:52:41.894Z"}

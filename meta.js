@@ -15900,7 +15900,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-09-19T14:26:08.594Z"
+    "lastUpdatedAt": "2026-12-22T12:03:47.997Z"
   },
   "Unicorn Horn": {
     "demand": {
@@ -15919,7 +15919,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-12-19T12:24:35.174Z"
+    "lastUpdatedAt": "2026-12-22T12:03:38.208Z"
   },
   "2022 Birthday Cupcake Shoes": {
     "demand": {
@@ -16109,7 +16109,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-11-27T13:16:04.009Z"
+    "lastUpdatedAt": "2026-12-22T12:03:26.520Z"
   },
   "Strawberry Shortcake Bat Dragon Backpack": {
     "demand": {
@@ -16282,25 +16282,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-22T15:22:20.515Z"
   },
-  "Spring Bunny Nose": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-22T15:06:40.448Z"
-  },
   "Propeller Hat": {
     "demand": {
       "fr": "Medium",
@@ -16320,7 +16301,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-05-27T12:29:17.824Z"
   },
-  "Elf Hat": {
+  "Spring Bunny Nose": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -16337,26 +16318,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-11-23T15:42:42.890Z"
-  },
-  "Sailor Cap": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:34:57.460Z"
+    "lastUpdatedAt": "2026-09-22T15:06:40.448Z"
   },
   "Rain Boots": {
     "demand": {
@@ -16377,6 +16339,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-29T18:14:29.943Z"
   },
+  "Sailor Cap": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:34:57.460Z"
+  },
   "Sandwich Hat": {
     "demand": {
       "fr": "Medium",
@@ -16395,6 +16376,44 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-08-30T13:56:03.937Z"
+  },
+  "Sushi Skateboard": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T10:01:20.156Z"
+  },
+  "Halloween Black Axe Guitar Accessory": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:36:05.811Z"
   },
   "Eco Brown Hiking Backpack": {
     "demand": {
@@ -16434,44 +16453,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-07-22T13:23:08.920Z"
   },
-  "Halloween Black Axe Guitar Accessory": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:36:05.811Z"
-  },
-  "Sushi Skateboard": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T10:01:20.156Z"
-  },
   "Shadow Aura": {
     "demand": {
       "fr": "Medium",
@@ -16490,6 +16471,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:33:31.900Z"
+  },
+  "Elf Hat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-22T12:03:32.569Z"
   },
   "Monkey King Crown": {
     "demand": {
