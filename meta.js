@@ -926,9 +926,9 @@ window.amvggMeta = {
       "mr": "High",
       "mnopot": "High"
     },
-    "category": 70,
+    "category": 69,
     "origin": null,
-    "lastUpdatedAt": "2026-12-23T12:42:24.585Z"
+    "lastUpdatedAt": "2026-12-23T12:11:01.025Z"
   },
   "Munchkin Cat": {
     "demand": {
@@ -2450,25 +2450,6 @@ window.amvggMeta = {
     "origin": "Lunar New Year (2022)",
     "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
   },
-  "Purple Butterfly": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 22,
-    "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-12-23T12:37:01.906Z"
-  },
   "Platypus": {
     "demand": {
       "fr": "Medium",
@@ -2506,6 +2487,25 @@ window.amvggMeta = {
     "category": 22,
     "origin": "Spring Festival (2023)",
     "lastUpdatedAt": "2026-12-17T13:26:29.449Z"
+  },
+  "Purple Butterfly": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 22,
+    "origin": "Butterfly Sanctuary",
+    "lastUpdatedAt": "2026-12-17T13:27:03.459Z"
   },
   "Moose Calf": {
     "demand": {
