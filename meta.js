@@ -1004,7 +1004,7 @@ window.amvggMeta = {
     },
     "category": 69,
     "origin": null,
-    "lastUpdatedAt": "2026-12-24T18:42:16.049Z"
+    "lastUpdatedAt": "2026-12-24T19:21:22.206Z"
   },
   "Jellyfish": {
     "demand": {
@@ -8813,7 +8813,7 @@ window.amvggMeta = {
     },
     "category": 5,
     "origin": null,
-    "lastUpdatedAt": "2026-12-24T16:20:39.501Z"
+    "lastUpdatedAt": "2026-12-24T19:21:28.130Z"
   },
   "Fanghorn Tortoise": {
     "demand": {
@@ -13221,7 +13221,7 @@ window.amvggMeta = {
     },
     "category": 1,
     "origin": null,
-    "lastUpdatedAt": "2026-12-24T16:18:54.073Z"
+    "lastUpdatedAt": "2026-12-24T19:21:32.179Z"
   },
   "Wren": {
     "demand": {
