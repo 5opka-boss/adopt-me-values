@@ -208,25 +208,6 @@ window.amvggMeta = {
     "origin": "Campfire Cookie Lure",
     "lastUpdatedAt": "2026-12-24T11:44:27.674Z"
   },
-  "Haetae": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 50,
-    "origin": "Lunar New Year (2025)",
-    "lastUpdatedAt": "2026-12-24T11:53:10.340Z"
-  },
   "Evil Unicorn": {
     "demand": {
       "fr": "High",
@@ -245,6 +226,25 @@ window.amvggMeta = {
     "category": 13,
     "origin": "Halloween Event (2019)",
     "lastUpdatedAt": "2026-12-23T11:58:04.002Z"
+  },
+  "Haetae": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 50,
+    "origin": "Lunar New Year (2025)",
+    "lastUpdatedAt": "2026-12-24T11:53:10.340Z"
   },
   "Cryptid": {
     "demand": {
@@ -341,25 +341,6 @@ window.amvggMeta = {
     "origin": "Christmas Event (2019)",
     "lastUpdatedAt": "2026-12-23T12:01:15.549Z"
   },
-  "Arctic Reindeer": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 13,
-    "origin": "Christmas Event (2019)",
-    "lastUpdatedAt": "2026-12-23T12:01:34.890Z"
-  },
   "Mini Pig": {
     "demand": {
       "fr": "High",
@@ -378,6 +359,25 @@ window.amvggMeta = {
     "category": 44,
     "origin": "Summer State Fair (2024)",
     "lastUpdatedAt": "2026-12-23T12:01:49.512Z"
+  },
+  "Arctic Reindeer": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 13,
+    "origin": "Christmas Event (2019)",
+    "lastUpdatedAt": "2026-12-23T12:01:34.890Z"
   },
   "Goose": {
     "demand": {
@@ -778,25 +778,6 @@ window.amvggMeta = {
     "origin": "Aussie Egg",
     "lastUpdatedAt": "2026-12-23T12:07:55.833Z"
   },
-  "Candicorn": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 70,
-    "origin": "Sugar Festival Event (2026)",
-    "lastUpdatedAt": "2026-12-24T11:46:26.367Z"
-  },
   "Albino Monkey": {
     "demand": {
       "fr": "High",
@@ -815,6 +796,25 @@ window.amvggMeta = {
     "category": 13,
     "origin": "Monkey Fairground",
     "lastUpdatedAt": "2026-12-23T12:08:45.323Z"
+  },
+  "Candicorn": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 70,
+    "origin": "Sugar Festival Event (2026)",
+    "lastUpdatedAt": "2026-12-24T11:46:26.367Z"
   },
   "Elephant": {
     "demand": {
@@ -873,25 +873,6 @@ window.amvggMeta = {
     "origin": "Jungle Egg",
     "lastUpdatedAt": "2026-12-23T12:09:34.033Z"
   },
-  "Border Collie": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 69,
-    "origin": "Spring Festival (2023)",
-    "lastUpdatedAt": "2026-12-24T11:46:35.018Z"
-  },
   "Lion": {
     "demand": {
       "fr": "High",
@@ -910,6 +891,25 @@ window.amvggMeta = {
     "category": 67,
     "origin": "Safari Egg",
     "lastUpdatedAt": "2026-12-23T12:10:03.348Z"
+  },
+  "Border Collie": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 69,
+    "origin": "Spring Festival (2023)",
+    "lastUpdatedAt": "2026-12-24T11:46:35.018Z"
   },
   "Strawberry Tortle": {
     "demand": {
@@ -987,6 +987,25 @@ window.amvggMeta = {
     "origin": "Día De Los Muertos Event (2024)",
     "lastUpdatedAt": "2026-12-19T12:17:53.578Z"
   },
+  "Aurelicorn": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": 69,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-24T18:42:16.049Z"
+  },
   "Jellyfish": {
     "demand": {
       "fr": "High",
@@ -1005,25 +1024,6 @@ window.amvggMeta = {
     "category": 100,
     "origin": "UGC Event",
     "lastUpdatedAt": "2026-12-23T12:13:05.569Z"
-  },
-  "Aurelicorn": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": 69,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-24T16:55:44.570Z"
   },
   "Pig": {
     "demand": {
@@ -1044,25 +1044,6 @@ window.amvggMeta = {
     "origin": "Farm Egg",
     "lastUpdatedAt": "2026-12-23T12:13:17.601Z"
   },
-  "Caterpillar": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 68,
-    "origin": "Farm Zone",
-    "lastUpdatedAt": "2026-12-23T12:13:40.707Z"
-  },
   "Blue Dog": {
     "demand": {
       "fr": "Medium",
@@ -1081,6 +1062,25 @@ window.amvggMeta = {
     "category": 12,
     "origin": "Blue Egg",
     "lastUpdatedAt": "2026-12-04T15:02:21.891Z"
+  },
+  "Caterpillar": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 68,
+    "origin": "Farm Zone",
+    "lastUpdatedAt": "2026-12-23T12:13:40.707Z"
   },
   "Werewolf": {
     "demand": {
@@ -1101,25 +1101,6 @@ window.amvggMeta = {
     "origin": "Halloween Event (2023)",
     "lastUpdatedAt": "2026-12-19T12:18:10.124Z"
   },
-  "Black-Chested Pheasant": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 69,
-    "origin": "Golden Wheat",
-    "lastUpdatedAt": "2026-11-28T15:30:45.838Z"
-  },
   "Frost Unicorn": {
     "demand": {
       "fr": "Medium",
@@ -1139,25 +1120,6 @@ window.amvggMeta = {
     "origin": "Event Stand",
     "lastUpdatedAt": "2026-12-17T13:24:02.062Z"
   },
-  "Sea Slug": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 69,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-12-21T12:08:16.965Z"
-  },
   "Winged Tiger": {
     "demand": {
       "fr": "Medium",
@@ -1176,6 +1138,44 @@ window.amvggMeta = {
     "category": 68,
     "origin": "Lunar New Year (2023)",
     "lastUpdatedAt": "2026-11-27T13:09:46.207Z"
+  },
+  "Black-Chested Pheasant": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 69,
+    "origin": "Golden Wheat",
+    "lastUpdatedAt": "2026-11-28T15:30:45.838Z"
+  },
+  "Sea Slug": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 69,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-12-21T12:08:16.965Z"
   },
   "Arctic Fox": {
     "demand": {
@@ -1215,25 +1215,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-27T12:53:08.270Z"
   },
-  "Frostbite Bear": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 69,
-    "origin": "Ice Dimension Event (2025)",
-    "lastUpdatedAt": "2026-12-08T15:17:18.811Z"
-  },
   "Tortoiseshell Guinea Pig": {
     "demand": {
       "fr": "Medium",
@@ -1271,6 +1252,25 @@ window.amvggMeta = {
     "category": 69,
     "origin": null,
     "lastUpdatedAt": "2026-12-24T11:48:22.372Z"
+  },
+  "Frostbite Bear": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 69,
+    "origin": "Ice Dimension Event (2025)",
+    "lastUpdatedAt": "2026-12-08T15:17:18.811Z"
   },
   "Strawberry Hatchlings": {
     "demand": {
@@ -1348,25 +1348,6 @@ window.amvggMeta = {
     "origin": "Día De Los Muertos Event (2024)",
     "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
   },
-  "Irish Water Spaniel": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 98,
-    "origin": "UGC Event",
-    "lastUpdatedAt": "2026-11-27T12:54:07.757Z"
-  },
   "Tio De Nadal": {
     "demand": {
       "fr": "Medium",
@@ -1385,6 +1366,25 @@ window.amvggMeta = {
     "category": 99,
     "origin": "Fool Egg",
     "lastUpdatedAt": "2026-12-17T13:24:17.822Z"
+  },
+  "Irish Water Spaniel": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 98,
+    "origin": "UGC Event",
+    "lastUpdatedAt": "2026-11-27T12:54:07.757Z"
   },
   "Pink Cat": {
     "demand": {
@@ -1424,25 +1424,6 @@ window.amvggMeta = {
     "origin": "Jungle Zone",
     "lastUpdatedAt": "2026-12-23T12:14:50.707Z"
   },
-  "Cupid Dragon": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 99,
-    "origin": "Valentine's Event (2025)",
-    "lastUpdatedAt": "2026-12-23T12:15:13.508Z"
-  },
   "Royal Mistletroll": {
     "demand": {
       "fr": "Medium",
@@ -1461,6 +1442,25 @@ window.amvggMeta = {
     "category": 99,
     "origin": "Winter Festival (2024)",
     "lastUpdatedAt": "2026-12-23T12:14:37.778Z"
+  },
+  "Cupid Dragon": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 99,
+    "origin": "Valentine's Event (2025)",
+    "lastUpdatedAt": "2026-12-23T12:15:13.508Z"
   },
   "Pirate Ghost Capuchin Monkey": {
     "demand": {
@@ -1557,25 +1557,6 @@ window.amvggMeta = {
     "origin": "Camping Shop",
     "lastUpdatedAt": "2026-11-29T16:47:25.938Z"
   },
-  "Bald Eagle": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 95,
-    "origin": "Summer State Fair (2024)",
-    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
-  },
   "Vampire Dragon": {
     "demand": {
       "fr": "Medium",
@@ -1594,6 +1575,25 @@ window.amvggMeta = {
     "category": 95,
     "origin": "Halloween Event (2023)",
     "lastUpdatedAt": "2026-11-23T15:35:51.209Z"
+  },
+  "Bald Eagle": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 95,
+    "origin": "Summer State Fair (2024)",
+    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
   },
   "Fallow Deer": {
     "demand": {
@@ -1804,25 +1804,6 @@ window.amvggMeta = {
     "origin": "Meme Pets Stand",
     "lastUpdatedAt": "2026-12-23T12:18:57.018Z"
   },
-  "Copycat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 92,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-06T12:47:39.752Z"
-  },
   "Diamond Hummingbird": {
     "demand": {
       "fr": "Medium",
@@ -1841,6 +1822,25 @@ window.amvggMeta = {
     "category": 93,
     "origin": "Pets Plus Subscription",
     "lastUpdatedAt": "2026-11-27T12:55:51.896Z"
+  },
+  "Copycat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 92,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-06T12:47:39.752Z"
   },
   "Giant Gold Scarab": {
     "demand": {
@@ -1899,44 +1899,6 @@ window.amvggMeta = {
     "origin": "Jungle Zone",
     "lastUpdatedAt": "2026-12-23T12:18:24.363Z"
   },
-  "Shrew": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 10,
-    "origin": "Christmas Event (2019)",
-    "lastUpdatedAt": "2026-12-04T15:13:34.209Z"
-  },
-  "Silverback Gorilla": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 92,
-    "origin": "Crystal Egg and Basic Egg",
-    "lastUpdatedAt": "2026-12-24T11:47:07.655Z"
-  },
   "Field Mouse": {
     "demand": {
       "fr": "Medium",
@@ -1975,6 +1937,44 @@ window.amvggMeta = {
     "origin": "Halloween Event (2019)",
     "lastUpdatedAt": "2026-11-29T13:42:34.074Z"
   },
+  "Silverback Gorilla": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 92,
+    "origin": "Crystal Egg and Basic Egg",
+    "lastUpdatedAt": "2026-12-24T11:47:07.655Z"
+  },
+  "Shrew": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 10,
+    "origin": "Christmas Event (2019)",
+    "lastUpdatedAt": "2026-12-04T15:13:34.209Z"
+  },
   "Nessie": {
     "demand": {
       "fr": "Medium",
@@ -1994,25 +1994,6 @@ window.amvggMeta = {
     "origin": "Scottish Pets Update (2023)",
     "lastUpdatedAt": "2026-11-29T13:26:05.644Z"
   },
-  "Groundhog": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 20,
-    "origin": "Groundhog Stand",
-    "lastUpdatedAt": "2026-11-28T15:32:14.447Z"
-  },
   "Phantom Dragon": {
     "demand": {
       "fr": "Medium",
@@ -2031,6 +2012,25 @@ window.amvggMeta = {
     "category": 20,
     "origin": "Halloween Event (2025",
     "lastUpdatedAt": "2026-12-24T11:49:01.429Z"
+  },
+  "Groundhog": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 20,
+    "origin": "Groundhog Stand",
+    "lastUpdatedAt": "2026-11-28T15:32:14.447Z"
   },
   "Owlbear": {
     "demand": {
@@ -2070,6 +2070,25 @@ window.amvggMeta = {
     "origin": "UGC Event",
     "lastUpdatedAt": "2026-11-22T15:41:31.344Z"
   },
+  "Rose Dragon": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 19,
+    "origin": "Valentine's Event (2026)",
+    "lastUpdatedAt": "2026-12-11T13:39:29.987Z"
+  },
   "Jester Dragon": {
     "demand": {
       "fr": "Medium",
@@ -2108,25 +2127,6 @@ window.amvggMeta = {
     "origin": "Safari Egg",
     "lastUpdatedAt": "2026-11-16T12:26:42.258Z"
   },
-  "Rose Dragon": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 19,
-    "origin": "Valentine's Event (2026)",
-    "lastUpdatedAt": "2026-12-11T13:39:29.987Z"
-  },
   "Diamond Albatross": {
     "demand": {
       "fr": "Medium",
@@ -2146,25 +2146,6 @@ window.amvggMeta = {
     "origin": "Golden Clam",
     "lastUpdatedAt": "2026-11-16T12:26:42.258Z"
   },
-  "Christmas Pudding Pup": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 19,
-    "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-12-23T12:17:52.457Z"
-  },
   "Hero Gibbon": {
     "demand": {
       "fr": "Medium",
@@ -2183,6 +2164,25 @@ window.amvggMeta = {
     "category": 19,
     "origin": "Gibbon Fairground",
     "lastUpdatedAt": "2026-11-25T15:01:57.574Z"
+  },
+  "Christmas Pudding Pup": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 19,
+    "origin": "Winter Festival (2023)",
+    "lastUpdatedAt": "2026-12-23T12:17:52.457Z"
   },
   "Red Dutch Guinea Pig": {
     "demand": {
@@ -2222,25 +2222,6 @@ window.amvggMeta = {
     "origin": "Winter Festival (2023)",
     "lastUpdatedAt": "2026-12-22T11:58:31.053Z"
   },
-  "Polar Bear": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 10,
-    "origin": "Christmas Event (2019)",
-    "lastUpdatedAt": "2026-11-13T15:18:19.495Z"
-  },
   "Brown Bear": {
     "demand": {
       "fr": "Medium",
@@ -2259,6 +2240,25 @@ window.amvggMeta = {
     "category": 10,
     "origin": "Jungle Egg",
     "lastUpdatedAt": "2026-10-27T15:32:20.002Z"
+  },
+  "Polar Bear": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 10,
+    "origin": "Christmas Event (2019)",
+    "lastUpdatedAt": "2026-11-13T15:18:19.495Z"
   },
   "Glormy Leo": {
     "demand": {
@@ -2336,63 +2336,6 @@ window.amvggMeta = {
     "origin": "Halloween Event (2021)",
     "lastUpdatedAt": "2026-12-24T11:48:49.777Z"
   },
-  "Hyena": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 10,
-    "origin": "Safari Egg",
-    "lastUpdatedAt": "2026-07-28T14:37:15.604Z"
-  },
-  "Pineapple Owl": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 22,
-    "origin": "Golden Seed Ball",
-    "lastUpdatedAt": "2026-12-23T12:22:31.633Z"
-  },
-  "Puffin": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 21,
-    "origin": "Winter Holiday (2021)",
-    "lastUpdatedAt": "2026-12-14T15:08:41.418Z"
-  },
   "Jousting Horse": {
     "demand": {
       "fr": "Medium",
@@ -2411,6 +2354,25 @@ window.amvggMeta = {
     "category": 22,
     "origin": "Halloween Event (2022)",
     "lastUpdatedAt": "2026-11-19T16:31:31.039Z"
+  },
+  "Hyena": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 10,
+    "origin": "Safari Egg",
+    "lastUpdatedAt": "2026-07-28T14:37:15.604Z"
   },
   "Arctic Dusk Dragon": {
     "demand": {
@@ -2431,7 +2393,26 @@ window.amvggMeta = {
     "origin": "Winter Event (2025)",
     "lastUpdatedAt": "2026-12-11T13:46:26.597Z"
   },
-  "Diamond King Penguin": {
+  "Puffin": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 21,
+    "origin": "Winter Holiday (2021)",
+    "lastUpdatedAt": "2026-12-14T15:08:41.418Z"
+  },
+  "Pineapple Owl": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -2447,46 +2428,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 22,
-    "origin": "Golden Goldfish",
-    "lastUpdatedAt": "2026-12-23T12:16:16.097Z"
-  },
-  "Platypus": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 10,
-    "origin": "Jungle Egg",
-    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
-  },
-  "Dancing Dragon": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 10,
-    "origin": "Lunar New Year (2022)",
-    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
+    "origin": "Golden Seed Ball",
+    "lastUpdatedAt": "2026-12-23T12:22:31.633Z"
   },
   "Purple Butterfly": {
     "demand": {
@@ -2507,6 +2450,44 @@ window.amvggMeta = {
     "origin": "Butterfly Sanctuary",
     "lastUpdatedAt": "2026-12-23T12:37:01.906Z"
   },
+  "Dancing Dragon": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 10,
+    "origin": "Lunar New Year (2022)",
+    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
+  },
+  "Diamond King Penguin": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 22,
+    "origin": "Golden Goldfish",
+    "lastUpdatedAt": "2026-12-23T12:16:16.097Z"
+  },
   "Hare": {
     "demand": {
       "fr": "Medium",
@@ -2526,7 +2507,7 @@ window.amvggMeta = {
     "origin": "Spring Festival (2023)",
     "lastUpdatedAt": "2026-12-17T13:26:29.449Z"
   },
-  "Lava Dragon": {
+  "Platypus": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -2542,8 +2523,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 10,
-    "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-12-24T11:48:37.497Z"
+    "origin": "Jungle Egg",
+    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
   },
   "Moose Calf": {
     "demand": {
@@ -2564,7 +2545,7 @@ window.amvggMeta = {
     "origin": "Camping Shop",
     "lastUpdatedAt": "2026-11-27T12:54:49.331Z"
   },
-  "Rainbow Dragon": {
+  "Lava Dragon": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -2579,9 +2560,9 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 22,
-    "origin": "Lunar New Year (2024)",
-    "lastUpdatedAt": "2026-10-16T12:45:07.166Z"
+    "category": 10,
+    "origin": "Halloween Event (2022)",
+    "lastUpdatedAt": "2026-12-24T11:48:37.497Z"
   },
   "Alley Cat": {
     "demand": {
@@ -2601,6 +2582,25 @@ window.amvggMeta = {
     "category": 22,
     "origin": "Urban Egg",
     "lastUpdatedAt": "2026-11-27T13:19:06.563Z"
+  },
+  "Rainbow Dragon": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 22,
+    "origin": "Lunar New Year (2024)",
+    "lastUpdatedAt": "2026-10-16T12:45:07.166Z"
   },
   "Cheetah": {
     "demand": {
@@ -2716,25 +2716,6 @@ window.amvggMeta = {
     "origin": "Summer State Fair (2024)",
     "lastUpdatedAt": "2026-12-23T12:17:09.203Z"
   },
-  "Diamond Hamster": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Golden Corn",
-    "lastUpdatedAt": "2026-12-23T12:17:29.585Z"
-  },
   "Wood Pigeon": {
     "demand": {
       "fr": "Medium",
@@ -2753,6 +2734,25 @@ window.amvggMeta = {
     "category": 23,
     "origin": "Spring Festival (2023)",
     "lastUpdatedAt": "2026-12-23T12:17:36.111Z"
+  },
+  "Diamond Hamster": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Golden Corn",
+    "lastUpdatedAt": "2026-12-23T12:17:29.585Z"
   },
   "Velocirooster": {
     "demand": {
@@ -2773,7 +2773,7 @@ window.amvggMeta = {
     "origin": "Admin Abuse Egg",
     "lastUpdatedAt": "2026-12-16T15:00:54.230Z"
   },
-  "Leviathan": {
+  "Candy Hare": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -2789,8 +2789,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 23,
-    "origin": "Summer Festival (2023)",
-    "lastUpdatedAt": "2026-08-28T11:48:02.297Z"
+    "origin": "Winter Festival (2023)",
+    "lastUpdatedAt": "2026-12-11T13:40:56.729Z"
   },
   "Ice Cream Hermit Crab": {
     "demand": {
@@ -2811,7 +2811,7 @@ window.amvggMeta = {
     "origin": "Summer Festival (2023)",
     "lastUpdatedAt": "2026-07-28T14:44:37.821Z"
   },
-  "Flash Weasel": {
+  "Leviathan": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -2827,8 +2827,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 23,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-12T14:31:33.638Z"
+    "origin": "Summer Festival (2023)",
+    "lastUpdatedAt": "2026-08-28T11:48:02.297Z"
   },
   "Snow Monkey": {
     "demand": {
@@ -2849,7 +2849,7 @@ window.amvggMeta = {
     "origin": "Winter Festival (2023)",
     "lastUpdatedAt": "2026-11-16T16:21:53.416Z"
   },
-  "Candy Hare": {
+  "Flash Weasel": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -2865,8 +2865,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 23,
-    "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-12-11T13:40:56.729Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-12-12T14:31:33.638Z"
   },
   "Haetyphoon": {
     "demand": {
@@ -2887,25 +2887,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-13T14:16:00.206Z"
   },
-  "Aestus": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-20T11:01:16.689Z"
-  },
   "Flaming Fox": {
     "demand": {
       "fr": "Medium",
@@ -2925,25 +2906,6 @@ window.amvggMeta = {
     "origin": "Burnt Bites Bait/Baked Alaska Bait",
     "lastUpdatedAt": "2026-08-05T17:05:23.468Z"
   },
-  "Ice Wolf": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-12-22T11:59:15.719Z"
-  },
   "Albino Gorilla": {
     "demand": {
       "fr": "Medium",
@@ -2962,6 +2924,44 @@ window.amvggMeta = {
     "category": 23,
     "origin": "Gorilla Fairground",
     "lastUpdatedAt": "2026-08-24T13:40:20.417Z"
+  },
+  "Aestus": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-20T11:01:16.689Z"
+  },
+  "Ice Wolf": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Winter Event (2022)",
+    "lastUpdatedAt": "2026-12-22T11:59:15.719Z"
   },
   "Tree Kangaroo": {
     "demand": {
@@ -3020,25 +3020,6 @@ window.amvggMeta = {
     "origin": "DJ Gamepass",
     "lastUpdatedAt": "2026-08-21T13:50:01.074Z"
   },
-  "Naughty Mistletroll": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-11-25T15:09:41.792Z"
-  },
   "Glormy Hound": {
     "demand": {
       "fr": "Medium",
@@ -3077,6 +3058,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-20T11:01:06.069Z"
   },
+  "Naughty Mistletroll": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-11-25T15:09:41.792Z"
+  },
   "Royal Corgi": {
     "demand": {
       "fr": "Medium",
@@ -3095,6 +3095,63 @@ window.amvggMeta = {
     "category": 23,
     "origin": "Royal Tea Party Event",
     "lastUpdatedAt": "2026-12-16T19:17:56.256Z"
+  },
+  "Frost Phoenix": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-12-22T11:58:58.073Z"
+  },
+  "Golden Chow-Chow": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Golden Bone",
+    "lastUpdatedAt": "2026-08-18T16:35:31.729Z"
+  },
+  "Gaelic Fae": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "St. Patrick's Day Update",
+    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
   },
   "Harp Seal": {
     "demand": {
@@ -3134,44 +3191,6 @@ window.amvggMeta = {
     "origin": "Farm Egg",
     "lastUpdatedAt": "2026-07-28T14:53:55.697Z"
   },
-  "Gaelic Fae": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "St. Patrick's Day Update",
-    "lastUpdatedAt": "2026-11-16T12:26:42.259Z"
-  },
-  "Frost Phoenix": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-12-22T11:58:58.073Z"
-  },
   "Ice Golem": {
     "demand": {
       "fr": "Medium",
@@ -3190,63 +3209,6 @@ window.amvggMeta = {
     "category": 23,
     "origin": "Winter Holiday (2021)",
     "lastUpdatedAt": "2026-12-22T11:59:02.869Z"
-  },
-  "Golden Chow-Chow": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Golden Bone",
-    "lastUpdatedAt": "2026-08-18T16:35:31.729Z"
-  },
-  "Violet Butterfly": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-12-07T14:57:49.085Z"
-  },
-  "Queen Bee": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Honey",
-    "lastUpdatedAt": "2026-12-21T12:10:22.343Z"
   },
   "Husky": {
     "demand": {
@@ -3267,6 +3229,25 @@ window.amvggMeta = {
     "origin": "Winter Holiday (2021)",
     "lastUpdatedAt": "2026-12-21T12:10:28.941Z"
   },
+  "Queen Bee": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Honey",
+    "lastUpdatedAt": "2026-12-21T12:10:22.343Z"
+  },
   "Lava Wolf": {
     "demand": {
       "fr": "Medium",
@@ -3286,7 +3267,7 @@ window.amvggMeta = {
     "origin": "Halloween Event (2022)",
     "lastUpdatedAt": "2026-12-22T11:59:40.220Z"
   },
-  "Corn Doggo": {
+  "Violet Butterfly": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -3302,8 +3283,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 23,
-    "origin": "Summer State Fair (2024)",
-    "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
+    "origin": "Butterfly Sanctuary",
+    "lastUpdatedAt": "2026-12-07T14:57:49.085Z"
   },
   "Ninja Monkey": {
     "demand": {
@@ -3343,7 +3324,7 @@ window.amvggMeta = {
     "origin": "Halloween Event (2020)",
     "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
   },
-  "Moonbeam Butterfly": {
+  "Corn Doggo": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -3359,7 +3340,7 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 23,
-    "origin": "Butterfly Sanctuary",
+    "origin": "Summer State Fair (2024)",
     "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
   },
   "Lamb": {
@@ -3379,6 +3360,25 @@ window.amvggMeta = {
     },
     "category": 23,
     "origin": "Easter Event (2021)",
+    "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
+  },
+  "Moonbeam Butterfly": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Butterfly Sanctuary",
     "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
   },
   "Swan": {
@@ -3457,25 +3457,6 @@ window.amvggMeta = {
     "origin": "Summer Festival (2023)",
     "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
   },
-  "Golden Penguin": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Golden Goldfish",
-    "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
-  },
   "Wooly Rhino": {
     "demand": {
       "fr": "Medium",
@@ -3493,6 +3474,25 @@ window.amvggMeta = {
     },
     "category": 23,
     "origin": "Winter Event (2022)",
+    "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
+  },
+  "Golden Penguin": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Golden Goldfish",
     "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
   },
   "Yule Log Dog": {
@@ -3533,25 +3533,6 @@ window.amvggMeta = {
     "origin": "Farm Egg",
     "lastUpdatedAt": "2026-11-08T14:58:27.053Z"
   },
-  "Dragonfruit Fox": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Crystal Egg",
-    "lastUpdatedAt": "2026-12-23T20:59:09.153Z"
-  },
   "Mule": {
     "demand": {
       "fr": "Medium",
@@ -3570,6 +3551,25 @@ window.amvggMeta = {
     "category": 9,
     "origin": "Halloween Event (2022)",
     "lastUpdatedAt": "2026-11-08T14:45:02.875Z"
+  },
+  "Dragonfruit Fox": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Crystal Egg",
+    "lastUpdatedAt": "2026-12-23T20:59:09.153Z"
   },
   "Astronaut Gorilla": {
     "demand": {
@@ -3609,25 +3609,6 @@ window.amvggMeta = {
     "origin": "Butterfly Sanctuary",
     "lastUpdatedAt": "2026-11-08T14:45:02.875Z"
   },
-  "Chef Gorilla": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Gorilla Fairground",
-    "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
-  },
   "Ram": {
     "demand": {
       "fr": "Medium",
@@ -3646,6 +3627,25 @@ window.amvggMeta = {
     "category": 9,
     "origin": "Winter Event (2022)",
     "lastUpdatedAt": "2026-12-20T11:01:38.733Z"
+  },
+  "Chef Gorilla": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Gorilla Fairground",
+    "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
   "Diamond Ladybug": {
     "demand": {
@@ -3666,24 +3666,24 @@ window.amvggMeta = {
     "origin": "Farm Shop",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
-  "Zombie Wolf": {
+  "Unicorn": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
     },
-    "category": 9,
-    "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
+    "category": 13,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-12-09T14:39:18.243Z"
   },
   "Dango Penguins": {
     "demand": {
@@ -3723,26 +3723,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-01T16:02:01.583Z"
   },
-  "Unicorn": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": 13,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-12-09T14:39:18.243Z"
-  },
-  "Chicken": {
+  "Zombie Wolf": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -3758,198 +3739,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 9,
-    "origin": "Farm Egg",
-    "lastUpdatedAt": "2026-08-05T20:19:48.061Z"
-  },
-  "Phoenix": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Mythic Egg",
-    "lastUpdatedAt": "2026-08-05T17:13:35.534Z"
-  },
-  "Shark": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Ocean Egg",
-    "lastUpdatedAt": "2026-08-05T17:11:07.318Z"
-  },
-  "German Shepherd": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Endangered Egg",
-    "lastUpdatedAt": "2026-10-16T12:57:23.319Z"
-  },
-  "Firefly": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Camping Shop",
+    "origin": "Halloween Event (2022)",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
-  },
-  "Green Butterfly": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
-  },
-  "Golden Rat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Lunar New Year (2020)",
-    "lastUpdatedAt": "2026-08-05T17:14:38.775Z"
-  },
-  "Lebkuchilla": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": 9,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-18T18:23:10.104Z"
-  },
-  "Vanilla Penguin": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Golden Goldfish",
-    "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
-  },
-  "Dodo": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Fossil Egg",
-    "lastUpdatedAt": "2026-08-05T17:12:00.411Z"
-  },
-  "Mini Schnauzer": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Homepass",
-    "lastUpdatedAt": "2026-10-16T12:55:01.662Z"
   },
   "French Bulldog": {
     "demand": {
@@ -3970,7 +3761,7 @@ window.amvggMeta = {
     "origin": "Homepass",
     "lastUpdatedAt": "2026-10-16T12:55:09.002Z"
   },
-  "Spinosaurus": {
+  "Chicken": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -3986,10 +3777,162 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 9,
-    "origin": "Danger Egg",
+    "origin": "Farm Egg",
+    "lastUpdatedAt": "2026-08-05T20:19:48.061Z"
+  },
+  "Shark": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Ocean Egg",
+    "lastUpdatedAt": "2026-08-05T17:11:07.318Z"
+  },
+  "Dodo": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Fossil Egg",
+    "lastUpdatedAt": "2026-08-05T17:12:00.411Z"
+  },
+  "Phoenix": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Mythic Egg",
+    "lastUpdatedAt": "2026-08-05T17:13:35.534Z"
+  },
+  "German Shepherd": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Endangered Egg",
+    "lastUpdatedAt": "2026-10-16T12:57:23.319Z"
+  },
+  "Lebkuchilla": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": 9,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-18T18:23:10.104Z"
+  },
+  "Mini Schnauzer": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Homepass",
+    "lastUpdatedAt": "2026-10-16T12:55:01.662Z"
+  },
+  "Golden Rat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Lunar New Year (2020)",
+    "lastUpdatedAt": "2026-08-05T17:14:38.775Z"
+  },
+  "Green Butterfly": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Butterfly Sanctuary",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
-  "Scarebear": {
+  "Firefly": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -4005,7 +3948,26 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 9,
-    "origin": "Halloween Event (2024)",
+    "origin": "Camping Shop",
+    "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
+  },
+  "Vanilla Penguin": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Golden Goldfish",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
   "Skele-Rex": {
@@ -4046,7 +4008,7 @@ window.amvggMeta = {
     "origin": "Danger Egg",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
-  "Capybara": {
+  "Spinosaurus": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -4062,8 +4024,27 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 9,
-    "origin": "Jungle Egg",
+    "origin": "Danger Egg",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
+  },
+  "Goldhorn": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Mythic Egg",
+    "lastUpdatedAt": "2026-08-05T17:14:08.651Z"
   },
   "Toy Monkey": {
     "demand": {
@@ -4103,7 +4084,7 @@ window.amvggMeta = {
     "origin": "Summer Festival (2023)",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
-  "Goldhorn": {
+  "Scarebear": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -4119,48 +4100,10 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 9,
-    "origin": "Mythic Egg",
-    "lastUpdatedAt": "2026-08-05T17:14:08.651Z"
-  },
-  "T-Rex": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Fossil Egg",
-    "lastUpdatedAt": "2026-08-05T17:11:21.773Z"
-  },
-  "Capricorn": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Space Bundle Gamepass",
+    "origin": "Halloween Event (2024)",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
-  "Dire Stag": {
+  "Capybara": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -4176,103 +4119,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 9,
-    "origin": "Halloween Event (2023)",
+    "origin": "Jungle Egg",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
-  },
-  "Wild Boar": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 10,
-    "origin": "Safari Egg",
-    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
-  },
-  "2D Kitty": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "2D Boxes",
-    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
-  },
-  "Kelp Captain": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-12-01T16:02:08.739Z"
-  },
-  "Volcanic Rhino": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Fire Dimension Event (2024)",
-    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
-  },
-  "Sushi Penguin": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Admin Abuse Egg",
-    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
   },
   "Black Widow": {
     "demand": {
@@ -4312,6 +4160,101 @@ window.amvggMeta = {
     "origin": "Pool Shop",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
+  "Sushi Penguin": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Admin Abuse Egg",
+    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
+  },
+  "Capricorn": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Space Bundle Gamepass",
+    "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
+  },
+  "Dire Stag": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
+  },
+  "Kelp Captain": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-12-01T16:02:08.739Z"
+  },
+  "2D Kitty": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "2D Boxes",
+    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
+  },
   "Ghost Bunny": {
     "demand": {
       "fr": "Medium",
@@ -4331,6 +4274,63 @@ window.amvggMeta = {
     "origin": "Ghost Bunny",
     "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
   },
+  "T-Rex": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Fossil Egg",
+    "lastUpdatedAt": "2026-08-05T17:11:21.773Z"
+  },
+  "Wild Boar": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 10,
+    "origin": "Safari Egg",
+    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
+  },
+  "Volcanic Rhino": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Fire Dimension Event (2024)",
+    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
+  },
   "Rhino": {
     "demand": {
       "fr": "Medium",
@@ -4348,25 +4348,6 @@ window.amvggMeta = {
     },
     "category": 10,
     "origin": "Jungle Egg",
-    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
-  },
-  "Axolotl": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Final Stop Shop",
     "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
   },
   "Peacock": {
@@ -4405,6 +4386,44 @@ window.amvggMeta = {
     },
     "category": 9,
     "origin": "Jungle Egg",
+    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
+  },
+  "Octopus": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Ocean Egg",
+    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
+  },
+  "Golden Walrus": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Winter Holiday (2021)",
     "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
   },
   "S'mores Raccoon": {
@@ -4464,63 +4483,6 @@ window.amvggMeta = {
     "origin": "Farm Egg",
     "lastUpdatedAt": "2026-11-08T14:45:02.876Z"
   },
-  "Cactus Friend": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Royal Desert Egg",
-    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
-  },
-  "Golden Walrus": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Winter Holiday (2021)",
-    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
-  },
-  "Octopus": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Ocean Egg",
-    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
-  },
   "Red Sand Dollar": {
     "demand": {
       "fr": "Medium",
@@ -4540,7 +4502,7 @@ window.amvggMeta = {
     "origin": "Pool Shop",
     "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
   },
-  "Kiwi": {
+  "Cactus Friend": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -4556,8 +4518,27 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 9,
-    "origin": "Hangar building",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+    "origin": "Royal Desert Egg",
+    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
+  },
+  "Axolotl": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Final Stop Shop",
+    "lastUpdatedAt": "2026-11-08T14:45:02.877Z"
   },
   "Guardian Lion": {
     "demand": {
@@ -4578,63 +4559,6 @@ window.amvggMeta = {
     "origin": "Lunar New Year (2021)",
     "lastUpdatedAt": "2026-11-05T15:56:41.726Z"
   },
-  "Brown Springer Spaniel": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Easter Event (2022)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
-  },
-  "Naga Dragon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Southeast Asia Egg",
-    "lastUpdatedAt": "2026-08-24T16:38:20.764Z"
-  },
-  "Peach Owl": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Golden Seed Ball",
-    "lastUpdatedAt": "2026-11-02T15:50:59.799Z"
-  },
   "Tuxedo Cat": {
     "demand": {
       "fr": "Medium",
@@ -4654,25 +4578,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-14T15:11:50.363Z"
   },
-  "Peahen": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-22T12:00:51.024Z"
-  },
   "Black Springer Spaniel": {
     "demand": {
       "fr": "Medium",
@@ -4691,25 +4596,6 @@ window.amvggMeta = {
     "category": 9,
     "origin": "Easter Event (2022)",
     "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
-  },
-  "Apple Owl": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 9,
-    "origin": "Golden Seed Ball",
-    "lastUpdatedAt": "2026-11-02T15:51:07.674Z"
   },
   "Panda": {
     "demand": {
@@ -4749,6 +4635,25 @@ window.amvggMeta = {
     "origin": "Gibbon Fairground",
     "lastUpdatedAt": "2026-08-07T15:32:58.312Z"
   },
+  "Peahen": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-22T12:00:51.024Z"
+  },
   "Business Monkey": {
     "demand": {
       "fr": "Medium",
@@ -4767,6 +4672,44 @@ window.amvggMeta = {
     "category": 9,
     "origin": "Monkey Fairground",
     "lastUpdatedAt": "2026-08-03T15:46:39.126Z"
+  },
+  "Peach Owl": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Golden Seed Ball",
+    "lastUpdatedAt": "2026-11-02T15:50:59.799Z"
+  },
+  "Brown Springer Spaniel": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 9,
+    "origin": "Easter Event (2022)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
   },
   "Shetland Pony Light Brown": {
     "demand": {
@@ -4787,26 +4730,26 @@ window.amvggMeta = {
     "origin": "Winter Event (2022)",
     "lastUpdatedAt": "2026-08-05T20:07:19.587Z"
   },
-  "Binturong": {
+  "Naga Dragon": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
       "mfr": "Medium",
       "mf": "Medium",
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 8,
+    "category": 9,
     "origin": "Southeast Asia Egg",
-    "lastUpdatedAt": "2026-08-05T19:54:52.444Z"
+    "lastUpdatedAt": "2026-08-24T16:38:20.764Z"
   },
-  "Water Rabbit": {
+  "Kiwi": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -4821,11 +4764,11 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 8,
-    "origin": "Lunar New Year (2023)",
-    "lastUpdatedAt": "2026-08-05T20:27:28.549Z"
+    "category": 9,
+    "origin": "Hangar building",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
   },
-  "Royal Capuchin Monkey": {
+  "Apple Owl": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -4840,9 +4783,9 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 8,
-    "origin": "Capuchin Fairground",
-    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
+    "category": 9,
+    "origin": "Golden Seed Ball",
+    "lastUpdatedAt": "2026-11-02T15:51:07.674Z"
   },
   "English Sheepdog": {
     "demand": {
@@ -4863,7 +4806,7 @@ window.amvggMeta = {
     "origin": "Farm Zone",
     "lastUpdatedAt": "2026-11-20T11:55:09.745Z"
   },
-  "Yeti": {
+  "Royal Capuchin Monkey": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -4879,8 +4822,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 8,
-    "origin": "Winter Holiday (2020)",
-    "lastUpdatedAt": "2026-10-19T15:22:40.240Z"
+    "origin": "Capuchin Fairground",
+    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
   },
   "Catte": {
     "demand": {
@@ -4901,102 +4844,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-07T15:07:40.439Z"
   },
-  "Ghost Dog": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 23,
-    "origin": "Halloween Event (2023)",
-    "lastUpdatedAt": "2026-11-02T15:20:53.883Z"
-  },
-  "Winged Horse": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Pet Shop",
-    "lastUpdatedAt": "2026-10-02T15:09:09.513Z"
-  },
-  "Snow Owl": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Winter Owl (2020)",
-    "lastUpdatedAt": "2026-09-21T18:09:48.408Z"
-  },
-  "Pretty Pony": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Summer State Fair (2024)",
-    "lastUpdatedAt": "2026-08-05T16:13:35.525Z"
-  },
-  "Gilded Snake": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 8,
-    "origin": "Lunar New Year (2025)",
-    "lastUpdatedAt": "2026-08-05T20:26:06.431Z"
-  },
-  "Moon Rabbit": {
+  "Water Rabbit": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -5013,28 +4861,9 @@ window.amvggMeta = {
     },
     "category": 8,
     "origin": "Lunar New Year (2023)",
-    "lastUpdatedAt": "2026-08-05T20:27:49.424Z"
+    "lastUpdatedAt": "2026-08-05T20:27:28.549Z"
   },
-  "Cuddly Candle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Sky Castle",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
-  },
-  "Orange Butterfly": {
+  "Binturong": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -5050,10 +4879,10 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 8,
-    "origin": "Golden Leaf",
-    "lastUpdatedAt": "2026-08-05T20:29:46.770Z"
+    "origin": "Southeast Asia Egg",
+    "lastUpdatedAt": "2026-08-05T19:54:52.444Z"
   },
-  "Lynx": {
+  "Yeti": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -5070,7 +4899,7 @@ window.amvggMeta = {
     },
     "category": 8,
     "origin": "Winter Holiday (2020)",
-    "lastUpdatedAt": "2026-09-01T12:20:56.920Z"
+    "lastUpdatedAt": "2026-10-19T15:22:40.240Z"
   },
   "Hippogriff": {
     "demand": {
@@ -5110,6 +4939,44 @@ window.amvggMeta = {
     "origin": "Cherry Blossom Festival (2025)",
     "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
   },
+  "Snow Owl": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Winter Owl (2020)",
+    "lastUpdatedAt": "2026-09-21T18:09:48.408Z"
+  },
+  "Cuddly Candle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Sky Castle",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
   "Golden Hummingbird": {
     "demand": {
       "fr": "Low",
@@ -5129,6 +4996,44 @@ window.amvggMeta = {
     "origin": "Pets Plus Subscription",
     "lastUpdatedAt": "2026-08-05T20:24:27.383Z"
   },
+  "Moon Rabbit": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Lunar New Year (2023)",
+    "lastUpdatedAt": "2026-08-05T20:27:49.424Z"
+  },
+  "Lynx": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Winter Holiday (2020)",
+    "lastUpdatedAt": "2026-09-01T12:20:56.920Z"
+  },
   "White Amazon": {
     "demand": {
       "fr": "Medium",
@@ -5147,6 +5052,139 @@ window.amvggMeta = {
     "category": 8,
     "origin": "Golden Plantain",
     "lastUpdatedAt": "2026-07-28T14:50:25.092Z"
+  },
+  "Orange Butterfly": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Golden Leaf",
+    "lastUpdatedAt": "2026-08-05T20:29:46.770Z"
+  },
+  "Winged Horse": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-10-02T15:09:09.513Z"
+  },
+  "Evil Rock": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-08-05T20:25:04.396Z"
+  },
+  "Gilded Snake": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 8,
+    "origin": "Lunar New Year (2025)",
+    "lastUpdatedAt": "2026-08-05T20:26:06.431Z"
+  },
+  "Mushroom Friend": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Garden Egg",
+    "lastUpdatedAt": "2026-08-05T20:28:55.017Z"
+  },
+  "Pretty Pony": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Summer State Fair (2024)",
+    "lastUpdatedAt": "2026-08-05T16:13:35.525Z"
+  },
+  "Ghost Dog": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 23,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-11-02T15:20:53.883Z"
   },
   "Princess Capuchin Monkey": {
     "demand": {
@@ -5186,44 +5224,6 @@ window.amvggMeta = {
     "origin": "Christmas Event (2019)",
     "lastUpdatedAt": "2026-07-19T16:16:54.244Z"
   },
-  "Mushroom Friend": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Garden Egg",
-    "lastUpdatedAt": "2026-08-05T20:28:55.017Z"
-  },
-  "Evil Rock": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Halloween Event (2023)",
-    "lastUpdatedAt": "2026-08-05T20:25:04.396Z"
-  },
   "Burger Bear": {
     "demand": {
       "fr": "Medium",
@@ -5242,82 +5242,6 @@ window.amvggMeta = {
     "category": 7,
     "origin": null,
     "lastUpdatedAt": "2026-12-03T19:04:50.693Z"
-  },
-  "Green-Chested Pheasant": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Golden Wheat",
-    "lastUpdatedAt": "2026-08-05T20:18:11.043Z"
-  },
-  "Candy Cane Snail": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Easter Event (2024)",
-    "lastUpdatedAt": "2026-12-23T12:20:44.728Z"
-  },
-  "Blue Betta Fish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 8,
-    "origin": "Summer State Fair (2024)",
-    "lastUpdatedAt": "2026-08-05T20:22:38.358Z"
-  },
-  "Great Pyrenees": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-07-17T15:40:34.721Z"
   },
   "Dimorphodon": {
     "demand": {
@@ -5338,25 +5262,6 @@ window.amvggMeta = {
     "origin": "Fossil Isle Excavation (2024)",
     "lastUpdatedAt": "2026-09-08T15:11:51.881Z"
   },
-  "Golden King Penguin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Golden Goldfish",
-    "lastUpdatedAt": "2026-08-05T20:21:01.581Z"
-  },
   "Maneki-Neko": {
     "demand": {
       "fr": "Low",
@@ -5376,7 +5281,7 @@ window.amvggMeta = {
     "origin": "Japan Egg",
     "lastUpdatedAt": "2026-08-05T20:23:41.839Z"
   },
-  "Seabed Creeper": {
+  "Karate Gorilla": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -5392,8 +5297,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 8,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-06-14T11:10:02.578Z"
+    "origin": "Gorilla Fairground",
+    "lastUpdatedAt": "2026-07-28T14:49:37.961Z"
   },
   "Golden Ladybug": {
     "demand": {
@@ -5414,26 +5319,7 @@ window.amvggMeta = {
     "origin": "Farm Shop",
     "lastUpdatedAt": "2026-08-05T20:14:52.716Z"
   },
-  "Cake Friend": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T15:05:45.240Z"
-  },
-  "Robo Dog": {
+  "Black Chow-Chow": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -5449,8 +5335,27 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 8,
-    "origin": "Cyber Sale Event",
-    "lastUpdatedAt": "2026-08-24T13:51:09.191Z"
+    "origin": "Golden Bone",
+    "lastUpdatedAt": "2026-10-11T15:35:58.468Z"
+  },
+  "Candy Cane Snail": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Easter Event (2024)",
+    "lastUpdatedAt": "2026-12-23T12:20:44.728Z"
   },
   "Sunrise Duckling": {
     "demand": {
@@ -5471,7 +5376,26 @@ window.amvggMeta = {
     "origin": "Spring Festival (2023)",
     "lastUpdatedAt": "2026-08-05T16:43:50.362Z"
   },
-  "Black Chow-Chow": {
+  "Great Pyrenees": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-07-17T15:40:34.721Z"
+  },
+  "Robo Dog": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -5487,8 +5411,84 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 8,
-    "origin": "Golden Bone",
-    "lastUpdatedAt": "2026-10-11T15:35:58.468Z"
+    "origin": "Cyber Sale Event",
+    "lastUpdatedAt": "2026-08-24T13:51:09.191Z"
+  },
+  "Blue Betta Fish": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 8,
+    "origin": "Summer State Fair (2024)",
+    "lastUpdatedAt": "2026-08-05T20:22:38.358Z"
+  },
+  "Green-Chested Pheasant": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Golden Wheat",
+    "lastUpdatedAt": "2026-08-05T20:18:11.043Z"
+  },
+  "Cake Friend": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T15:05:45.240Z"
+  },
+  "Seabed Creeper": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-06-14T11:10:02.578Z"
   },
   "Golden Hamster": {
     "demand": {
@@ -5507,6 +5507,44 @@ window.amvggMeta = {
     },
     "category": 8,
     "origin": "Golden Corn",
+    "lastUpdatedAt": "2026-10-11T15:35:58.468Z"
+  },
+  "Golden King Penguin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Golden Goldfish",
+    "lastUpdatedAt": "2026-08-05T20:21:01.581Z"
+  },
+  "Chocolate Chow-Chow": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Golden Bone",
     "lastUpdatedAt": "2026-10-11T15:35:58.468Z"
   },
   "Snowball Pet": {
@@ -5528,63 +5566,6 @@ window.amvggMeta = {
     "origin": "Winter Event (2022)",
     "lastUpdatedAt": "2026-08-05T20:14:25.688Z"
   },
-  "Chocolate Chow-Chow": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Golden Bone",
-    "lastUpdatedAt": "2026-10-11T15:35:58.468Z"
-  },
-  "Karate Gorilla": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Gorilla Fairground",
-    "lastUpdatedAt": "2026-07-28T14:49:37.961Z"
-  },
-  "Golden Albatross": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Golden Clam",
-    "lastUpdatedAt": "2026-08-05T20:12:15.037Z"
-  },
   "Headless Horse": {
     "demand": {
       "fr": "Medium",
@@ -5603,253 +5584,6 @@ window.amvggMeta = {
     "category": 7,
     "origin": "Día De Los Muertos Event (2024)",
     "lastUpdatedAt": "2026-11-08T14:31:35.453Z"
-  },
-  "Berry Cool Cube": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 7,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-05-14T13:33:43.455Z"
-  },
-  "Frostbite Cub": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-08-05T20:01:38.504Z"
-  },
-  "Hawk": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Woodland Egg",
-    "lastUpdatedAt": "2026-08-05T21:03:15.028Z"
-  },
-  "Squid": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "RGB Reward Box",
-    "lastUpdatedAt": "2026-11-02T15:50:13.098Z"
-  },
-  "Amami Rabbit": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Lunar New Year (2023)",
-    "lastUpdatedAt": "2026-08-05T20:27:40.582Z"
-  },
-  "Ranger Beaver": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": null,
-    "lastUpdatedAt": "2026-06-25T17:35:12.293Z"
-  },
-  "Blue Ringed Octopus": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Danger Egg",
-    "lastUpdatedAt": "2026-08-05T20:11:49.519Z"
-  },
-  "Kitty Bat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 8,
-    "origin": "Halloween Event (2025)",
-    "lastUpdatedAt": "2026-11-30T14:23:44.349Z"
-  },
-  "Mecha Meow": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Black Friday Sale",
-    "lastUpdatedAt": "2026-08-05T19:56:04.311Z"
-  },
-  "Emberlight": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 7,
-    "origin": "Crystal Egg",
-    "lastUpdatedAt": "2026-11-08T14:31:44.649Z"
-  },
-  "Red Squirrel": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Final Stop Shop",
-    "lastUpdatedAt": "2026-07-27T13:07:31.673Z"
-  },
-  "Baku": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-08-05T20:11:14.575Z"
-  },
-  "Criosphinx": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 7,
-    "origin": "Royal Desert Egg",
-    "lastUpdatedAt": "2026-08-05T20:11:31.988Z"
   },
   "Billy Goat": {
     "demand": {
@@ -5870,7 +5604,45 @@ window.amvggMeta = {
     "origin": "Urban Egg",
     "lastUpdatedAt": "2026-08-05T20:01:07.362Z"
   },
-  "King Bee": {
+  "Snowy Fox": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-24T11:49:52.665Z"
+  },
+  "Golden Albatross": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Golden Clam",
+    "lastUpdatedAt": "2026-08-05T20:12:15.037Z"
+  },
+  "Amami Rabbit": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -5886,8 +5658,160 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 7,
-    "origin": "Honey",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+    "origin": "Lunar New Year (2023)",
+    "lastUpdatedAt": "2026-08-05T20:27:40.582Z"
+  },
+  "Hawk": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Woodland Egg",
+    "lastUpdatedAt": "2026-08-05T21:03:15.028Z"
+  },
+  "Mecha Meow": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Black Friday Sale",
+    "lastUpdatedAt": "2026-08-05T19:56:04.311Z"
+  },
+  "Squid": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "RGB Reward Box",
+    "lastUpdatedAt": "2026-11-02T15:50:13.098Z"
+  },
+  "Ranger Beaver": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": null,
+    "lastUpdatedAt": "2026-06-25T17:35:12.293Z"
+  },
+  "Kitty Bat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 8,
+    "origin": "Halloween Event (2025)",
+    "lastUpdatedAt": "2026-11-30T14:23:44.349Z"
+  },
+  "Emberlight": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 7,
+    "origin": "Crystal Egg",
+    "lastUpdatedAt": "2026-11-08T14:31:44.649Z"
+  },
+  "Frostbite Cub": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-08-05T20:01:38.504Z"
+  },
+  "Berry Cool Cube": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 7,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-05-14T13:33:43.455Z"
   },
   "Chimera": {
     "demand": {
@@ -5908,7 +5832,7 @@ window.amvggMeta = {
     "origin": "Halloween Event (2022)",
     "lastUpdatedAt": "2026-09-26T15:08:44.796Z"
   },
-  "Snowy Fox": {
+  "Baku": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -5924,8 +5848,84 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 7,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-24T11:49:52.665Z"
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-08-05T20:11:14.575Z"
+  },
+  "Red Squirrel": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Final Stop Shop",
+    "lastUpdatedAt": "2026-07-27T13:07:31.673Z"
+  },
+  "Criosphinx": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 7,
+    "origin": "Royal Desert Egg",
+    "lastUpdatedAt": "2026-08-05T20:11:31.988Z"
+  },
+  "King Bee": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Honey",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
+  "Blue Ringed Octopus": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Danger Egg",
+    "lastUpdatedAt": "2026-08-05T20:11:49.519Z"
   },
   "Cobra": {
     "demand": {
@@ -5946,7 +5946,7 @@ window.amvggMeta = {
     "origin": "Sky Castle",
     "lastUpdatedAt": "2026-09-22T14:37:37.283Z"
   },
-  "Winter Buck": {
+  "Chameleon": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -5956,16 +5956,35 @@ window.amvggMeta = {
       "nf": "Low",
       "nr": "Low",
       "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": 7,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-10-05T15:13:45.874Z"
+    "origin": "RGB Reward Box",
+    "lastUpdatedAt": "2026-11-02T15:50:45.695Z"
   },
-  "Castle Hermit Crab": {
+  "Ash Zebra": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Ash Zebra Bait",
+    "lastUpdatedAt": "2026-08-05T16:45:35.928Z"
+  },
+  "Pumpkin Friend": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -5981,10 +6000,10 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 7,
-    "origin": "Summer Festival (2023)",
-    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
+    "origin": "Halloween Event (2024)",
+    "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
   },
-  "Tasmanian Devil": {
+  "Black Macaque": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -6000,84 +6019,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 7,
-    "origin": "Aussie Zone",
-    "lastUpdatedAt": "2026-09-26T14:22:41.574Z"
-  },
-  "Lunar Moon Bear": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 7,
-    "origin": "Lunar New Year (2023)",
-    "lastUpdatedAt": "2026-08-05T19:59:21.029Z"
-  },
-  "Happy Duckling": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Spring Festival (2023)",
-    "lastUpdatedAt": "2026-10-31T15:40:06.597Z"
-  },
-  "Griffin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 7,
-    "origin": "Pet Shop",
-    "lastUpdatedAt": "2026-08-05T19:58:57.818Z"
-  },
-  "Slimingo": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Halloween Event (2025)",
-    "lastUpdatedAt": "2026-11-28T15:18:44.188Z"
+    "origin": "Southeast Asia Egg",
+    "lastUpdatedAt": "2026-11-08T14:35:09.843Z"
   },
   "Albino Bat": {
     "demand": {
@@ -6098,12 +6041,12 @@ window.amvggMeta = {
     "origin": "Halloween Event (2020)",
     "lastUpdatedAt": "2026-09-21T18:04:19.612Z"
   },
-  "Pumpkin Friend": {
+  "Slimingo": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
       "nfr": "Medium",
       "nf": "Medium",
       "nr": "Medium",
@@ -6114,8 +6057,27 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 7,
-    "origin": "Halloween Event (2024)",
-    "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
+    "origin": "Halloween Event (2025)",
+    "lastUpdatedAt": "2026-11-28T15:18:44.188Z"
+  },
+  "Griffin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 7,
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-08-05T19:58:57.818Z"
   },
   "Bunny Swirl": {
     "demand": {
@@ -6155,177 +6117,6 @@ window.amvggMeta = {
     "origin": "Sugar Festival Event (2026)",
     "lastUpdatedAt": "2026-12-23T12:23:13.462Z"
   },
-  "Ash Zebra": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Ash Zebra Bait",
-    "lastUpdatedAt": "2026-08-05T16:45:35.928Z"
-  },
-  "Kiwi Kiwi": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-12T14:32:59.005Z"
-  },
-  "Chameleon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "RGB Reward Box",
-    "lastUpdatedAt": "2026-11-02T15:50:45.695Z"
-  },
-  "Kitsune": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Final Stop Shop",
-    "lastUpdatedAt": "2026-08-20T17:57:58.398Z"
-  },
-  "Scarecrow Crow": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 7,
-    "origin": "Halloween Event (2023)",
-    "lastUpdatedAt": "2026-08-05T19:56:05.218Z"
-  },
-  "Golden Jaguar": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Día De Los Muertos Event (2024)",
-    "lastUpdatedAt": "2026-11-27T20:14:49.540Z"
-  },
-  "Flower Power Duckling": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Spring Festival (2023)",
-    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
-  },
-  "Black Macaque": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Southeast Asia Egg",
-    "lastUpdatedAt": "2026-11-08T14:35:09.843Z"
-  },
-  "Shiver Wolf": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Ice Dimension Event (2025)",
-    "lastUpdatedAt": "2026-11-08T14:35:09.843Z"
-  },
   "Space Whale": {
     "demand": {
       "fr": "Medium",
@@ -6343,6 +6134,25 @@ window.amvggMeta = {
     },
     "category": 7,
     "origin": "Event Stand",
+    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
+  },
+  "Castle Hermit Crab": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Summer Festival (2023)",
     "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
   },
   "Musk Ox": {
@@ -6364,121 +6174,7 @@ window.amvggMeta = {
     "origin": "Winter Holiday (2020)",
     "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
   },
-  "Coconut Friend": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-05-11T19:06:07.971Z"
-  },
-  "Shadow Dragon Ducky": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": null,
-    "lastUpdatedAt": "2026-09-29T14:47:35.865Z"
-  },
-  "Frostclaw": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Kraken": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Ocean Event (2024)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Nautilus": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Beach Shop",
-    "lastUpdatedAt": "2026-09-21T18:04:19.612Z"
-  },
-  "Indian Flying Fox": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Halloween Event (2024)",
-    "lastUpdatedAt": "2026-08-05T17:20:16.796Z"
-  },
-  "Chipmunk": {
+  "Shiver Wolf": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -6494,10 +6190,10 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 7,
-    "origin": "Pet Shop",
-    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+    "origin": "Ice Dimension Event (2025)",
+    "lastUpdatedAt": "2026-11-08T14:35:09.843Z"
   },
-  "Pudding Cat": {
+  "Flower Power Duckling": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -6512,9 +6208,161 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
+    "category": 7,
+    "origin": "Spring Festival (2023)",
+    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
+  },
+  "Kitsune": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Final Stop Shop",
+    "lastUpdatedAt": "2026-08-20T17:57:58.398Z"
+  },
+  "Happy Duckling": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Spring Festival (2023)",
+    "lastUpdatedAt": "2026-10-31T15:40:06.597Z"
+  },
+  "Winter Buck": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 7,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-10-05T15:13:45.874Z"
+  },
+  "Kiwi Kiwi": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
     "category": 6,
-    "origin": "Fool Egg",
-    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-12-12T14:32:59.005Z"
+  },
+  "Tasmanian Devil": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Aussie Zone",
+    "lastUpdatedAt": "2026-09-26T14:22:41.574Z"
+  },
+  "Lunar Moon Bear": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 7,
+    "origin": "Lunar New Year (2023)",
+    "lastUpdatedAt": "2026-08-05T19:59:21.029Z"
+  },
+  "Golden Jaguar": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Día De Los Muertos Event (2024)",
+    "lastUpdatedAt": "2026-11-27T20:14:49.540Z"
+  },
+  "Scarecrow Crow": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 7,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-08-05T19:56:05.218Z"
   },
   "Diamond Unicorn": {
     "demand": {
@@ -6535,6 +6383,82 @@ window.amvggMeta = {
     "origin": "Diamond Egg",
     "lastUpdatedAt": "2026-12-14T15:12:58.862Z"
   },
+  "Quokka": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Aussie Zone",
+    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+  },
+  "Kraken": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Ocean Event (2024)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Coconut Friend": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-05-11T19:06:07.971Z"
+  },
+  "Golden Tortoise Beetle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Garden Egg",
+    "lastUpdatedAt": "2026-08-05T20:04:24.970Z"
+  },
   "Merry Mistletroll": {
     "demand": {
       "fr": "Low",
@@ -6554,83 +6478,7 @@ window.amvggMeta = {
     "origin": "Winter Festival (2024)",
     "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
   },
-  "Koala": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Aussie Egg",
-    "lastUpdatedAt": "2026-08-05T20:01:29.732Z"
-  },
-  "Royal Palace Spaniel": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Pet Shop",
-    "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
-  },
-  "General Sheepdog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-02T16:01:47.048Z"
-  },
-  "Vermilion Butterfly": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
-  },
-  "Fleur De Ice": {
+  "Striped Eggy": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -6646,10 +6494,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 6,
-    "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+    "origin": "Easter Event (2024)",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Canadian Goose": {
+  "Highland Cow": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -6665,27 +6513,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 6,
-    "origin": "Farm Zone",
-    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
-  },
-  "Rosy Maple Moth": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Garden Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
+    "origin": "Scottish Pets Update",
+    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
   },
   "Eggnog Dog": {
     "demand": {
@@ -6706,139 +6535,6 @@ window.amvggMeta = {
     "origin": "Winter Festival (2023)",
     "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
   },
-  "Count Slothula": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-05T15:33:27.384Z"
-  },
-  "Pupcicle": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-05T15:33:27.384Z"
-  },
-  "Gecko": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Southeast Asia Egg",
-    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
-  },
-  "Giant Blue Scarab": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Mud Ball",
-    "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
-  },
-  "Leopard Cat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
-  },
-  "Ice Moth Dragon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.957Z"
-  },
-  "Flaming Zebra": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 7,
-    "origin": "Flaming Zebra Bait",
-    "lastUpdatedAt": "2026-09-26T14:22:41.574Z"
-  },
   "Evil Chickatrice": {
     "demand": {
       "fr": "Low",
@@ -6858,45 +6554,7 @@ window.amvggMeta = {
     "origin": "Halloween Event (2022)",
     "lastUpdatedAt": "2026-08-05T20:05:21.750Z"
   },
-  "Halloween Golden Mummy Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Halloween Event (2021)",
-    "lastUpdatedAt": "2026-09-22T14:35:12.512Z"
-  },
-  "Hippo": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Danger Egg",
-    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
-  },
-  "Evil Basilisk": {
+  "Rosy Maple Moth": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -6912,27 +6570,122 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 6,
-    "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-12-13T19:21:05.638Z"
+    "origin": "Garden Egg",
+    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
   },
-  "Toasty Red Panda": {
+  "Royal Palace Spaniel": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
       "mfr": "Medium",
       "mf": "Medium",
       "mr": "Medium",
       "mnopot": "Medium"
     },
     "category": 6,
-    "origin": "Campfire Cookie Lure",
-    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
+  },
+  "Villain Gibbon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Gibbon Fairground",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Dimension Drifter": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "(Royal) Moon Egg",
+    "lastUpdatedAt": "2026-09-21T17:57:00.957Z"
+  },
+  "Vermilion Butterfly": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Butterfly Sanctuary",
+    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
+  },
+  "Indian Flying Fox": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Halloween Event (2024)",
+    "lastUpdatedAt": "2026-08-05T17:20:16.796Z"
+  },
+  "Primal Kaijunior": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Cherry Blossom Festival (2025)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.957Z"
   },
   "Cow Calf": {
     "demand": {
@@ -6952,44 +6705,6 @@ window.amvggMeta = {
     "category": 6,
     "origin": "Summer State Fair (2024)",
     "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
-  },
-  "Horse": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Pet Shop",
-    "lastUpdatedAt": "2026-12-01T19:46:39.670Z"
-  },
-  "Irish Elk": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-06-14T11:06:44.963Z"
   },
   "Moonlight Moth": {
     "demand": {
@@ -7029,63 +6744,6 @@ window.amvggMeta = {
     "origin": "Winter Festival (2024)",
     "lastUpdatedAt": "2026-10-18T10:34:22.227Z"
   },
-  "Halloween Evil Dachshund": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Halloween Event (2021)",
-    "lastUpdatedAt": "2026-05-14T13:33:43.455Z"
-  },
-  "Primal Kaijunior": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Cherry Blossom Festival (2025)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.957Z"
-  },
-  "Highland Cow": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Scottish Pets Update",
-    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
-  },
   "Pink Betta Fish": {
     "demand": {
       "fr": "Low",
@@ -7105,7 +6763,7 @@ window.amvggMeta = {
     "origin": "Summer State Fair (2024)",
     "lastUpdatedAt": "2026-08-05T20:22:21.293Z"
   },
-  "Golden Tortoise Beetle": {
+  "Evil Basilisk": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7121,8 +6779,331 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 6,
-    "origin": "Garden Egg",
-    "lastUpdatedAt": "2026-08-05T20:04:24.970Z"
+    "origin": "Halloween Event (2022)",
+    "lastUpdatedAt": "2026-12-13T19:21:05.638Z"
+  },
+  "Halloween Evil Dachshund": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Halloween Event (2021)",
+    "lastUpdatedAt": "2026-05-14T13:33:43.455Z"
+  },
+  "Pudding Cat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Fool Egg",
+    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+  },
+  "Toasty Red Panda": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Campfire Cookie Lure",
+    "lastUpdatedAt": "2026-12-11T13:17:42.649Z"
+  },
+  "Pupcicle": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-05T15:33:27.384Z"
+  },
+  "Gecko": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Southeast Asia Egg",
+    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+  },
+  "Frostclaw": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Giant Blue Scarab": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Mud Ball",
+    "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
+  },
+  "Flaming Zebra": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Flaming Zebra Bait",
+    "lastUpdatedAt": "2026-09-26T14:22:41.574Z"
+  },
+  "Sunglider": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "(Royal) Moon Egg",
+    "lastUpdatedAt": "2026-09-21T17:57:00.957Z"
+  },
+  "Priceless Shrimp": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
+  },
+  "Leopard Cat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+  },
+  "Count Slothula": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-05T15:33:27.384Z"
+  },
+  "Chipmunk": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 7,
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+  },
+  "Hippo": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Danger Egg",
+    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+  },
+  "Nautilus": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Beach Shop",
+    "lastUpdatedAt": "2026-09-21T18:04:19.612Z"
+  },
+  "Halloween Golden Mummy Cat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Halloween Event (2021)",
+    "lastUpdatedAt": "2026-09-22T14:35:12.512Z"
+  },
+  "Koala": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Aussie Egg",
+    "lastUpdatedAt": "2026-08-05T20:01:29.732Z"
   },
   "Tarsier": {
     "demand": {
@@ -7141,6 +7122,120 @@ window.amvggMeta = {
     },
     "category": 7,
     "origin": "Southeast Asia Egg",
+    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
+  },
+  "Horse": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-12-01T19:46:39.670Z"
+  },
+  "Shadow Dragon Ducky": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": null,
+    "lastUpdatedAt": "2026-09-29T14:47:35.865Z"
+  },
+  "Evil Chick": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Halloween Event (2024)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Ice Moth Dragon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Winter Event (2022)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.957Z"
+  },
+  "Irish Elk": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Winter Event (2022)",
+    "lastUpdatedAt": "2026-06-14T11:06:44.963Z"
+  },
+  "Canadian Goose": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Farm Zone",
     "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
   },
   "Glormy Dolphin": {
@@ -7162,7 +7257,7 @@ window.amvggMeta = {
     "origin": "Moon Temple",
     "lastUpdatedAt": "2026-10-22T18:40:17.044Z"
   },
-  "Villain Gibbon": {
+  "Fleur De Ice": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7178,124 +7273,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 6,
-    "origin": "Gibbon Fairground",
+    "origin": "Winter Festival (2023)",
     "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
   },
-  "Quokka": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Aussie Zone",
-    "lastUpdatedAt": "2026-12-11T12:56:14.731Z"
-  },
-  "Sunglider": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "(Royal) Moon Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.957Z"
-  },
-  "Evil Chick": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Halloween Event (2024)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Priceless Shrimp": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
-  },
-  "Striped Eggy": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Easter Event (2024)",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Dimension Drifter": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "(Royal) Moon Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.957Z"
-  },
-  "Cassowary": {
+  "General Sheepdog": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7309,126 +7290,12 @@ window.amvggMeta = {
       "mf": "Medium",
       "mr": "Medium",
       "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Jungle Zone",
-    "lastUpdatedAt": "2026-09-27T10:39:07.533Z"
-  },
-  "St Bernard": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Winter Holiday (2021)",
-    "lastUpdatedAt": "2026-08-25T21:19:40.781Z"
-  },
-  "Longhorn Cow": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Farm Zone",
-    "lastUpdatedAt": "2026-08-12T18:03:36.126Z"
-  },
-  "Preppy Capuchin Monkey": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Capuchin Fairground",
-    "lastUpdatedAt": "2026-08-05T17:24:08.698Z"
-  },
-  "Chihuahua": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-05T20:03:56.263Z"
-  },
-  "Burning Bunny": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Fire Dimension Event",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Hooray": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
     },
     "category": 6,
     "origin": null,
-    "lastUpdatedAt": "2026-12-07T15:08:22.558Z"
+    "lastUpdatedAt": "2026-11-02T16:01:47.048Z"
   },
-  "Feesh": {
+  "Frog": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7444,254 +7311,7 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 6,
-    "origin": "Meme Pets Stand",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Summer Walrus": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Winter Holiday (2021)",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Halloween White Skeleton Dog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Halloween Event (2021)",
-    "lastUpdatedAt": "2026-08-05T21:07:29.166Z"
-  },
-  "Therapy Dog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Task Board Quest",
-    "lastUpdatedAt": "2026-11-23T16:15:06.101Z"
-  },
-  "Sprout Snail": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Fool Egg",
-    "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
-  },
-  "Nightmare Owl": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Halloween Event (2023)",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Rooster": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Farm Zone",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Scarecrow Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Halloween Event (2023)",
-    "lastUpdatedAt": "2026-09-21T18:11:59.416Z"
-  },
-  "Glyptodon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Fossil Egg",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Sloth": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Pet Shop",
-    "lastUpdatedAt": "2026-11-13T20:23:12.810Z"
-  },
-  "Lunar Gold Tiger": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Lunar New Year (2022)",
-    "lastUpdatedAt": "2026-08-05T20:54:55.332Z"
-  },
-  "Scarlet Butterfly": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Leaf",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Mirai Moth": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Cherry Blossom Festival (2025)",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Partridge": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Winter Festival (2024)",
+    "origin": "Aussie Egg",
     "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
   "Ostrich": {
@@ -7713,26 +7333,7 @@ window.amvggMeta = {
     "origin": "Safari Zone",
     "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
   },
-  "Gingerbread Reindeer": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-12-03T18:53:09.455Z"
-  },
-  "Frog": {
+  "Sprout Snail": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7748,7 +7349,197 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 6,
-    "origin": "Aussie Egg",
+    "origin": "Fool Egg",
+    "lastUpdatedAt": "2026-09-21T18:09:48.409Z"
+  },
+  "Hooray": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-07T15:08:22.558Z"
+  },
+  "Scarlet Butterfly": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Leaf",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
+  },
+  "Summer Walrus": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Winter Holiday (2021)",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
+  },
+  "Chihuahua": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-05T20:03:56.263Z"
+  },
+  "Lunar Gold Tiger": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Lunar New Year (2022)",
+    "lastUpdatedAt": "2026-08-05T20:54:55.332Z"
+  },
+  "Halloween White Skeleton Dog": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Halloween Event (2021)",
+    "lastUpdatedAt": "2026-08-05T21:07:29.166Z"
+  },
+  "Elasmosaurus": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Fossil Isle Excavation (2024)",
+    "lastUpdatedAt": "2026-09-26T14:22:41.574Z"
+  },
+  "St Bernard": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Winter Holiday (2021)",
+    "lastUpdatedAt": "2026-08-25T21:19:40.781Z"
+  },
+  "Sloth": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-11-13T20:23:12.810Z"
+  },
+  "Feesh": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Meme Pets Stand",
     "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
   "Punk Pony": {
@@ -7770,44 +7561,6 @@ window.amvggMeta = {
     "origin": "Summer State Fair (2024)",
     "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Wolf": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Christmas Event (2019)",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Elasmosaurus": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 6,
-    "origin": "Fossil Isle Excavation (2024)",
-    "lastUpdatedAt": "2026-09-26T14:22:41.574Z"
-  },
   "Inmate Capuchin Monkey": {
     "demand": {
       "fr": "Low",
@@ -7827,7 +7580,26 @@ window.amvggMeta = {
     "origin": "Capuchin Fairground",
     "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Koi Carp": {
+  "Cassowary": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Jungle Zone",
+    "lastUpdatedAt": "2026-09-27T10:39:07.533Z"
+  },
+  "Glyptodon": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7842,11 +7614,30 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 5,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-11-19T18:01:27.709Z"
+    "category": 6,
+    "origin": "Fossil Egg",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Snowball Pug": {
+  "Scarecrow Cat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-09-21T18:11:59.416Z"
+  },
+  "Rooster": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7861,11 +7652,11 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 5,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-08-25T16:51:49.961Z"
+    "category": 6,
+    "origin": "Farm Zone",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Komodo Dragon": {
+  "Longhorn Cow": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7880,11 +7671,30 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 5,
-    "origin": "Southeast Asia Egg",
-    "lastUpdatedAt": "2026-05-11T19:40:49.394Z"
+    "category": 6,
+    "origin": "Farm Zone",
+    "lastUpdatedAt": "2026-08-12T18:03:36.126Z"
   },
-  "Kage Crow": {
+  "Burning Bunny": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Fire Dimension Event",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
+  },
+  "Therapy Dog": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7899,30 +7709,49 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 5,
+    "category": 6,
+    "origin": "Task Board Quest",
+    "lastUpdatedAt": "2026-11-23T16:15:06.101Z"
+  },
+  "Preppy Capuchin Monkey": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Capuchin Fairground",
+    "lastUpdatedAt": "2026-08-05T17:24:08.698Z"
+  },
+  "Mirai Moth": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
     "origin": "Cherry Blossom Festival (2025)",
-    "lastUpdatedAt": "2026-09-21T18:03:12.147Z"
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Clover Cow": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "St. Patrick's Day Update",
-    "lastUpdatedAt": "2026-05-12T20:29:07.800Z"
-  },
-  "Fire Mare": {
+  "Nightmare Owl": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7937,11 +7766,11 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 5,
-    "origin": "Fire Horse Apple",
-    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
+    "category": 6,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Toy Poodle": {
+  "Partridge": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -7956,9 +7785,47 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 5,
-    "origin": "Urban Egg",
-    "lastUpdatedAt": "2026-10-18T10:34:22.227Z"
+    "category": 6,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
+  },
+  "Gingerbread Reindeer": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Winter Event (2022)",
+    "lastUpdatedAt": "2026-12-03T18:53:09.455Z"
+  },
+  "Wolf": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 6,
+    "origin": "Christmas Event (2019)",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
   "Strawberry Shortcake Ducky": {
     "demand": {
@@ -7979,26 +7846,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-14T15:12:32.698Z"
   },
-  "Pain au Chat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-07T15:03:34.380Z"
-  },
-  "Zodiac Minion Chick": {
+  "Seafoam Butterfly": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8013,9 +7861,28 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 6,
-    "origin": "Zodiac Minion Egg",
-    "lastUpdatedAt": "2026-08-06T11:36:00.371Z"
+    "category": 5,
+    "origin": "Butterfly Sanctuary",
+    "lastUpdatedAt": "2026-09-21T18:03:12.147Z"
+  },
+  "Fire Mare": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Fire Horse Apple",
+    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
   },
   "Angus Bull": {
     "demand": {
@@ -8036,45 +7903,7 @@ window.amvggMeta = {
     "origin": "Winter Event (2025)",
     "lastUpdatedAt": "2026-06-01T11:56:05.210Z"
   },
-  "Seafoam Butterfly": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-09-21T18:03:12.147Z"
-  },
-  "Metal Ox": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Lunar New Year (2021)",
-    "lastUpdatedAt": "2026-08-05T20:53:09.831Z"
-  },
-  "Skunk": {
+  "Snowball Pug": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8090,84 +7919,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 5,
-    "origin": "Garden Egg",
-    "lastUpdatedAt": "2026-08-05T21:08:22.803Z"
-  },
-  "Dracula Parrot": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 6,
-    "origin": "Halloween Event (2024)",
-    "lastUpdatedAt": "2026-10-18T10:35:09.080Z"
-  },
-  "Chick": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Easter Event (2020)",
-    "lastUpdatedAt": "2026-10-18T10:34:22.227Z"
-  },
-  "Puptune": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "(Royal) Moon Egg",
-    "lastUpdatedAt": "2026-08-06T19:53:16.869Z"
-  },
-  "Clownfish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Ocean Egg",
-    "lastUpdatedAt": "2026-09-26T14:16:36.239Z"
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-08-25T16:51:49.961Z"
   },
   "Love Bird": {
     "demand": {
@@ -8188,7 +7941,7 @@ window.amvggMeta = {
     "origin": "Valentine's Event (2025)",
     "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Tanuki": {
+  "Kage Crow": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8204,7 +7957,7 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 5,
-    "origin": "Japan Egg",
+    "origin": "Cherry Blossom Festival (2025)",
     "lastUpdatedAt": "2026-09-21T18:03:12.147Z"
   },
   "Sweetheart Rat": {
@@ -8226,7 +7979,26 @@ window.amvggMeta = {
     "origin": "Valentine's Event (2025)",
     "lastUpdatedAt": "2026-08-05T16:48:07.284Z"
   },
-  "Rice Cake Rabbit": {
+  "Dracula Parrot": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Halloween Event (2024)",
+    "lastUpdatedAt": "2026-10-18T10:35:09.080Z"
+  },
+  "Toy Poodle": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8242,8 +8014,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 5,
-    "origin": "Lunar New Year (2024)",
-    "lastUpdatedAt": "2026-09-21T18:03:12.147Z"
+    "origin": "Urban Egg",
+    "lastUpdatedAt": "2026-10-18T10:34:22.227Z"
   },
   "Bauble Buddies": {
     "demand": {
@@ -8264,6 +8036,25 @@ window.amvggMeta = {
     "origin": "Winter Festival (2024)",
     "lastUpdatedAt": "2026-11-19T15:09:52.450Z"
   },
+  "Clover Cow": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "St. Patrick's Day Update",
+    "lastUpdatedAt": "2026-05-12T20:29:07.800Z"
+  },
   "Seagull": {
     "demand": {
       "fr": "Low",
@@ -8283,7 +8074,7 @@ window.amvggMeta = {
     "origin": "Urban Egg",
     "lastUpdatedAt": "2026-09-22T11:15:45.069Z"
   },
-  "Snow Leopard": {
+  "Rice Cake Rabbit": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8297,221 +8088,12 @@ window.amvggMeta = {
       "mf": "Medium",
       "mr": "Medium",
       "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Winter Holiday (2021)",
-    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
-  },
-  "Ghost Chick": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Halloween Event (2024)",
-    "lastUpdatedAt": "2026-08-06T19:58:31.804Z"
-  },
-  "Pine Marten": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Woodland Egg",
-    "lastUpdatedAt": "2026-08-05T21:04:44.872Z"
-  },
-  "Sabertooth": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Fossil Isle Excavation (2020)",
-    "lastUpdatedAt": "2026-08-05T20:46:19.783Z"
-  },
-  "Magma Moose": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Campfire Cookie Lure",
-    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
-  },
-  "Subzero Scorpion": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Ice Dimension Event (2025)",
-    "lastUpdatedAt": "2026-07-28T13:53:52.509Z"
-  },
-  "Ornate Horned Frog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Leap Year (2024)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
-  },
-  "Lobster": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Summer Festival (2023)",
-    "lastUpdatedAt": "2026-09-29T18:08:04.337Z"
-  },
-  "Sea Angel": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Ocean Event (2024)",
-    "lastUpdatedAt": "2026-06-17T21:12:56.026Z"
-  },
-  "Coyote": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Desert Eggs",
-    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
-  },
-  "Water Moon Bear": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Lunar New Year (2023)",
-    "lastUpdatedAt": "2026-10-12T13:12:09.510Z"
-  },
-  "Fanghorn Tortoise": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
     },
     "category": 5,
     "origin": "Lunar New Year (2024)",
-    "lastUpdatedAt": "2026-07-25T15:49:56.620Z"
+    "lastUpdatedAt": "2026-09-21T18:03:12.147Z"
   },
-  "Deinonychus": {
+  "Tanuki": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8527,8 +8109,179 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 5,
-    "origin": "Fossil Egg",
-    "lastUpdatedAt": "2026-08-05T20:46:35.895Z"
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-09-21T18:03:12.147Z"
+  },
+  "Zodiac Minion Chick": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Zodiac Minion Egg",
+    "lastUpdatedAt": "2026-08-06T11:36:00.371Z"
+  },
+  "Puptune": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "(Royal) Moon Egg",
+    "lastUpdatedAt": "2026-08-06T19:53:16.869Z"
+  },
+  "Koi Carp": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-11-19T18:01:27.709Z"
+  },
+  "Pain au Chat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-07T15:03:34.380Z"
+  },
+  "Clownfish": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Ocean Egg",
+    "lastUpdatedAt": "2026-09-26T14:16:36.239Z"
+  },
+  "Skunk": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Garden Egg",
+    "lastUpdatedAt": "2026-08-05T21:08:22.803Z"
+  },
+  "Metal Ox": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 6,
+    "origin": "Lunar New Year (2021)",
+    "lastUpdatedAt": "2026-08-05T20:53:09.831Z"
+  },
+  "Komodo Dragon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Southeast Asia Egg",
+    "lastUpdatedAt": "2026-05-11T19:40:49.394Z"
+  },
+  "Chick": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Easter Event (2020)",
+    "lastUpdatedAt": "2026-10-18T10:34:22.227Z"
   },
   "Starhopper": {
     "demand": {
@@ -8549,26 +8302,7 @@ window.amvggMeta = {
     "origin": "Celestial Summer Event (2024)",
     "lastUpdatedAt": "2026-10-11T15:51:11.271Z"
   },
-  "Prism Snake": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Lunar New Year (2025)",
-    "lastUpdatedAt": "2026-08-05T20:26:45.224Z"
-  },
-  "2021 Uplift Butterfly": {
+  "Deinonychus": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8584,255 +8318,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 5,
-    "origin": "4th Birthday Event",
-    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
-  },
-  "Bird of Paradise": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Jungle Zone",
-    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
-  },
-  "Steppe Lion": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
-  },
-  "Gingerbread Hare": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-10-18T11:33:29.388Z"
-  },
-  "Spider Crab": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-08-06T20:18:54.278Z"
-  },
-  "Christmas Spirit": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-10-20T15:41:53.660Z"
-  },
-  "Wildfire Hawk": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Fire Dimension Event (2024)",
-    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
-  },
-  "Roadrunner": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Royal Desert Egg",
-    "lastUpdatedAt": "2026-09-23T12:08:40.389Z"
-  },
-  "Kelp Hunter": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-02-22T14:34:12.259Z"
-  },
-  "Ghostly Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Halloween Event (2025)",
-    "lastUpdatedAt": "2026-10-06T15:20:08.384Z"
-  },
-  "Kappakid": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Cherry Blossom Festival (2025)",
-    "lastUpdatedAt": "2026-10-08T18:59:20.259Z"
-  },
-  "Wyvern": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Mythic Egg",
-    "lastUpdatedAt": "2026-07-03T21:24:04.663Z"
-  },
-  "Hydra": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Mythic Egg",
-    "lastUpdatedAt": "2026-08-04T14:16:41.965Z"
-  },
-  "Grave Owl": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 5,
-    "origin": "Día De Los Muertos Event (2024)",
-    "lastUpdatedAt": "2026-05-12T20:29:07.800Z"
+    "origin": "Fossil Egg",
+    "lastUpdatedAt": "2026-08-05T20:46:35.895Z"
   },
   "Peregrine Falcon": {
     "demand": {
@@ -8853,7 +8340,7 @@ window.amvggMeta = {
     "origin": "Games Event (2024)",
     "lastUpdatedAt": "2026-06-14T14:48:24.051Z"
   },
-  "Shetland Pony White": {
+  "Snow Leopard": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8863,16 +8350,16 @@ window.amvggMeta = {
       "nf": "Low",
       "nr": "Low",
       "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": 5,
-    "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-08-05T20:06:42.551Z"
+    "origin": "Winter Holiday (2021)",
+    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
   },
-  "Blossom Snake": {
+  "Kappakid": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8882,14 +8369,33 @@ window.amvggMeta = {
       "nf": "Low",
       "nr": "Low",
       "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": 5,
-    "origin": "Lunar New Year (2025)",
-    "lastUpdatedAt": "2026-08-05T20:25:50.746Z"
+    "origin": "Cherry Blossom Festival (2025)",
+    "lastUpdatedAt": "2026-10-08T18:59:20.259Z"
+  },
+  "Coyote": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Desert Eggs",
+    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
   },
   "Salamander": {
     "demand": {
@@ -8910,7 +8416,26 @@ window.amvggMeta = {
     "origin": "Woodland Egg",
     "lastUpdatedAt": "2026-08-05T21:05:00.101Z"
   },
-  "Basilisk": {
+  "Water Moon Bear": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Lunar New Year (2023)",
+    "lastUpdatedAt": "2026-10-12T13:12:09.510Z"
+  },
+  "Subzero Scorpion": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8926,8 +8451,65 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 5,
-    "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-12-13T19:20:53.907Z"
+    "origin": "Ice Dimension Event (2025)",
+    "lastUpdatedAt": "2026-07-28T13:53:52.509Z"
+  },
+  "Prism Snake": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Lunar New Year (2025)",
+    "lastUpdatedAt": "2026-08-05T20:26:45.224Z"
+  },
+  "Ghost Chick": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Halloween Event (2024)",
+    "lastUpdatedAt": "2026-08-06T19:58:31.804Z"
+  },
+  "Shetland Pony White": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Winter Event (2022)",
+    "lastUpdatedAt": "2026-08-05T20:06:42.551Z"
   },
   "Praying Mantis": {
     "demand": {
@@ -8948,7 +8530,26 @@ window.amvggMeta = {
     "origin": "Garden Egg",
     "lastUpdatedAt": "2026-10-18T10:34:22.227Z"
   },
-  "Nebula Snake": {
+  "Raccoon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-05-08T15:41:25.589Z"
+  },
+  "Bubblegeist": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -8964,8 +8565,274 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 5,
-    "origin": "Lunar New Year (2025)",
-    "lastUpdatedAt": "2026-08-05T20:26:36.244Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-11-03T15:48:07.744Z"
+  },
+  "Deathstalker Scorpion": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Royal Desert Egg",
+    "lastUpdatedAt": "2026-04-18T15:50:48.235Z"
+  },
+  "Lobster": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Summer Festival (2023)",
+    "lastUpdatedAt": "2026-09-29T18:08:04.337Z"
+  },
+  "Grave Owl": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Día De Los Muertos Event (2024)",
+    "lastUpdatedAt": "2026-05-12T20:29:07.800Z"
+  },
+  "Steppe Lion": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Winter Event (2022)",
+    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
+  },
+  "Hummingbird": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Pets Plus Subscription",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Roadrunner": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Royal Desert Egg",
+    "lastUpdatedAt": "2026-09-23T12:08:40.389Z"
+  },
+  "Sea Angel": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Ocean Event (2024)",
+    "lastUpdatedAt": "2026-06-17T21:12:56.026Z"
+  },
+  "Spider Crab": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-08-06T20:18:54.278Z"
+  },
+  "Wildfire Hawk": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Fire Dimension Event (2024)",
+    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
+  },
+  "Bird of Paradise": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Jungle Zone",
+    "lastUpdatedAt": "2026-06-21T14:52:09.025Z"
+  },
+  "2021 Uplift Butterfly": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "4th Birthday Event",
+    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
+  },
+  "Wyvern": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Mythic Egg",
+    "lastUpdatedAt": "2026-07-03T21:24:04.663Z"
+  },
+  "Angelic Mistletroll": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-24T16:20:39.501Z"
+  },
+  "Fanghorn Tortoise": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Lunar New Year (2024)",
+    "lastUpdatedAt": "2026-07-25T15:49:56.620Z"
   },
   "Malaysian Tapir": {
     "demand": {
@@ -9005,45 +8872,7 @@ window.amvggMeta = {
     "origin": "Pool Shop",
     "lastUpdatedAt": "2026-10-18T10:34:22.226Z"
   },
-  "Angelic Mistletroll": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-24T16:20:39.501Z"
-  },
-  "Hummingbird": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 5,
-    "origin": "Pets Plus Subscription",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Singularity Pisces": {
+  "Christmas Spirit": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9059,29 +8888,67 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 5,
-    "origin": "Celestial Summer Event (2024)",
-    "lastUpdatedAt": "2026-05-12T10:40:50.869Z"
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-10-20T15:41:53.660Z"
   },
-  "Raccoon": {
+  "Magma Moose": {
     "demand": {
       "fr": "Low",
       "f": "Low",
       "r": "Low",
       "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
     },
     "category": 5,
-    "origin": "Pet Shop",
-    "lastUpdatedAt": "2026-05-08T15:41:25.589Z"
+    "origin": "Campfire Cookie Lure",
+    "lastUpdatedAt": "2026-09-21T18:03:12.146Z"
   },
-  "Trapdoor Snail": {
+  "Basilisk": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Halloween Event (2022)",
+    "lastUpdatedAt": "2026-12-13T19:20:53.907Z"
+  },
+  "Blossom Snake": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Lunar New Year (2025)",
+    "lastUpdatedAt": "2026-08-05T20:25:50.746Z"
+  },
+  "Ghostly Cat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9097,8 +8964,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 5,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-08-06T20:15:43.054Z"
+    "origin": "Halloween Event (2025)",
+    "lastUpdatedAt": "2026-10-06T15:20:08.384Z"
   },
   "Vulture": {
     "demand": {
@@ -9119,7 +8986,7 @@ window.amvggMeta = {
     "origin": "Royal Desert Egg",
     "lastUpdatedAt": "2026-05-12T20:29:07.800Z"
   },
-  "Bubblegeist": {
+  "Nebula Snake": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9135,8 +9002,65 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 5,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-03T15:48:07.744Z"
+    "origin": "Lunar New Year (2025)",
+    "lastUpdatedAt": "2026-08-05T20:26:36.244Z"
+  },
+  "Pine Marten": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Woodland Egg",
+    "lastUpdatedAt": "2026-08-05T21:04:44.872Z"
+  },
+  "Sabertooth": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Fossil Isle Excavation (2020)",
+    "lastUpdatedAt": "2026-08-05T20:46:19.783Z"
+  },
+  "Singularity Pisces": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 5,
+    "origin": "Celestial Summer Event (2024)",
+    "lastUpdatedAt": "2026-05-12T10:40:50.869Z"
   },
   "Magma Snail": {
     "demand": {
@@ -9157,7 +9081,45 @@ window.amvggMeta = {
     "origin": "Campfire Cookie Lure",
     "lastUpdatedAt": "2026-08-06T20:16:18.873Z"
   },
-  "Deathstalker Scorpion": {
+  "Trapdoor Snail": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-08-06T20:15:43.054Z"
+  },
+  "Hydra": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 5,
+    "origin": "Mythic Egg",
+    "lastUpdatedAt": "2026-08-04T14:16:41.965Z"
+  },
+  "Ornate Horned Frog": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9173,10 +9135,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 5,
-    "origin": "Royal Desert Egg",
-    "lastUpdatedAt": "2026-04-18T15:50:48.235Z"
+    "origin": "Leap Year (2024)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.956Z"
   },
-  "Nutcracker Squirrel": {
+  "Gingerbread Hare": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9191,87 +9153,11 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 4,
+    "category": 5,
     "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-05-12T20:29:07.800Z"
+    "lastUpdatedAt": "2026-10-18T11:33:29.388Z"
   },
-  "Rock Pigeon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Urban Egg",
-    "lastUpdatedAt": "2026-08-05T20:57:03.415Z"
-  },
-  "Australian Kelpie": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Aussie Egg",
-    "lastUpdatedAt": "2026-08-05T20:42:02.671Z"
-  },
-  "Yellow Butterfly": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-08-05T17:27:35.305Z"
-  },
-  "Seahorse": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Ocean Egg",
-    "lastUpdatedAt": "2026-08-05T20:48:39.191Z"
-  },
-  "Firefighter Gibbon": {
+  "Kelp Hunter": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9286,313 +9172,9 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 4,
-    "origin": "Gibbon Fairground",
-    "lastUpdatedAt": "2026-07-28T13:50:38.588Z"
-  },
-  "Cold Cube": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Momma Moose": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Camping Shop",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Ringmaster Gibbon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Gibbon Fairground",
-    "lastUpdatedAt": "2026-07-28T13:49:50.963Z"
-  },
-  "Singularity Beetle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Celestial Summer Event (2025)",
-    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
-  },
-  "Red Crowned Crane": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-08-06T20:18:38.992Z"
-  },
-  "Officer Gibbon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Gibbon Fairground",
-    "lastUpdatedAt": "2026-07-28T13:49:25.768Z"
-  },
-  "Snowy Cookie": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 33,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-22T12:01:54.852Z"
-  },
-  "Gingerbread Mouse": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-09-09T12:33:25.755Z"
-  },
-  "Hamster": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Golden Corn",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Black Kite": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Urban Egg",
-    "lastUpdatedAt": "2026-08-05T20:59:15.905Z"
-  },
-  "Bloodhound": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Accessory Shop",
-    "lastUpdatedAt": "2026-04-17T19:57:21.314Z"
-  },
-  "Temple Friend": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 33,
-    "origin": "(Royal) Aztec Egg",
-    "lastUpdatedAt": "2026-05-11T19:40:49.394Z"
-  },
-  "Zombie Chick": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Halloween Event (2024)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Ladybug": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Farm Shop",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Warthog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Safari Zone",
-    "lastUpdatedAt": "2026-06-17T21:12:56.026Z"
-  },
-  "Cute-A-Cabra": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Halloween Event (2023)",
-    "lastUpdatedAt": "2026-09-22T10:17:52.809Z"
+    "category": 5,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-02-22T14:34:12.259Z"
   },
   "Quetzalcoatl": {
     "demand": {
@@ -9613,7 +9195,7 @@ window.amvggMeta = {
     "origin": "(Royal) Aztec Egg",
     "lastUpdatedAt": "2026-05-15T10:59:22.017Z"
   },
-  "Tan Chow-Chow": {
+  "Peachick": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9629,84 +9211,8 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 4,
-    "origin": "Golden Bone",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Mecha R4BBIT": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Cherry Blossom Festival (2025)",
-    "lastUpdatedAt": "2026-09-09T12:47:38.719Z"
-  },
-  "Narwhal": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Ocean Egg",
-    "lastUpdatedAt": "2026-09-22T10:17:52.809Z"
-  },
-  "Red Fox": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Woodland Egg",
-    "lastUpdatedAt": "2026-08-05T21:04:27.104Z"
-  },
-  "Winter Doe": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-08-24T16:35:29.731Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-10-06T12:59:32.443Z"
   },
   "Indian Leopard": {
     "demand": {
@@ -9727,7 +9233,7 @@ window.amvggMeta = {
     "origin": "Urban Egg",
     "lastUpdatedAt": "2026-08-05T20:57:21.382Z"
   },
-  "Diamond Dragon": {
+  "Snowy Cookie": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9743,105 +9249,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": "Diamond Egg",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Pterodactyl": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Fossil Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Green Amazon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Golden Plantain",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Mongoose": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Urban Egg",
-    "lastUpdatedAt": "2026-10-10T20:31:30.004Z"
-  },
-  "Sasquatch": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Mythic Egg",
-    "lastUpdatedAt": "2026-10-18T10:38:08.971Z"
-  },
-  "Peachick": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
     "origin": null,
-    "lastUpdatedAt": "2026-10-06T12:59:32.443Z"
+    "lastUpdatedAt": "2026-12-22T12:01:54.852Z"
   },
-  "Ankylosaurus": {
+  "Yellow Butterfly": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9857,10 +9268,10 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 4,
-    "origin": "Fossil Isle Excavation (2024)",
-    "lastUpdatedAt": "2026-08-05T17:28:19.623Z"
+    "origin": "Butterfly Sanctuary",
+    "lastUpdatedAt": "2026-08-05T17:27:35.305Z"
   },
-  "Snowman": {
+  "Warthog": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9876,10 +9287,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 4,
-    "origin": "Winter Holiday (2020)",
-    "lastUpdatedAt": "2026-05-11T19:07:37.820Z"
+    "origin": "Safari Zone",
+    "lastUpdatedAt": "2026-06-17T21:12:56.026Z"
   },
-  "Ibex": {
+  "Mecha R4BBIT": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -9895,217 +9306,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 4,
-    "origin": "Pet Shop",
-    "lastUpdatedAt": "2026-05-12T11:43:59.994Z"
-  },
-  "Eggnog Hare": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-10-18T11:34:33.428Z"
-  },
-  "Brown-Chested Pheasant": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Golden Wheat",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "2022 Uplift Butterfly": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "5th Birthday",
-    "lastUpdatedAt": "2026-08-05T17:19:02.151Z"
-  },
-  "Giant Black Scarab": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Mud Ball",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Clementine Owl": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Golden Seed Ball",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Rock": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 4,
-    "origin": "April Fool's Weekend (2021)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Albatross": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Golden Clam",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
-  },
-  "Penguin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Golden Goldfish",
-    "lastUpdatedAt": "2026-11-08T13:57:56.335Z"
-  },
-  "Emu": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Aussie Egg",
-    "lastUpdatedAt": "2026-08-05T20:42:11.977Z"
-  },
-  "Woolly Mammoth": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Fossil Egg",
-    "lastUpdatedAt": "2026-08-05T20:29:27.388Z"
-  },
-  "Choco Penguin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 4,
-    "origin": "Golden Goldfish",
-    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+    "origin": "Cherry Blossom Festival (2025)",
+    "lastUpdatedAt": "2026-09-09T12:47:38.719Z"
   },
   "Cozy Mistletroll": {
     "demand": {
@@ -10126,7 +9328,7 @@ window.amvggMeta = {
     "origin": "Winter Event (2025)",
     "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
   },
-  "Undead Elk": {
+  "Black Kite": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10142,10 +9344,29 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 4,
-    "origin": "Halloween Event (2023)",
-    "lastUpdatedAt": "2026-05-08T17:18:26.518Z"
+    "origin": "Urban Egg",
+    "lastUpdatedAt": "2026-08-05T20:59:15.905Z"
   },
-  "Ermine": {
+  "Nutcracker Squirrel": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Winter Festival (2023)",
+    "lastUpdatedAt": "2026-05-12T20:29:07.800Z"
+  },
+  "Clementine Owl": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10161,10 +9382,10 @@ window.amvggMeta = {
       "mnopot": "Medium"
     },
     "category": 4,
-    "origin": "Winter Event (2022)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+    "origin": "Golden Seed Ball",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
   },
-  "Lammergeier": {
+  "Red Crowned Crane": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10180,8 +9401,217 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 4,
-    "origin": "Danger Egg",
-    "lastUpdatedAt": "2026-08-05T20:52:34.711Z"
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-08-06T20:18:38.992Z"
+  },
+  "Ladybug": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Farm Shop",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Green Amazon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Golden Plantain",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Eggnog Hare": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Winter Festival (2023)",
+    "lastUpdatedAt": "2026-10-18T11:34:33.428Z"
+  },
+  "2022 Uplift Butterfly": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "5th Birthday",
+    "lastUpdatedAt": "2026-08-05T17:19:02.151Z"
+  },
+  "Bloodhound": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Accessory Shop",
+    "lastUpdatedAt": "2026-04-17T19:57:21.314Z"
+  },
+  "Albatross": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Golden Clam",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Gingerbread Mouse": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Winter Festival (2023)",
+    "lastUpdatedAt": "2026-09-09T12:33:25.755Z"
+  },
+  "Firefighter Gibbon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Gibbon Fairground",
+    "lastUpdatedAt": "2026-07-28T13:50:38.588Z"
+  },
+  "Momma Moose": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Camping Shop",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Tan Chow-Chow": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Golden Bone",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Zombie Chick": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Halloween Event (2024)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
   },
   "Maine Coon": {
     "demand": {
@@ -10221,6 +9651,253 @@ window.amvggMeta = {
     "origin": "Golden Goldfish",
     "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
   },
+  "Ringmaster Gibbon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Gibbon Fairground",
+    "lastUpdatedAt": "2026-07-28T13:49:50.963Z"
+  },
+  "Pterodactyl": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Fossil Egg",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Brown-Chested Pheasant": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Golden Wheat",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Red Fox": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Woodland Egg",
+    "lastUpdatedAt": "2026-08-05T21:04:27.104Z"
+  },
+  "Australian Kelpie": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Aussie Egg",
+    "lastUpdatedAt": "2026-08-05T20:42:02.671Z"
+  },
+  "Singularity Beetle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Celestial Summer Event (2025)",
+    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
+  },
+  "Choco Penguin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Golden Goldfish",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Sasquatch": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Mythic Egg",
+    "lastUpdatedAt": "2026-10-18T10:38:08.971Z"
+  },
+  "Cold Cube": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Ibex": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-05-12T11:43:59.994Z"
+  },
+  "Rock Pigeon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Urban Egg",
+    "lastUpdatedAt": "2026-08-05T20:57:03.415Z"
+  },
+  "Narwhal": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Ocean Egg",
+    "lastUpdatedAt": "2026-09-22T10:17:52.809Z"
+  },
+  "Giant Black Scarab": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Mud Ball",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
   "Dilophosaurus": {
     "demand": {
       "fr": "Low",
@@ -10240,7 +9917,64 @@ window.amvggMeta = {
     "origin": "Fossil Egg",
     "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
   },
-  "Skelicorn": {
+  "Rock": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "April Fool's Weekend (2021)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Snowman": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Winter Holiday (2020)",
+    "lastUpdatedAt": "2026-05-11T19:07:37.820Z"
+  },
+  "Penguin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Golden Goldfish",
+    "lastUpdatedAt": "2026-11-08T13:57:56.335Z"
+  },
+  "Temple Friend": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10256,10 +9990,238 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
+    "origin": "(Royal) Aztec Egg",
+    "lastUpdatedAt": "2026-05-11T19:40:49.394Z"
   },
-  "Glormy Crab": {
+  "Emu": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Aussie Egg",
+    "lastUpdatedAt": "2026-08-05T20:42:11.977Z"
+  },
+  "Winter Doe": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-08-24T16:35:29.731Z"
+  },
+  "Cute-A-Cabra": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-09-22T10:17:52.809Z"
+  },
+  "Lammergeier": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Danger Egg",
+    "lastUpdatedAt": "2026-08-05T20:52:34.711Z"
+  },
+  "Mongoose": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Urban Egg",
+    "lastUpdatedAt": "2026-10-10T20:31:30.004Z"
+  },
+  "Ankylosaurus": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Fossil Isle Excavation (2024)",
+    "lastUpdatedAt": "2026-08-05T17:28:19.623Z"
+  },
+  "Officer Gibbon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Gibbon Fairground",
+    "lastUpdatedAt": "2026-07-28T13:49:25.768Z"
+  },
+  "Seahorse": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Ocean Egg",
+    "lastUpdatedAt": "2026-08-05T20:48:39.191Z"
+  },
+  "Hamster": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Golden Corn",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
+  },
+  "Ermine": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Winter Event (2022)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Undead Elk": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 4,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-05-08T17:18:26.518Z"
+  },
+  "Woolly Mammoth": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 4,
+    "origin": "Fossil Egg",
+    "lastUpdatedAt": "2026-08-05T20:29:27.388Z"
+  },
+  "Diamond Dragon": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10275,27 +10237,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": null,
-    "lastUpdatedAt": "2026-10-22T18:40:17.044Z"
-  },
-  "Halloween White Mummy Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Halloween Event (2021)",
-    "lastUpdatedAt": "2026-08-05T16:57:13.926Z"
+    "origin": "Diamond Egg",
+    "lastUpdatedAt": "2026-10-06T12:59:32.444Z"
   },
   "Manta Ray": {
     "demand": {
@@ -10316,7 +10259,7 @@ window.amvggMeta = {
     "origin": "Summer Festival (2025)",
     "lastUpdatedAt": "2026-05-12T10:40:50.868Z"
   },
-  "Merhorse": {
+  "Glormy Crab": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10331,9 +10274,9 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 3,
-    "origin": "Mythic Egg",
-    "lastUpdatedAt": "2026-10-18T10:38:08.971Z"
+    "category": 33,
+    "origin": null,
+    "lastUpdatedAt": "2026-10-22T18:40:17.044Z"
   },
   "Diamond Griffin": {
     "demand": {
@@ -10373,7 +10316,7 @@ window.amvggMeta = {
     "origin": "Golden Egg",
     "lastUpdatedAt": "2026-09-26T15:08:38.214Z"
   },
-  "Frogspawn": {
+  "Merhorse": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10389,10 +10332,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 3,
-    "origin": "Meme Pets Stand",
-    "lastUpdatedAt": "2026-04-17T17:42:25.228Z"
+    "origin": "Mythic Egg",
+    "lastUpdatedAt": "2026-10-18T10:38:08.971Z"
   },
-  "Stegosaurus": {
+  "Skelicorn": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10407,11 +10350,11 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 3,
-    "origin": "Fossil Egg",
-    "lastUpdatedAt": "2026-08-05T20:45:10.753Z"
+    "category": 33,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
   },
-  "Floral Eggy": {
+  "Halloween White Mummy Cat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10427,8 +10370,122 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 3,
-    "origin": "Easter Event (2024)",
-    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
+    "origin": "Halloween Event (2021)",
+    "lastUpdatedAt": "2026-08-05T16:57:13.926Z"
+  },
+  "Dirty Ducky": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": null,
+    "lastUpdatedAt": "2026-08-31T21:13:03.063Z"
+  },
+  "Monkey": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Monkey Fairground",
+    "lastUpdatedAt": "2026-11-01T12:56:27.557Z"
+  },
+  "Chilling Spider": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Halloween Event (2025)",
+    "lastUpdatedAt": "2026-05-30T20:14:08.566Z"
+  },
+  "Lunar Ox": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Lunar New Year (2021)",
+    "lastUpdatedAt": "2026-08-05T20:54:30.978Z"
+  },
+  "Robin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Christmas Event (2019)",
+    "lastUpdatedAt": "2026-09-07T20:17:13.554Z"
+  },
+  "Oryx": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Royal Desert Egg",
+    "lastUpdatedAt": "2026-09-05T16:48:01.851Z"
   },
   "Arctic Tern": {
     "demand": {
@@ -10449,25 +10506,6 @@ window.amvggMeta = {
     "origin": "Summer Festival (2023)",
     "lastUpdatedAt": "2025-12-03T14:23:29.779Z"
   },
-  "Thorny Devil": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Royal Desert Egg",
-    "lastUpdatedAt": "2026-10-20T16:33:22.480Z"
-  },
   "Tealwood Monster": {
     "demand": {
       "fr": "Low",
@@ -10486,6 +10524,310 @@ window.amvggMeta = {
     "category": 33,
     "origin": null,
     "lastUpdatedAt": "2026-10-16T12:48:02.711Z"
+  },
+  "Lunar White Tiger": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Luner New Year (2022)",
+    "lastUpdatedAt": "2026-12-07T15:06:37.673Z"
+  },
+  "Black Dog": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Halloween Event (2025)",
+    "lastUpdatedAt": "2026-07-18T21:58:17.026Z"
+  },
+  "Stegosaurus": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Fossil Egg",
+    "lastUpdatedAt": "2026-08-05T20:45:10.753Z"
+  },
+  "Frogspawn": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Meme Pets Stand",
+    "lastUpdatedAt": "2026-04-17T17:42:25.228Z"
+  },
+  "DJ Snooze": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Halloween Event (2025)",
+    "lastUpdatedAt": "2026-02-22T14:29:52.692Z"
+  },
+  "Starmite": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Moon Egg",
+    "lastUpdatedAt": "2026-08-06T19:53:50.310Z"
+  },
+  "Lionfish": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Ocean Event (2024)",
+    "lastUpdatedAt": "2026-03-16T12:16:55.035Z"
+  },
+  "Ibis": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-08-06T20:18:07.217Z"
+  },
+  "Kelp Raider": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
+  },
+  "Blue Jay": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Garden Egg",
+    "lastUpdatedAt": "2026-08-05T21:07:52.812Z"
+  },
+  "Ice Cube": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-09-22T10:17:52.809Z"
+  },
+  "Old King Coal": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Christmas Admin Abuse (2025)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Poison Dart Frog": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Danger Egg",
+    "lastUpdatedAt": "2026-08-05T20:51:54.006Z"
+  },
+  "Dugong": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 3,
+    "origin": "Japan Eggs",
+    "lastUpdatedAt": "2026-08-06T20:17:20.721Z"
+  },
+  "Toxic Kaijunior": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Cherry Blossom Festival (2025)",
+    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
+  },
+  "Birthday Butterfly 2023": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 3,
+    "origin": "Birthday Stand (2023)",
+    "lastUpdatedAt": "2026-08-05T20:31:18.377Z"
   },
   "Easter Bunny": {
     "demand": {
@@ -10506,26 +10848,7 @@ window.amvggMeta = {
     "origin": "Easter Event (2026)",
     "lastUpdatedAt": "2026-05-04T13:58:58.599Z"
   },
-  "Slug": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
-  },
-  "Mochi Meow": {
+  "Fire Stallion": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10541,10 +10864,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": "Sugar Festival (2026)",
-    "lastUpdatedAt": "2026-10-16T12:47:35.379Z"
+    "origin": "Fire Horse Apple",
+    "lastUpdatedAt": "2026-07-12T17:09:31.295Z"
   },
-  "Ibis": {
+  "Mistletroll": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10560,8 +10883,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 3,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-08-06T20:18:07.217Z"
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-06-02T07:56:53.329Z"
   },
   "Sea Turtle": {
     "demand": {
@@ -10601,7 +10924,7 @@ window.amvggMeta = {
     "origin": "Honey",
     "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
   },
-  "Fire Stallion": {
+  "Golden Dragon": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10617,10 +10940,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": "Fire Horse Apple",
-    "lastUpdatedAt": "2026-07-12T17:09:31.295Z"
+    "origin": "Golden Egg",
+    "lastUpdatedAt": "2026-08-05T16:52:14.340Z"
   },
-  "Dirty Ducky": {
+  "Slug": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10636,143 +10959,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 3,
-    "origin": null,
-    "lastUpdatedAt": "2026-08-31T21:13:03.063Z"
+    "origin": "Halloween Event (2022)",
+    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
   },
-  "Blue Jay": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Garden Egg",
-    "lastUpdatedAt": "2026-08-05T21:07:52.812Z"
-  },
-  "Birthday Butterfly 2023": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 3,
-    "origin": "Birthday Stand (2023)",
-    "lastUpdatedAt": "2026-08-05T20:31:18.377Z"
-  },
-  "Old King Coal": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Christmas Admin Abuse (2025)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Dugong": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 3,
-    "origin": "Japan Eggs",
-    "lastUpdatedAt": "2026-08-06T20:17:20.721Z"
-  },
-  "Scarecrow Horse": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Halloween Event (2023)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Oryx": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Royal Desert Egg",
-    "lastUpdatedAt": "2026-09-05T16:48:01.851Z"
-  },
-  "DJ Snooze": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Halloween Event (2025)",
-    "lastUpdatedAt": "2026-02-22T14:29:52.692Z"
-  },
-  "Three Blind Mice": {
+  "Mochi Meow": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10788,65 +10978,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T11:00:24.112Z"
-  },
-  "Cattuccino": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": 3,
-    "origin": null,
-    "lastUpdatedAt": "2026-10-18T12:00:39.403Z"
-  },
-  "Black Dog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Halloween Event (2025)",
-    "lastUpdatedAt": "2026-07-18T21:58:17.026Z"
-  },
-  "Chilling Spider": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Halloween Event (2025)",
-    "lastUpdatedAt": "2026-05-30T20:14:08.566Z"
+    "origin": "Sugar Festival (2026)",
+    "lastUpdatedAt": "2026-10-16T12:47:35.379Z"
   },
   "Skelebat": {
     "demand": {
@@ -10867,6 +11000,25 @@ window.amvggMeta = {
     "origin": "Halloween Event (2025)",
     "lastUpdatedAt": "2026-04-17T20:03:31.904Z"
   },
+  "Reindeer Dragon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 33,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-24T11:50:16.573Z"
+  },
   "Stray Cat Dragon": {
     "demand": {
       "fr": "Low",
@@ -10885,6 +11037,25 @@ window.amvggMeta = {
     "category": 33,
     "origin": null,
     "lastUpdatedAt": "2026-11-14T11:25:47.019Z"
+  },
+  "Chickatrice": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Halloween Event (2022)",
+    "lastUpdatedAt": "2026-08-05T20:34:25.669Z"
   },
   "Electric Hornet": {
     "demand": {
@@ -10905,26 +11076,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-12-12T09:38:14.116Z"
   },
-  "Lionfish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Ocean Event (2024)",
-    "lastUpdatedAt": "2026-03-16T12:16:55.035Z"
-  },
-  "Reindeer Dragon": {
+  "Alicorn": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -10940,46 +11092,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-24T11:50:16.573Z"
-  },
-  "Mistletroll": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-06-02T07:56:53.329Z"
-  },
-  "Marabou Stork": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Halloween Event (2024)",
-    "lastUpdatedAt": "2026-10-12T16:32:59.301Z"
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-10-16T12:47:39.274Z"
   },
   "Woodpecker": {
     "demand": {
@@ -11000,7 +11114,7 @@ window.amvggMeta = {
     "origin": "Woodland Egg",
     "lastUpdatedAt": "2026-08-05T21:03:41.871Z"
   },
-  "Ice Cube": {
+  "Scarecrow Horse": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -11016,10 +11130,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 3,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-09-22T10:17:52.809Z"
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
   },
-  "Toxic Kaijunior": {
+  "Marabou Stork": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -11035,8 +11149,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 3,
-    "origin": "Cherry Blossom Festival (2025)",
-    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
+    "origin": "Halloween Event (2024)",
+    "lastUpdatedAt": "2026-10-12T16:32:59.301Z"
   },
   "Triceratops": {
     "demand": {
@@ -11076,7 +11190,7 @@ window.amvggMeta = {
     "origin": "Danger Egg",
     "lastUpdatedAt": "2026-08-05T20:50:05.426Z"
   },
-  "Poison Dart Frog": {
+  "Thorny Devil": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -11092,198 +11206,27 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 3,
-    "origin": "Danger Egg",
-    "lastUpdatedAt": "2026-08-05T20:51:54.006Z"
+    "origin": "Royal Desert Egg",
+    "lastUpdatedAt": "2026-10-20T16:33:22.480Z"
   },
-  "Monkey": {
+  "Cattuccino": {
     "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Monkey Fairground",
-    "lastUpdatedAt": "2026-11-01T12:56:27.557Z"
-  },
-  "Golden Dragon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 33,
-    "origin": "Golden Egg",
-    "lastUpdatedAt": "2026-08-05T16:52:14.340Z"
-  },
-  "Starmite": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Moon Egg",
-    "lastUpdatedAt": "2026-08-06T19:53:50.310Z"
-  },
-  "Robin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Christmas Event (2019)",
-    "lastUpdatedAt": "2026-09-07T20:17:13.554Z"
-  },
-  "Lunar Ox": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Lunar New Year (2021)",
-    "lastUpdatedAt": "2026-08-05T20:54:30.978Z"
-  },
-  "Dolphin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
       "mfr": "Medium",
       "mf": "Medium",
       "mr": "Medium",
       "mnopot": "Medium"
     },
     "category": 3,
-    "origin": "Ocean Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Lunar White Tiger": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Luner New Year (2022)",
-    "lastUpdatedAt": "2026-12-07T15:06:37.673Z"
-  },
-  "Kelp Raider": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
-  },
-  "Alicorn": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 33,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-10-16T12:47:39.274Z"
-  },
-  "Chickatrice": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-08-05T20:34:25.669Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-10-18T12:00:39.403Z"
   },
   "Possum": {
     "demand": {
@@ -11304,6 +11247,63 @@ window.amvggMeta = {
     "origin": "Camping Shop",
     "lastUpdatedAt": "2026-10-19T13:20:14.421Z"
   },
+  "Three Blind Mice": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 33,
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T11:00:24.112Z"
+  },
+  "Floral Eggy": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Easter Event (2024)",
+    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
+  },
+  "Dolphin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": 3,
+    "origin": "Ocean Egg",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
   "Oakee Wizard": {
     "demand": {
       "fr": "Low",
@@ -11322,25 +11322,6 @@ window.amvggMeta = {
     "category": 33,
     "origin": null,
     "lastUpdatedAt": "2026-10-16T12:49:48.053Z"
-  },
-  "Dark Choccybunny": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 33,
-    "origin": "Choccybunny Box",
-    "lastUpdatedAt": "2026-10-16T12:49:57.757Z"
   },
   "Huntsman Robin": {
     "demand": {
@@ -11361,7 +11342,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-14T12:39:06.262Z"
   },
-  "Walrus": {
+  "Dark Choccybunny": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -11376,11 +11357,11 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 3,
-    "origin": "Winter Holiday (2021)",
-    "lastUpdatedAt": "2026-05-12T10:40:50.868Z"
+    "category": 33,
+    "origin": "Choccybunny Box",
+    "lastUpdatedAt": "2026-10-16T12:49:57.757Z"
   },
-  "Weevil": {
+  "Arctic Hare": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -11396,8 +11377,27 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 3,
-    "origin": "Garden Egg",
-    "lastUpdatedAt": "2026-08-05T21:07:18.098Z"
+    "origin": "Winter Festival (2023)",
+    "lastUpdatedAt": "2026-10-18T11:33:29.388Z"
+  },
+  "Ancient Dragon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 33,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-10-16T12:51:11.169Z"
   },
   "Dire Wolf": {
     "demand": {
@@ -11437,6 +11437,44 @@ window.amvggMeta = {
     "origin": "Endangered Egg",
     "lastUpdatedAt": "2026-10-16T12:51:52.872Z"
   },
+  "Dragonfly": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 33,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-10-16T12:50:58.308Z"
+  },
+  "Weevil": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Garden Egg",
+    "lastUpdatedAt": "2026-08-05T21:07:18.098Z"
+  },
   "Cockroach": {
     "demand": {
       "fr": "Low",
@@ -11455,63 +11493,6 @@ window.amvggMeta = {
     "category": 3,
     "origin": "Urban Egg",
     "lastUpdatedAt": "2026-08-05T20:56:15.183Z"
-  },
-  "Arctic Hare": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 3,
-    "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-10-18T11:33:29.388Z"
-  },
-  "Purrowl": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 33,
-    "origin": null,
-    "lastUpdatedAt": "2026-10-16T12:50:47.349Z"
-  },
-  "Golden Griffin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 33,
-    "origin": "Golden Egg",
-    "lastUpdatedAt": "2026-10-16T12:51:59.116Z"
   },
   "Dragon": {
     "demand": {
@@ -11532,7 +11513,26 @@ window.amvggMeta = {
     "origin": "Cracked Egg/Pet Egg/Royal Egg",
     "lastUpdatedAt": "2026-10-16T12:51:49.103Z"
   },
-  "Dragonfly": {
+  "Walrus": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 3,
+    "origin": "Winter Holiday (2021)",
+    "lastUpdatedAt": "2026-05-12T10:40:50.868Z"
+  },
+  "Golden Griffin": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -11548,8 +11548,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-10-16T12:50:58.308Z"
+    "origin": "Golden Egg",
+    "lastUpdatedAt": "2026-10-16T12:51:59.116Z"
   },
   "Diamond Mahi Mahi": {
     "demand": {
@@ -11570,7 +11570,7 @@ window.amvggMeta = {
     "origin": "Mahi Spinning Rod",
     "lastUpdatedAt": "2026-10-16T12:52:05.109Z"
   },
-  "Ancient Dragon": {
+  "Purrowl": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -11586,8 +11586,445 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 33,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-10-16T12:51:11.169Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-10-16T12:50:47.349Z"
+  },
+  "Tarantula": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Halloween Event (2025)",
+    "lastUpdatedAt": "2026-05-30T20:14:08.566Z"
+  },
+  "Snowshoe Hare": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-24T11:50:29.605Z"
+  },
+  "Emperor Shrimp": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
+  "Sea Skeleton Panda": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Día De Los Muertos Event (2024)",
+    "lastUpdatedAt": "2026-05-30T21:15:54.874Z"
+  },
+  "Snowy Walrus": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-21T12:11:12.047Z"
+  },
+  "Kirin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Mythic Egg",
+    "lastUpdatedAt": "2026-10-18T10:38:08.971Z"
+  },
+  "Gila Monster": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Royal Desert Egg",
+    "lastUpdatedAt": "2025-12-03T14:23:29.777Z"
+  },
+  "Crab": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Ocean Egg",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
+  "Ezo Flying Squirrel": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-09T14:44:49.165Z"
+  },
+  "Halloween Blue Scorpion": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Halloween Event (2021)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
+  "Mrs. Whiskerpips": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Fossa": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Jungle Zone",
+    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
+  },
+  "Rattlesnake": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Royal Desert Egg",
+    "lastUpdatedAt": "2026-08-05T20:26:15.310Z"
+  },
+  "Orange Betta Fish": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Summer State Fair (2024)",
+    "lastUpdatedAt": "2026-10-19T13:27:45.037Z"
+  },
+  "Hammerhead Shark": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-08-25T11:58:41.669Z"
+  },
+  "Moonpine": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Moon Egg",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
+  "Rodeo Bull": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Summer State Fair (2024)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Persian Cat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Puss in Boots Event",
+    "lastUpdatedAt": "2026-09-07T18:15:34.765Z"
+  },
+  "Scarecrow": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Halloween Event (2023)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
+  "Kelp Crewmate": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-11-13T18:50:13.352Z"
+  },
+  "Eel": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Event Stand",
+    "lastUpdatedAt": "2026-11-19T14:53:44.106Z"
+  },
+  "Dotted Eggy": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Easter Event (2024)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
+  },
+  "Rat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Lunar New Year (2020)",
+    "lastUpdatedAt": "2026-08-05T17:14:55.524Z"
   },
   "Banded Palm Civet": {
     "demand": {
@@ -11608,7 +12045,7 @@ window.amvggMeta = {
     "origin": "Southeast Asia Egg",
     "lastUpdatedAt": "2026-08-05T21:02:31.528Z"
   },
-  "Scarecrow": {
+  "Bat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -11624,7 +12061,83 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 2,
-    "origin": "Halloween Event (2023)",
+    "origin": "Halloween Event (2020)",
+    "lastUpdatedAt": "2026-09-07T20:23:23.380Z"
+  },
+  "Classic Teapot": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Roblox Classic Event",
+    "lastUpdatedAt": "2026-06-07T20:05:34.010Z"
+  },
+  "Kaijunior": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Cherry Blossom Festival (2025)",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
+  "Urchin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Ocean Event (2024)",
+    "lastUpdatedAt": "2026-10-19T12:41:35.895Z"
+  },
+  "Red Cardinal": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Woodland Egg",
     "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
   },
   "Gorilla": {
@@ -11665,25 +12178,6 @@ window.amvggMeta = {
     "origin": "Halloween Festival (2023)",
     "lastUpdatedAt": "2026-09-07T20:21:36.602Z"
   },
-  "Hermit Crab": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Summer Festival (2023)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
-  },
   "Winter Fawn": {
     "demand": {
       "fr": "Low",
@@ -11702,405 +12196,6 @@ window.amvggMeta = {
     "category": 2,
     "origin": "Winter Festival (2024)",
     "lastUpdatedAt": "2026-10-18T11:31:30.384Z"
-  },
-  "Dracula Fish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Ocean Event (2024)",
-    "lastUpdatedAt": "2026-10-19T13:25:30.929Z"
-  },
-  "Tarantula": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Halloween Event (2025)",
-    "lastUpdatedAt": "2026-05-30T20:14:08.566Z"
-  },
-  "Rhino Beetle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-08-06T20:17:35.812Z"
-  },
-  "Moonpine": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Moon Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
-  },
-  "Hammerhead Shark": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-08-25T11:58:41.669Z"
-  },
-  "Fossa": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Jungle Zone",
-    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
-  },
-  "Classic Teapot": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Roblox Classic Event",
-    "lastUpdatedAt": "2026-06-07T20:05:34.010Z"
-  },
-  "Gila Monster": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Royal Desert Egg",
-    "lastUpdatedAt": "2025-12-03T14:23:29.777Z"
-  },
-  "Ezo Flying Squirrel": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-09T14:44:49.165Z"
-  },
-  "Snowshoe Hare": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-24T11:50:29.605Z"
-  },
-  "Snowy Walrus": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-21T12:11:12.047Z"
-  },
-  "Rat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Lunar New Year (2020)",
-    "lastUpdatedAt": "2026-08-05T17:14:55.524Z"
-  },
-  "Eel": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Event Stand",
-    "lastUpdatedAt": "2026-11-19T14:53:44.106Z"
-  },
-  "Rattlesnake": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Royal Desert Egg",
-    "lastUpdatedAt": "2026-08-05T20:26:15.310Z"
-  },
-  "Kirin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Mythic Egg",
-    "lastUpdatedAt": "2026-10-18T10:38:08.971Z"
-  },
-  "Mrs. Whiskerpips": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Halloween Blue Scorpion": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Halloween Event (2021)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
-  },
-  "Crab": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Ocean Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
-  },
-  "Urchin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Ocean Event (2024)",
-    "lastUpdatedAt": "2026-10-19T12:41:35.895Z"
-  },
-  "Orange Betta Fish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Summer State Fair (2024)",
-    "lastUpdatedAt": "2026-10-19T13:27:45.037Z"
-  },
-  "Zeopod": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "(Royal) Moon Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
   },
   "Birthday Butterfly 2024": {
     "demand": {
@@ -12121,7 +12216,7 @@ window.amvggMeta = {
     "origin": "7th Birthday Event",
     "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
   },
-  "Emperor Shrimp": {
+  "Zeopod": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -12137,10 +12232,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 2,
-    "origin": "Summer Festival (2025)",
+    "origin": "(Royal) Moon Egg",
     "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
   },
-  "Kelp Crewmate": {
+  "Hermit Crab": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -12156,8 +12251,27 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 2,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-11-13T18:50:13.352Z"
+    "origin": "Summer Festival (2023)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
+  },
+  "Dracula Fish": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Ocean Event (2024)",
+    "lastUpdatedAt": "2026-10-19T13:25:30.929Z"
   },
   "Yellow-Lipped Sea Krait": {
     "demand": {
@@ -12178,7 +12292,7 @@ window.amvggMeta = {
     "origin": "Southeast Asia Egg",
     "lastUpdatedAt": "2026-08-05T21:02:03.909Z"
   },
-  "Red Cardinal": {
+  "Rhino Beetle": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -12194,236 +12308,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 2,
-    "origin": "Woodland Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
-  },
-  "Rodeo Bull": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Summer State Fair (2024)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Kaijunior": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Cherry Blossom Festival (2025)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
-  },
-  "Persian Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Puss in Boots Event",
-    "lastUpdatedAt": "2026-09-07T18:15:34.765Z"
-  },
-  "Sea Skeleton Panda": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Día De Los Muertos Event (2024)",
-    "lastUpdatedAt": "2026-05-30T21:15:54.874Z"
-  },
-  "Bat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Halloween Event (2020)",
-    "lastUpdatedAt": "2026-09-07T20:23:23.380Z"
-  },
-  "Dotted Eggy": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Easter Event (2024)",
-    "lastUpdatedAt": "2026-09-21T17:57:00.958Z"
-  },
-  "Tasmanian Tiger": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Fossile Isle Excavation (2020)",
-    "lastUpdatedAt": "2026-08-05T20:44:08.274Z"
-  },
-  "Dingo": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Aussie Egg",
-    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
-  },
-  "Black Moon Bear": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Lunar New Year (2023)",
-    "lastUpdatedAt": "2026-10-12T13:12:09.510Z"
-  },
-  "Ghost Wolf": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Halloween Event (2022)",
-    "lastUpdatedAt": "2026-10-13T14:50:20.318Z"
-  },
-  "Velociraptor": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Fossil Isle Excavation (2024)",
-    "lastUpdatedAt": "2026-05-11T18:51:04.771Z"
-  },
-  "Brachiosaurus": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Fossil Isle Excavation (2024)",
-    "lastUpdatedAt": "2026-09-28T15:40:33.417Z"
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-08-06T20:17:35.812Z"
   },
   "Waffle Wyrm": {
     "demand": {
@@ -12443,25 +12329,6 @@ window.amvggMeta = {
     "category": 2,
     "origin": "Sugar Festival Event (2026)",
     "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Ground Sloth": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 2,
-    "origin": "Fossil Egg",
-    "lastUpdatedAt": "2026-08-05T20:44:29.429Z"
   },
   "Tawny Frogmouth": {
     "demand": {
@@ -12520,7 +12387,140 @@ window.amvggMeta = {
     "origin": "Jungle Zone",
     "lastUpdatedAt": "2026-08-05T17:17:53.741Z"
   },
-  "Gumball Caterpillar": {
+  "Dingo": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Aussie Egg",
+    "lastUpdatedAt": "2026-09-21T17:57:00.959Z"
+  },
+  "Tasmanian Tiger": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Fossile Isle Excavation (2020)",
+    "lastUpdatedAt": "2026-08-05T20:44:08.274Z"
+  },
+  "Brachiosaurus": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Fossil Isle Excavation (2024)",
+    "lastUpdatedAt": "2026-09-28T15:40:33.417Z"
+  },
+  "Black Moon Bear": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Lunar New Year (2023)",
+    "lastUpdatedAt": "2026-10-12T13:12:09.510Z"
+  },
+  "Ghost Wolf": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Halloween Event (2022)",
+    "lastUpdatedAt": "2026-10-13T14:50:20.318Z"
+  },
+  "Velociraptor": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Fossil Isle Excavation (2024)",
+    "lastUpdatedAt": "2026-05-11T18:51:04.771Z"
+  },
+  "Ground Sloth": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 2,
+    "origin": "Fossil Egg",
+    "lastUpdatedAt": "2026-08-05T20:44:29.429Z"
+  },
+  "Pandaguin Glooptodog": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -12536,8 +12536,46 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": "Sugar Festival Event (2026)",
-    "lastUpdatedAt": "2026-11-13T18:48:39.418Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-11-14T11:26:42.649Z"
+  },
+  "Stitches": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-14T11:25:47.019Z"
+  },
+  "Angler Fish": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Danger Egg",
+    "lastUpdatedAt": "2026-08-05T17:23:28.831Z"
   },
   "Ehecatl": {
     "demand": {
@@ -12577,7 +12615,7 @@ window.amvggMeta = {
     "origin": "Ice Soup bait",
     "lastUpdatedAt": "2026-08-19T15:36:03.663Z"
   },
-  "Stitches": {
+  "Gumball Caterpillar": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -12593,293 +12631,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-14T11:25:47.019Z"
-  },
-  "Boohoo": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
-  },
-  "Frankenfeline": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Halloween Event (2024)",
-    "lastUpdatedAt": "2026-08-12T21:20:49.572Z"
-  },
-  "Ratatoskr": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Winter Festival (2024)",
-    "lastUpdatedAt": "2026-05-11T19:28:02.247Z"
-  },
-  "Maleo Bird": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Southeast Asia Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
-  },
-  "Holly Moth": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-24T16:18:54.073Z"
-  },
-  "Gibbon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Gibbon Fairground",
-    "lastUpdatedAt": "2026-07-28T13:48:07.733Z"
-  },
-  "Sandfish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Desert Egg",
-    "lastUpdatedAt": "2026-08-05T20:08:48.504Z"
-  },
-  "Wren": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Event Stand",
-    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
-  },
-  "Bobageist": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
-  },
-  "Bandicoot": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Aussie Egg",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Jumpscare": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-10-11T19:19:49.014Z"
-  },
-  "Frozen Penguin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Ice Soup bait",
-    "lastUpdatedAt": "2026-08-19T15:36:03.663Z"
-  },
-  "Ox": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Lunar New Year (2021)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Bakeneko": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Cherry Blossom Festival (2025)",
-    "lastUpdatedAt": "2026-05-14T13:33:43.456Z"
-  },
-  "Ginger Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Star Rewards",
-    "lastUpdatedAt": "2026-10-03T16:45:31.720Z"
+    "origin": "Sugar Festival Event (2026)",
+    "lastUpdatedAt": "2026-11-13T18:48:39.418Z"
   },
   "Snowy Mammoth": {
     "demand": {
@@ -12900,253 +12653,6 @@ window.amvggMeta = {
     "origin": "Ice Soup Bait",
     "lastUpdatedAt": "2026-08-31T21:09:49.531Z"
   },
-  "Mosquito": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Danger Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
-  },
-  "Angler Fish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Danger Egg",
-    "lastUpdatedAt": "2026-08-05T17:23:28.831Z"
-  },
-  "Sado Mole": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Japan Egg",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Pandaguin Glooptodog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-14T11:26:42.649Z"
-  },
-  "Bali Starling": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Southeast Asia Egg",
-    "lastUpdatedAt": "2026-08-05T21:00:52.381Z"
-  },
-  "Wolpertinger": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Mythic Egg",
-    "lastUpdatedAt": "2026-10-15T13:48:47.385Z"
-  },
-  "Starfish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Star Rewards",
-    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
-  },
-  "Bullfrog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Woodland Egg",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Angus Calf": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
-  },
-  "Jumping Spider": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Spider Box",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
-  },
-  "Amber Butterfly": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Pomeranian": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Star Rewards",
-    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
-  },
-  "Black Marlin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Games Event (2024)",
-    "lastUpdatedAt": "2026-11-26T18:12:25.194Z"
-  },
   "Bluebottle Fly": {
     "demand": {
       "fr": "Low",
@@ -13165,101 +12671,6 @@ window.amvggMeta = {
     "category": 1,
     "origin": "Urban Egg",
     "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
-  },
-  "Samoyed": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-12-17T16:26:37.604Z"
-  },
-  "Halloween Black Mummy Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Halloween Event (2021)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Lunar Tiger": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Lunar New Year (2022)",
-    "lastUpdatedAt": "2026-08-05T20:53:31.385Z"
-  },
-  "Show Pony": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Summer State Fair (2024)",
-    "lastUpdatedAt": "2026-10-18T11:01:43.326Z"
-  },
-  "Turtle Doves": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
   },
   "Snorgle": {
     "demand": {
@@ -13280,7 +12691,7 @@ window.amvggMeta = {
     "origin": "(Royal) Moon Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
   },
-  "Garden Snake": {
+  "Maleo Bird": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13296,8 +12707,65 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": "Garden Egg",
-    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
+    "origin": "Southeast Asia Egg",
+    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
+  },
+  "Halloween Black Mummy Cat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Halloween Event (2021)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Ratatoskr": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Winter Festival (2024)",
+    "lastUpdatedAt": "2026-05-11T19:28:02.247Z"
+  },
+  "Gibbon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Gibbon Fairground",
+    "lastUpdatedAt": "2026-07-28T13:48:07.733Z"
   },
   "Hopbop": {
     "demand": {
@@ -13316,101 +12784,6 @@ window.amvggMeta = {
     },
     "category": 1,
     "origin": "Moon Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
-  },
-  "Island Tarsier": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Summer Festival (2025)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
-  },
-  "Borhyaena Gigantica": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Danger Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
-  },
-  "Capuchin Monkey": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Capuchin Fairground",
-    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
-  },
-  "Beluga Whale": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Winter Festival (2023)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Piranha": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Danger Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
   },
   "Orca": {
@@ -13432,7 +12805,7 @@ window.amvggMeta = {
     "origin": "Star Rewards",
     "lastUpdatedAt": "2026-08-19T15:36:03.663Z"
   },
-  "Kid Goat": {
+  "Piranha": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13448,10 +12821,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": "Summer State Fair (2024)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+    "origin": "Danger Egg",
+    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
   },
-  "Toucan": {
+  "Ginger Cat": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13468,7 +12841,254 @@ window.amvggMeta = {
     },
     "category": 1,
     "origin": "Star Rewards",
-    "lastUpdatedAt": "2026-08-06T20:00:00.727Z"
+    "lastUpdatedAt": "2026-10-03T16:45:31.720Z"
+  },
+  "Frankenfeline": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Halloween Event (2024)",
+    "lastUpdatedAt": "2026-08-12T21:20:49.572Z"
+  },
+  "Borhyaena Gigantica": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Danger Egg",
+    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
+  },
+  "Ox": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Lunar New Year (2021)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Jumpscare": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-10-11T19:19:49.014Z"
+  },
+  "Starfish": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Star Rewards",
+    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
+  },
+  "Boohoo": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
+  },
+  "Bobageist": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
+  },
+  "Show Pony": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Summer State Fair (2024)",
+    "lastUpdatedAt": "2026-10-18T11:01:43.326Z"
+  },
+  "Garden Snake": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Garden Egg",
+    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
+  },
+  "Sado Mole": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Japan Egg",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Bullfrog": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Woodland Egg",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Stingray": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Ocean Egg",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Pomeranian": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Star Rewards",
+    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
   },
   "Armadillo": {
     "demand": {
@@ -13489,6 +13109,196 @@ window.amvggMeta = {
     "origin": "Desert Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
   },
+  "Bakeneko": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Cherry Blossom Festival (2025)",
+    "lastUpdatedAt": "2026-05-14T13:33:43.456Z"
+  },
+  "Frozen Penguin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Ice Soup bait",
+    "lastUpdatedAt": "2026-08-19T15:36:03.663Z"
+  },
+  "Turtle Doves": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
+  },
+  "Amber Butterfly": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Butterfly Sanctuary",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Lunar Tiger": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Lunar New Year (2022)",
+    "lastUpdatedAt": "2026-08-05T20:53:31.385Z"
+  },
+  "Holly Moth": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-24T16:18:54.073Z"
+  },
+  "Wren": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Event Stand",
+    "lastUpdatedAt": "2026-05-14T13:33:43.454Z"
+  },
+  "Beluga Whale": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Winter Festival (2023)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Angus Calf": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
+  },
+  "Kid Goat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Summer State Fair (2024)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
   "2025 Birthday Butterfly": {
     "demand": {
       "fr": "Low",
@@ -13508,7 +13318,7 @@ window.amvggMeta = {
     "origin": "8th Birthday Event",
     "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
   },
-  "Stingray": {
+  "Wolpertinger": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13524,7 +13334,45 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": "Ocean Egg",
+    "origin": "Mythic Egg",
+    "lastUpdatedAt": "2026-10-15T13:48:47.385Z"
+  },
+  "Samoyed": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-12-17T16:26:37.604Z"
+  },
+  "Bandicoot": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Aussie Egg",
     "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
   },
   "Onza": {
@@ -13546,6 +13394,63 @@ window.amvggMeta = {
     "origin": "(Royal) Aztec Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
   },
+  "Capuchin Monkey": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Capuchin Fairground",
+    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
+  },
+  "Toucan": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Star Rewards",
+    "lastUpdatedAt": "2026-08-06T20:00:00.727Z"
+  },
+  "Island Tarsier": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Summer Festival (2025)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.947Z"
+  },
   "Mole": {
     "demand": {
       "fr": "Low",
@@ -13563,6 +13468,196 @@ window.amvggMeta = {
     },
     "category": 1,
     "origin": "Garden Egg",
+    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
+  },
+  "Jumping Spider": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Spider Box",
+    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
+  },
+  "Black Marlin": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Games Event (2024)",
+    "lastUpdatedAt": "2026-11-26T18:12:25.194Z"
+  },
+  "Bali Starling": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Southeast Asia Egg",
+    "lastUpdatedAt": "2026-08-05T21:00:52.381Z"
+  },
+  "Sandfish": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Desert Egg",
+    "lastUpdatedAt": "2026-08-05T20:08:48.504Z"
+  },
+  "Mosquito": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Danger Egg",
+    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
+  },
+  "Blue Cat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-09-20T12:04:58.845Z"
+  },
+  "Pink Dog": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-09-20T12:04:58.845Z"
+  },
+  "Robot": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
+  },
+  "River Otter": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-15T21:04:42.082Z"
+  },
+  "Little Lamb": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": null,
     "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
   },
   "Crimson Cape": {
@@ -13603,140 +13698,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-19T13:05:34.894Z"
   },
-  "Bolt": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-10-19T13:05:34.894Z"
-  },
-  "Caramelgeist": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
-  },
-  "Swordfish": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
-  },
-  "Patchy Bear": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Crystal Egg",
-    "lastUpdatedAt": "2026-11-15T21:06:56.847Z"
-  },
-  "Shiba Inu": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
-  },
-  "Badger": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Fall Shop",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
-  },
-  "Little Lamb": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
-  },
-  "Water Opossum": {
+  "Chanekeh": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13774,45 +13736,7 @@ window.amvggMeta = {
     "origin": "Cracked Egg/Pet Egg/Royal Egg/Retired Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
   },
-  "Blue Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-09-20T12:04:58.845Z"
-  },
-  "Pink Dog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-09-20T12:04:58.845Z"
-  },
-  "River Otter": {
+  "Swordfish": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13828,10 +13752,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-15T21:04:42.082Z"
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
   },
-  "Flying Fish": {
+  "Corgi": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13847,10 +13771,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": "Summer Festival (2023)",
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
   },
-  "Snowy Bear": {
+  "Tree Sasquatch": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13866,10 +13790,86 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-22T12:02:41.555Z"
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
   },
-  "Gingerbread Friend": {
+  "Black-Footed Ferret": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Endangered Egg",
+    "lastUpdatedAt": "2026-11-13T18:53:30.962Z"
+  },
+  "Blue Butterfly": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Butterfly Sanctuary",
+    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
+  },
+  "Badger": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Fall Shop",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+  },
+  "Clockwork Mouse": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-10T16:33:46.227Z"
+  },
+  "Teddy Bear Friend": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13886,7 +13886,26 @@ window.amvggMeta = {
     },
     "category": 1,
     "origin": null,
-    "lastUpdatedAt": "2026-12-22T12:03:13.335Z"
+    "lastUpdatedAt": "2026-12-10T16:33:46.227Z"
+  },
+  "Thunderfisher": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-12T09:38:14.116Z"
   },
   "Pom Pom Lemming": {
     "demand": {
@@ -13926,45 +13945,7 @@ window.amvggMeta = {
     "origin": "Endangered Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
   },
-  "Black-Footed Ferret": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Endangered Egg",
-    "lastUpdatedAt": "2026-11-13T18:53:30.962Z"
-  },
-  "Teddy Bear Friend": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-10T16:33:46.227Z"
-  },
-  "Clockwork Mouse": {
+  "Bolt": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -13981,28 +13962,9 @@ window.amvggMeta = {
     },
     "category": 111,
     "origin": null,
-    "lastUpdatedAt": "2026-12-10T16:33:46.227Z"
+    "lastUpdatedAt": "2026-10-19T13:05:34.894Z"
   },
-  "Robot": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
-  },
-  "Thunderfisher": {
+  "Gingerbread Friend": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14019,9 +13981,9 @@ window.amvggMeta = {
     },
     "category": 1,
     "origin": null,
-    "lastUpdatedAt": "2026-12-12T09:38:14.116Z"
+    "lastUpdatedAt": "2026-12-22T12:03:13.335Z"
   },
-  "Corgi": {
+  "Snowy Bear": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14037,29 +13999,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-12-22T12:02:41.555Z"
   },
-  "Blue Butterfly": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 1,
-    "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
-  },
-  "Chanekeh": {
+  "Water Opossum": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14078,7 +14021,26 @@ window.amvggMeta = {
     "origin": "(Royal) Aztec Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
   },
-  "Tree Sasquatch": {
+  "Caramelgeist": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
+  },
+  "Flying Fish": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14094,7 +14056,45 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 1,
-    "origin": "Winter Event (2025)",
+    "origin": "Summer Festival (2023)",
+    "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
+  },
+  "Patchy Bear": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Crystal Egg",
+    "lastUpdatedAt": "2026-11-15T21:06:56.847Z"
+  },
+  "Shiba Inu": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 1,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
     "lastUpdatedAt": "2026-11-08T12:17:56.379Z"
   },
   "Shoebill": {
@@ -14116,7 +14116,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-13T18:48:39.418Z"
   },
-  "Ms. Muffet": {
+  "Budgie Witch": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14133,7 +14133,26 @@ window.amvggMeta = {
     },
     "category": 333,
     "origin": null,
-    "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
+    "lastUpdatedAt": "2026-09-26T11:00:24.113Z"
+  },
+  "Sheepdog Ducky": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
   },
   "Muskrat": {
     "demand": {
@@ -14154,6 +14173,63 @@ window.amvggMeta = {
     "origin": "Camping Shop",
     "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
+  "Chocolate Labrador": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+  },
+  "Jacobin Pigeon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
+  },
+  "Ms. Muffet": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": null,
+    "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
+  },
   "Pinkypillar": {
     "demand": {
       "fr": "Low",
@@ -14173,7 +14249,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
   },
-  "Ribbon Seal": {
+  "Gold Mahi Mahi": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14189,46 +14265,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
-    "origin": "Snowy Igloo Shop",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
-  },
-  "Budgie Witch": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T11:00:24.113Z"
-  },
-  "Donkey": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+    "origin": "Mahi Spinning Rod",
+    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
   },
   "Princess Mare": {
     "demand": {
@@ -14248,25 +14286,6 @@ window.amvggMeta = {
     "category": 333,
     "origin": null,
     "lastUpdatedAt": "2026-09-26T11:00:24.112Z"
-  },
-  "Ruddy Duck": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-30T19:36:03.982Z"
   },
   "Clumpty": {
     "demand": {
@@ -14306,7 +14325,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T11:00:24.112Z"
   },
-  "Orangutan": {
+  "Zebra": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14325,7 +14344,7 @@ window.amvggMeta = {
     "origin": "Cracked Egg/Pet Egg/Royal Egg",
     "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
-  "Abyssinian Cat": {
+  "Bunny": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14341,10 +14360,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
-    "origin": "Desert Shop",
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+    "origin": "Cracked Egg/Pet Egg/Royal Egg/Retired Egg",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
-  "Tegu": {
+  "Beaver": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14359,8 +14378,8 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 333,
-    "origin": "Aztec Egg",
+    "category": 111,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg/Retired Egg",
     "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
   "Ocelot": {
@@ -14382,7 +14401,7 @@ window.amvggMeta = {
     "origin": "Rain Pet Shop",
     "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
   },
-  "Beaver": {
+  "Galapagos Sea Lion": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14397,85 +14416,9 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 111,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg/Retired Egg",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
-  },
-  "Jacobin Pigeon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-13T18:48:39.417Z"
-  },
-  "Bunny": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg/Retired Egg",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
-  },
-  "Gummy Guana": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Sugar Festival Event (2026)",
-    "lastUpdatedAt": "2026-10-06T12:41:44.514Z"
-  },
-  "Aye Aye": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Halloween Event (2025)",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+    "category": 333,
+    "origin": "Endangered Egg",
+    "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
   },
   "Unicorn Ducky": {
     "demand": {
@@ -14496,7 +14439,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
   },
-  "2026 Birthday Butterfly": {
+  "Glyptodon Ducky": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14511,9 +14454,9 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 333,
+    "category": 111,
     "origin": null,
-    "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
   "Rubber Ducky": {
     "demand": {
@@ -14534,7 +14477,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
   },
-  "Shih Tzu": {
+  "Tree Frog": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14550,65 +14493,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
-    "origin": "Pet Shop",
+    "origin": "(Royal) Aztec Egg",
     "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
-  },
-  "Humbug": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
-  },
-  "Zebra": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
-  },
-  "Angus Cow": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
   },
   "White Choccybunny": {
     "demand": {
@@ -14667,7 +14553,7 @@ window.amvggMeta = {
     "origin": "Sugar Festival Event (2026)",
     "lastUpdatedAt": "2026-11-15T21:06:56.847Z"
   },
-  "Japanese Snow Fairy": {
+  "Gummy Guana": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14683,27 +14569,8 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
-    "origin": "Winter Event (2025)",
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
-  },
-  "Glyptodon Ducky": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+    "origin": "Sugar Festival Event (2026)",
+    "lastUpdatedAt": "2026-10-06T12:41:44.514Z"
   },
   "Cocoadile": {
     "demand": {
@@ -14781,25 +14648,6 @@ window.amvggMeta = {
     "origin": "Endangered Egg",
     "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
-  "Chocolate Labrador": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
-  },
   "Kakapo": {
     "demand": {
       "fr": "Low",
@@ -14819,7 +14667,7 @@ window.amvggMeta = {
     "origin": "Endangered Egg",
     "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
-  "Galapagos Sea Lion": {
+  "Violet Friend": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14834,9 +14682,9 @@ window.amvggMeta = {
       "mr": "Low",
       "mnopot": "Low"
     },
-    "category": 333,
-    "origin": "Endangered Egg",
-    "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-15T21:06:56.847Z"
   },
   "California Condor": {
     "demand": {
@@ -14857,25 +14705,6 @@ window.amvggMeta = {
     "origin": "Endangered Egg",
     "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
   },
-  "Sneak Weasel": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Inspector Shepherd Event",
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
-  },
   "Fire Foal": {
     "demand": {
       "fr": "Low",
@@ -14895,7 +14724,7 @@ window.amvggMeta = {
     "origin": "Fire Horse Apple",
     "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
-  "Tree Frog": {
+  "Cherub Chipmunk": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14911,7 +14740,7 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
-    "origin": "(Royal) Aztec Egg",
+    "origin": "Valentine's Event (2026)",
     "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
   "Magpie": {
@@ -14933,7 +14762,7 @@ window.amvggMeta = {
     "origin": "Inspector Shepherd Event",
     "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
   },
-  "Clubtail Dragonfly": {
+  "Sneak Weasel": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14949,10 +14778,181 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
+    "origin": "Inspector Shepherd Event",
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+  },
+  "Tegu": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": "Aztec Egg",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+  },
+  "Japanese Snow Fairy": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+  },
+  "Angus Cow": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+  },
+  "Donkey": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+  },
+  "Humbug": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Winter Event (2025)",
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+  },
+  "Shih Tzu": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Pet Shop",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+  },
+  "Aye Aye": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Halloween Event (2025)",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+  },
+  "Grinmoire": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Sky Castle",
+    "lastUpdatedAt": "2026-09-16T18:33:05.011Z"
+  },
+  "2026 Birthday Butterfly": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
     "origin": null,
     "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
   },
-  "Oakee": {
+  "Sunflower Friend": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -14969,26 +14969,7 @@ window.amvggMeta = {
     },
     "category": 111,
     "origin": null,
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
-  },
-  "Gold Mahi Mahi": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Mahi Spinning Rod",
-    "lastUpdatedAt": "2026-10-12T13:25:38.946Z"
+    "lastUpdatedAt": "2026-11-15T21:06:56.847Z"
   },
   "Chestnut Glyptodon": {
     "demand": {
@@ -15009,6 +14990,82 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
   },
+  "Ruddy Duck": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-11-30T19:36:03.982Z"
+  },
+  "Forest Sprite": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+  },
+  "Storm Condor": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": null,
+    "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
+  },
+  "Ribbon Seal": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Snowy Igloo Shop",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+  },
   "Oakee Knight": {
     "demand": {
       "fr": "Low",
@@ -15025,6 +15082,25 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 333,
+    "origin": null,
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+  },
+  "Oakee": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
     "origin": null,
     "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
   },
@@ -15066,63 +15142,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-12T13:25:38.944Z"
   },
-  "Grinmoire": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Sky Castle",
-    "lastUpdatedAt": "2026-09-16T18:33:05.011Z"
-  },
-  "Storm Condor": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
-  },
-  "Forest Sprite": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
-  },
   "Rainbow Trout": {
     "demand": {
       "fr": "Low",
@@ -15142,7 +15161,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
   },
-  "Sheepdog Ducky": {
+  "Clubtail Dragonfly": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -15158,67 +15177,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
-  },
-  "Sunflower Friend": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-15T21:06:56.847Z"
-  },
-  "Violet Friend": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-11-15T21:06:56.847Z"
-  },
-  "Pilot Gull": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
     "origin": null,
     "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
   },
-  "Gecko Ducky": {
+  "Orangutan": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -15234,10 +15196,10 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
-    "origin": null,
-    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
-  "Nurse Shark": {
+  "Bison": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -15275,7 +15237,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
   },
-  "Bison": {
+  "Nurse Shark": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -15294,7 +15256,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
   },
-  "Cherub Chipmunk": {
+  "Gecko Ducky": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -15310,8 +15272,84 @@ window.amvggMeta = {
       "mnopot": "Low"
     },
     "category": 111,
-    "origin": "Valentine's Event (2026)",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+    "origin": null,
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+  },
+  "Abyssinian Cat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Desert Shop",
+    "lastUpdatedAt": "2026-10-12T13:25:38.945Z"
+  },
+  "Pilot Gull": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": null,
+    "lastUpdatedAt": "2026-09-16T18:33:05.009Z"
+  },
+  "Snow Puma": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-08-06T19:47:50.213Z"
+  },
+  "Parakeet": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 111,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-07-28T14:12:18.849Z"
   },
   "Ant": {
     "demand": {
@@ -15331,6 +15369,196 @@ window.amvggMeta = {
     "category": 222,
     "origin": "Cracked Egg/Pet Egg",
     "lastUpdatedAt": "2026-07-28T14:10:25.464Z"
+  },
+  "Poodle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-07-28T14:11:40.779Z"
+  },
+  "Otter": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 222,
+    "origin": "Retired Egg",
+    "lastUpdatedAt": "2026-08-06T19:46:50.961Z"
+  },
+  "Buffalo": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 222,
+    "origin": "Cracked Egg/Pet Egg/Retired Egg",
+    "lastUpdatedAt": "2026-08-06T19:46:36.082Z"
+  },
+  "Fennec Fox": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
+  },
+  "Cat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 222,
+    "origin": "Starter Egg/Retired Egg",
+    "lastUpdatedAt": "2026-08-05T21:15:08.556Z"
+  },
+  "Camel": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-07-28T14:11:03.436Z"
+  },
+  "Mouse": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 222,
+    "origin": "Cracked Egg",
+    "lastUpdatedAt": "2026-07-28T14:10:47.201Z"
+  },
+  "Snow Cat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": "Cracked Egg/Pet Egg/Royal Egg",
+    "lastUpdatedAt": "2026-08-06T19:48:01.732Z"
+  },
+  "Mahi Mahi": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 333,
+    "origin": "Mani Spinning Rod",
+    "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
+  },
+  "Dog": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": 222,
+    "origin": "Starter Egg/Retired Egg",
+    "lastUpdatedAt": "2026-09-15T15:14:29.630Z"
   },
   "Rabbit": {
     "demand": {
@@ -15369,234 +15597,6 @@ window.amvggMeta = {
     "category": 333,
     "origin": "Cracked Egg/Pet Egg/Royal Egg",
     "lastUpdatedAt": "2026-08-06T19:47:39.668Z"
-  },
-  "Poodle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-07-28T14:11:40.779Z"
-  },
-  "Snow Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-08-06T19:48:01.732Z"
-  },
-  "Dog": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 222,
-    "origin": "Starter Egg/Retired Egg",
-    "lastUpdatedAt": "2026-09-15T15:14:29.630Z"
-  },
-  "Camel": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-07-28T14:11:03.436Z"
-  },
-  "Snow Puma": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-08-06T19:47:50.213Z"
-  },
-  "Buffalo": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 222,
-    "origin": "Cracked Egg/Pet Egg/Retired Egg",
-    "lastUpdatedAt": "2026-08-06T19:46:36.082Z"
-  },
-  "Mouse": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 222,
-    "origin": "Cracked Egg",
-    "lastUpdatedAt": "2026-07-28T14:10:47.201Z"
-  },
-  "Otter": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 222,
-    "origin": "Retired Egg",
-    "lastUpdatedAt": "2026-08-06T19:46:50.961Z"
-  },
-  "Cat": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 222,
-    "origin": "Starter Egg/Retired Egg",
-    "lastUpdatedAt": "2026-08-05T21:15:08.556Z"
-  },
-  "Parakeet": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 111,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-07-28T14:12:18.849Z"
-  },
-  "Mahi Mahi": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
-    "origin": "Mani Spinning Rod",
-    "lastUpdatedAt": "2026-10-06T12:39:56.411Z"
-  },
-  "Fennec Fox": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": 333,
-    "origin": "Cracked Egg/Pet Egg/Royal Egg",
-    "lastUpdatedAt": "2026-09-16T18:33:05.010Z"
   },
   "Panda Cap": {
     "demand": {
