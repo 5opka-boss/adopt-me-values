@@ -19892,7 +19892,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
   },
-  "Mystic Wing Crown": {
+  "Love Letter": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -19909,7 +19909,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2025-12-03T20:13:47.080Z"
+    "lastUpdatedAt": "2026-08-18T21:50:34.416Z"
   },
   "Leaf Hat": {
     "demand": {
@@ -19929,6 +19929,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2025-12-03T20:16:07.635Z"
+  },
+  "Mystic Wing Crown": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2025-12-03T20:13:47.080Z"
   },
   "Candy Corn Hat": {
     "demand": {
@@ -19967,25 +19986,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-08-07T16:57:39.930Z"
-  },
-  "Love Letter": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-08-18T21:50:34.416Z"
   },
   "Cheesecake Hat": {
     "demand": {
@@ -20063,7 +20063,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-27T16:42:57.884Z"
   },
-  "Ghost Hat": {
+  "Festive Stocking Shoes": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -20080,26 +20080,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:37:28.771Z"
-  },
-  "Red & Yellow Beads": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-07-28T19:05:43.886Z"
+    "lastUpdatedAt": "2026-06-16T16:36:35.188Z"
   },
   "Solar System Necklace": {
     "demand": {
@@ -20177,6 +20158,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-24T19:46:43.264Z"
   },
+  "Red & Yellow Beads": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-07-28T19:05:43.886Z"
+  },
   "Purple & Green Beads": {
     "demand": {
       "fr": "Low",
@@ -20196,7 +20196,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-07-28T19:04:51.471Z"
   },
-  "Festive Stocking Shoes": {
+  "Human Feet Shoes": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -20213,7 +20213,7 @@ window.amvggMeta = {
     },
     "category": "petwear",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:36:35.188Z"
+    "lastUpdatedAt": "2026-06-16T16:46:37.393Z"
   },
   "Knitted Pumpkin Hat": {
     "demand": {
@@ -20233,25 +20233,6 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-01-01T12:58:50.811Z"
-  },
-  "Human Feet Shoes": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "petwear",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:46:37.393Z"
   },
   "Cat Backpack": {
     "demand": {
@@ -20309,6 +20290,25 @@ window.amvggMeta = {
     "category": "petwear",
     "origin": null,
     "lastUpdatedAt": "2026-09-11T22:32:41.360Z"
+  },
+  "Ghost Hat": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "petwear",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:37:28.771Z"
   },
   "Snow Cloud Wings": {
     "demand": {

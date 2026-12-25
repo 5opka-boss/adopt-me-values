@@ -1046,28 +1046,28 @@ window.amvggMatrix = {
   "Eco Orange Maple Cape": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-10-24T19:52:10.582Z
   "Flying Fairy": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-27T16:42:57.884Z
   "Pink Hightops": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-27T16:42:57.884Z
-  "Mystic Wing Crown": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2025-12-03T20:13:47.080Z
+  "Love Letter": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-08-18T21:50:34.416Z
   "Leaf Hat": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2025-12-03T20:16:07.635Z
+  "Mystic Wing Crown": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2025-12-03T20:13:47.080Z
   "Candy Corn Hat": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-26T10:58:19.224Z
   "Festive Antlers": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-08-07T16:57:39.930Z
-  "Love Letter": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-08-18T21:50:34.416Z
   "Cheesecake Hat": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-08-14T20:48:47.244Z
   "Gold Tiara": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-27T16:42:57.884Z
   "Rotating Periscope": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-27T16:42:57.884Z
   "Security Spotlight": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-27T16:42:57.884Z
-  "Ghost Hat": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:37:28.771Z
-  "Red & Yellow Beads": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-07-28T19:05:43.886Z
+  "Festive Stocking Shoes": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:36:35.188Z
   "Solar System Necklace": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-10-24T19:50:49.168Z
   "Dog Backpack": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-10-24T19:49:37.602Z
   "Silly Duck Hat": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-10-24T19:48:07.771Z
   "Rainbow Dragon Hat": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-10-24T19:46:43.264Z
+  "Red & Yellow Beads": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-07-28T19:05:43.886Z
   "Purple & Green Beads": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-07-28T19:04:51.471Z
-  "Festive Stocking Shoes": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:36:35.188Z
-  "Knitted Pumpkin Hat": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-01-01T12:58:50.811Z
   "Human Feet Shoes": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:46:37.393Z
+  "Knitted Pumpkin Hat": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-01-01T12:58:50.811Z
   "Cat Backpack": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-10-24T19:49:41.453Z
   "Gold Circle Glasses": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:petwear | upd:2026-09-27T16:42:57.884Z
   "Swamp Mist Wings": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-11T22:32:41.360Z
+  "Ghost Hat": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:37:28.771Z
   "Snow Cloud Wings": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-09-11T22:10:10.567Z
   "Festive Scarf": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:38:04.118Z
   "Founder's Crown": [0, 0, 0, 0.15, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:petwear | upd:2026-06-16T16:47:18.767Z
