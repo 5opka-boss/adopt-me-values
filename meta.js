@@ -987,25 +987,6 @@ window.amvggMeta = {
     "origin": "Día De Los Muertos Event (2024)",
     "lastUpdatedAt": "2026-12-19T12:17:53.578Z"
   },
-  "Aurelicorn": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": 69,
-    "origin": null,
-    "lastUpdatedAt": "2026-12-24T19:21:22.206Z"
-  },
   "Jellyfish": {
     "demand": {
       "fr": "High",
@@ -1024,6 +1005,25 @@ window.amvggMeta = {
     "category": 100,
     "origin": "UGC Event",
     "lastUpdatedAt": "2026-12-25T14:01:23.942Z"
+  },
+  "Aurelicorn": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": 69,
+    "origin": null,
+    "lastUpdatedAt": "2026-12-25T21:04:00.257Z"
   },
   "Pig": {
     "demand": {
