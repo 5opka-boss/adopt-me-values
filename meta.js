@@ -21412,25 +21412,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-27T12:17:31.526Z"
   },
-  "Teddy Skele": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-05-28T12:35:38.371Z"
-  },
   "Tea Party Set": {
     "demand": {
       "fr": "Medium",
@@ -21449,6 +21430,25 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2025-12-03T14:31:30.961Z"
+  },
+  "Teddy Skele": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-05-28T12:35:38.371Z"
   },
   "Heart Rattle": {
     "demand": {
@@ -21469,24 +21469,24 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2025-12-03T14:35:26.095Z"
   },
-  "Unicorn Plush": {
+  "Hugging Egg": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-09-22T14:50:37.119Z"
+    "lastUpdatedAt": "2026-09-06T14:58:03.709Z"
   },
   "Tea Party Chair": {
     "demand": {
@@ -21507,6 +21507,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2025-12-03T14:37:53.725Z"
   },
+  "Unicorn Plush": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-22T14:50:37.119Z"
+  },
   "Wing Hang Glider": {
     "demand": {
       "fr": "Medium",
@@ -21525,25 +21544,6 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2026-06-27T12:17:35.302Z"
-  },
-  "Hugging Egg": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-06T14:58:03.709Z"
   },
   "Glider": {
     "demand": {
@@ -21564,7 +21564,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:26:49.977Z"
   },
-  "Sunrise Hang Glider": {
+  "Panda Pal": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -21581,7 +21581,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-03-01T20:10:17.870Z"
+    "lastUpdatedAt": "2026-06-16T17:27:57.629Z"
   },
   "Skeleton Winged Glider": {
     "demand": {
@@ -21602,7 +21602,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-03-05T12:19:10.244Z"
   },
-  "Panda Pal": {
+  "Sunrise Hang Glider": {
     "demand": {
       "fr": "Medium",
       "f": "Medium",
@@ -21619,26 +21619,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:27:57.629Z"
-  },
-  "Pumpkin Rattle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:27:00.131Z"
+    "lastUpdatedAt": "2026-03-01T20:10:17.870Z"
   },
   "Witches Wand": {
     "demand": {
@@ -21659,24 +21640,24 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:29:07.714Z"
   },
-  "Campfire Stories Mega Neon Paint": {
+  "Pumpkin Rattle": {
     "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-11-27T16:30:18.554Z"
+    "lastUpdatedAt": "2026-06-16T17:27:00.131Z"
   },
   "Candyfloss Mega Neon Paint": {
     "demand": {
@@ -21716,62 +21697,24 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-27T16:28:45.643Z"
   },
-  "Hot Cocoa Stand": {
+  "Campfire Stories Mega Neon Paint": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
-  },
-  "Zombie Buffalo Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:26:05.963Z"
-  },
-  "Staff Ingredient": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2025-12-03T15:06:51.264Z"
+    "lastUpdatedAt": "2026-11-27T16:30:18.554Z"
   },
   "Golden Goblet": {
     "demand": {
@@ -21830,7 +21773,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:28:39.916Z"
   },
-  "Creator Rattle (NewFissy)": {
+  "Staff Ingredient": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -21847,142 +21790,28 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2025-12-03T15:08:10.492Z"
+    "lastUpdatedAt": "2025-12-03T15:06:51.264Z"
   },
-  "Candy Cane Mega Neon Paint": {
+  "Hot Cocoa Stand": {
     "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-12-18T16:33:48.384Z"
+    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
   },
-  "Halloween Slime Mega Neon Paint": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-27T16:32:26.011Z"
-  },
-  "Solar Burst Mega Neon Paint": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-21T10:23:28.762Z"
-  },
-  "Crimson Heatwave Mega Neon Paint": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-27T16:25:33.013Z"
-  },
-  "Hooray Pink Mega Neon Paint": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-27T16:25:56.085Z"
-  },
-  "Mermaid Splash Mega Neon Paint": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-05T16:32:38.723Z"
-  },
-  "Apple Crumble Mega Neon Paint": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-12-11T19:39:41.001Z"
-  },
-  "Creator Rattle (Bethink)": {
+  "Zombie Buffalo Plush": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -21999,7 +21828,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2025-12-03T15:07:34.629Z"
+    "lastUpdatedAt": "2026-06-16T17:26:05.963Z"
   },
   "Fresh Seafoam Mega Neon Paint": {
     "demand": {
@@ -22039,6 +21868,196 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:30:09.563Z"
   },
+  "Creator Rattle (NewFissy)": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2025-12-03T15:08:10.492Z"
+  },
+  "Solar Burst Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-11-21T10:23:28.762Z"
+  },
+  "Crimson Heatwave Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-11-27T16:25:33.013Z"
+  },
+  "Halloween Slime Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-11-27T16:32:26.011Z"
+  },
+  "Hooray Pink Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-11-27T16:25:56.085Z"
+  },
+  "Mermaid Splash Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-05T16:32:38.723Z"
+  },
+  "Candy Cane Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-18T16:33:48.384Z"
+  },
+  "Apple Crumble Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-11T19:39:41.001Z"
+  },
+  "Creator Rattle (Bethink)": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2025-12-03T15:07:34.629Z"
+  },
+  "Ice Queen Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-25T17:50:59.033Z"
+  },
   "Blue Boohoo Mega Neon Paint": {
     "demand": {
       "fr": "High",
@@ -22058,7 +22077,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-19T13:08:43.756Z"
   },
-  "Jackhammer": {
+  "Dance Arcade Stand": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22075,7 +22094,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:45:22.897Z"
+    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
   },
   "Santa Throne": {
     "demand": {
@@ -22134,7 +22153,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-01T11:57:20.985Z"
   },
-  "Dance Arcade Stand": {
+  "Jackhammer": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22151,26 +22170,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
-  },
-  "Amethyst Skies Mega Neon Paint": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-11-27T16:30:18.554Z"
+    "lastUpdatedAt": "2026-10-10T10:45:22.897Z"
   },
   "Candy Flare Mega Neon Paint": {
     "demand": {
@@ -22210,7 +22210,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-27T16:30:18.554Z"
   },
-  "Rose Quartz Glow Mega Neon Paint": {
+  "Amethyst Skies Mega Neon Paint": {
     "demand": {
       "fr": "High",
       "f": "High",
@@ -22229,7 +22229,45 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-27T16:30:18.554Z"
   },
-  "Anna Rattle": {
+  "Velvet Fuchsia Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-11-27T16:30:18.554Z"
+  },
+  "Tropical Surge Mega Neon Paint": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-11-27T16:30:18.554Z"
+  },
+  "Mistletoe Mimic Dust": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22246,9 +22284,9 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:28:37.658Z"
+    "lastUpdatedAt": "2026-12-25T17:34:06.384Z"
   },
-  "Tropical Surge Mega Neon Paint": {
+  "Rose Quartz Glow Mega Neon Paint": {
     "demand": {
       "fr": "High",
       "f": "High",
@@ -22286,24 +22324,24 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:32:09.385Z"
   },
-  "Velvet Fuchsia Mega Neon Paint": {
+  "Anna Rattle": {
     "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-11-27T16:30:18.554Z"
+    "lastUpdatedAt": "2026-06-16T17:28:37.658Z"
   },
   "Ice Saber": {
     "demand": {
@@ -22343,6 +22381,44 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:30:06.197Z"
   },
+  "Easter Bunny Plush": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T17:28:24.959Z"
+  },
+  "Fancy Umbrella": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:46:26.831Z"
+  },
   "Bunny Plush": {
     "demand": {
       "fr": "Low",
@@ -22362,6 +22438,44 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:28:48.985Z"
   },
+  "Phoenix Plush": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-17T22:34:08.998Z"
+  },
+  "Chick Plush": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T17:29:50.110Z"
+  },
   "Croc Plush": {
     "demand": {
       "fr": "Low",
@@ -22380,6 +22494,25 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:30:34.441Z"
+  },
+  "Compass": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-09T14:15:05.037Z"
   },
   "Puppy Plush": {
     "demand": {
@@ -22419,7 +22552,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:27:29.479Z"
   },
-  "Chick Plush": {
+  "Crossbow Grappling Hook": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22436,26 +22569,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:29:50.110Z"
-  },
-  "Phoenix Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-17T22:34:08.998Z"
+    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
   },
   "Llama Plush": {
     "demand": {
@@ -22476,7 +22590,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-06-16T17:30:26.053Z"
   },
-  "Compass": {
+  "Donut Throw Toy": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22493,64 +22607,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-09T14:15:05.037Z"
-  },
-  "Crossbow Grappling Hook": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
-  },
-  "Easter Bunny Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:28:24.959Z"
-  },
-  "Fancy Umbrella": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:46:26.831Z"
+    "lastUpdatedAt": "2026-10-10T10:37:32.915Z"
   },
   "Netzooka": {
     "demand": {
@@ -22570,44 +22627,6 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T15:45:41.276Z"
-  },
-  "Ferris Wheel Propeller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
-  },
-  "Cotton Candy Stand": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
   },
   "Starpower Wand": {
     "demand": {
@@ -22647,7 +22666,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
   },
-  "Rainbow Wand": {
+  "Ferris Wheel Propeller": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22664,7 +22683,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:32:00.397Z"
+    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
   },
   "Football Throw Toy": {
     "demand": {
@@ -22685,7 +22704,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:47:58.369Z"
   },
-  "Donut Throw Toy": {
+  "Cotton Candy Stand": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22702,9 +22721,9 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:37:32.915Z"
+    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
   },
-  "Balloons": {
+  "Rainbow Wand": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22721,102 +22740,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:04:45.097Z"
-  },
-  "Polar Bear Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:30:56.185Z"
-  },
-  "Rib Guitar": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:44:19.484Z"
-  },
-  "Marshmallow Stand": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:38:47.728Z"
-  },
-  "Pro Ghost Blaster": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
-  },
-  "Horse Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:18:00.961Z"
+    "lastUpdatedAt": "2026-06-16T17:32:00.397Z"
   },
   "Fancy Balloon": {
     "demand": {
@@ -22837,7 +22761,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:05:32.403Z"
   },
-  "Chocolate Bunny Balloon": {
+  "Polar Bear Plush": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -22854,64 +22778,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:49:43.906Z"
-  },
-  "Inflatable Sword": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:01:44.242Z"
-  },
-  "Noob Balloon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:48:45.055Z"
-  },
-  "Wooden Pogo": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:00:49.785Z"
+    "lastUpdatedAt": "2026-06-16T17:30:56.185Z"
   },
   "Scarab Crossbow Grappling Hook": {
     "demand": {
@@ -22970,63 +22837,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:36:40.820Z"
   },
-  "Caticorn Rattle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2025-12-03T15:20:28.277Z"
-  },
-  "Snow Cone Stand": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
-  },
-  "Marsh Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:30:10.414Z"
-  },
   "Egg Rattle": {
     "demand": {
       "fr": "Low",
@@ -23045,25 +22855,6 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:04:15.587Z"
-  },
-  "Skeleton Pogo Stick": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
   },
   "Classic Trade Stand": {
     "demand": {
@@ -23084,7 +22875,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-11-14T11:45:40.553Z"
   },
-  "Octopus Plush": {
+  "Horse Plush": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23101,9 +22892,199 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:32:20.145Z"
+    "lastUpdatedAt": "2026-10-10T11:18:00.961Z"
   },
   "Axe Rattle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
+  },
+  "Marshmallow Stand": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:38:47.728Z"
+  },
+  "Rib Guitar": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:44:19.484Z"
+  },
+  "Balloons": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:04:45.097Z"
+  },
+  "Inflatable Sword": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:01:44.242Z"
+  },
+  "Wooden Pogo": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:00:49.785Z"
+  },
+  "Chocolate Bunny Balloon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:49:43.906Z"
+  },
+  "Noob Balloon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:48:45.055Z"
+  },
+  "Pro Ghost Blaster": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
+  },
+  "Marsh Plush": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T17:30:10.414Z"
+  },
+  "Skeleton Pogo Stick": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23141,6 +23122,25 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2025-12-03T15:20:08.161Z"
   },
+  "Octopus Plush": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T17:32:20.145Z"
+  },
   "Christmas Doge Rattle": {
     "demand": {
       "fr": "Low",
@@ -23159,6 +23159,44 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2025-12-03T15:23:27.940Z"
+  },
+  "Snow Cone Stand": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
+  },
+  "Caticorn Rattle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2025-12-03T15:20:28.277Z"
   },
   "Ice Grapple": {
     "demand": {
@@ -23179,7 +23217,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:32:46.283Z"
   },
-  "Premium Camping Tent": {
+  "Money Rattle": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23196,64 +23234,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:43:12.551Z"
-  },
-  "Squid Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:13:51.705Z"
-  },
-  "Throwing Pumpkin": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
-  },
-  "Balloon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:50:52.238Z"
+    "lastUpdatedAt": "2026-06-16T17:31:36.521Z"
   },
   "Rocket Pogo": {
     "demand": {
@@ -23274,7 +23255,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:51:39.253Z"
   },
-  "Banana Pogo": {
+  "Balloon": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23291,28 +23272,9 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:06:22.862Z"
+    "lastUpdatedAt": "2026-10-10T10:50:52.238Z"
   },
-  "Dandelion Propeller": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:40:12.410Z"
-  },
-  "Creepy Balloon": {
+  "Throwing Pumpkin": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23350,6 +23312,82 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
   },
+  "Banana Pogo": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:06:22.862Z"
+  },
+  "Squid Plush": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:13:51.705Z"
+  },
+  "Premium Camping Tent": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:43:12.551Z"
+  },
+  "Dandelion Propeller": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:40:12.410Z"
+  },
   "Vampire Teeth Grappling Hook": {
     "demand": {
       "fr": "Low",
@@ -23369,102 +23407,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:35:14.248Z"
   },
-  "Money Rattle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:31:36.521Z"
-  },
-  "Telescope Pogo": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:53:20.607Z"
-  },
-  "Orbweaver Glider": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-11T17:03:24.905Z"
-  },
-  "Heart Plushie": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T14:07:46.204Z"
-  },
-  "Cookie Dough Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:33:46.911Z"
-  },
-  "Stygian Hang Glider": {
+  "Creepy Balloon": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23482,44 +23425,6 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
-  },
-  "Sour Glider": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
-  },
-  "Turkey Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:04:15.587Z"
   },
   "Carrot Rattle": {
     "demand": {
@@ -23540,7 +23445,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:07:32.734Z"
   },
-  "Festive Bells Balloon": {
+  "Turkey Plush": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23557,7 +23462,45 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:52:42.435Z"
+    "lastUpdatedAt": "2026-10-10T11:04:15.587Z"
+  },
+  "Fall Corn Grappling Hook": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T17:26:30.513Z"
+  },
+  "Heart Plushie": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T14:07:46.204Z"
   },
   "Reindeer Plush": {
     "demand": {
@@ -23597,7 +23540,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
   },
-  "Fall Corn Grappling Hook": {
+  "Orbweaver Glider": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23614,9 +23557,9 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:26:30.513Z"
+    "lastUpdatedAt": "2026-10-11T17:03:24.905Z"
   },
-  "Ornament Throw Toy": {
+  "Stygian Hang Glider": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23633,7 +23576,83 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:09:13.929Z"
+    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
+  },
+  "Telescope Pogo": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:53:20.607Z"
+  },
+  "Festive Bells Balloon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:52:42.435Z"
+  },
+  "Sour Glider": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
+  },
+  "Cookie Dough Plush": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T17:33:46.911Z"
   },
   "Premium Fire Pit": {
     "demand": {
@@ -23654,7 +23673,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:43:42.824Z"
   },
-  "Candle": {
+  "Ezo Flying Squirrel Glider": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23671,64 +23690,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:18:56.904Z"
-  },
-  "Heart Balloon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
-  },
-  "Elf Plush": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:15:42.562Z"
-  },
-  "Lemonade Stand": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
+    "lastUpdatedAt": "2026-12-25T17:46:07.090Z"
   },
   "Banana Plush": {
     "demand": {
@@ -23748,25 +23710,6 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:15:07.864Z"
-  },
-  "Dragon Balloon": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T17:33:28.086Z"
   },
   "Marsh Balloon": {
     "demand": {
@@ -23806,6 +23749,120 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:42:12.860Z"
   },
+  "Heart Balloon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-13T18:18:01.309Z"
+  },
+  "Candle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:18:56.904Z"
+  },
+  "Lemonade Stand": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-09-26T09:57:00.676Z"
+  },
+  "Elf Plush": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:15:42.562Z"
+  },
+  "Dragon Balloon": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T17:33:28.086Z"
+  },
+  "Ornament Throw Toy": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:09:13.929Z"
+  },
   "Cymbal Ingredient": {
     "demand": {
       "fr": "Low",
@@ -23844,7 +23901,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:54:42.497Z"
   },
-  "Sock Chew Toy": {
+  "Ice Cream Plush": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23861,26 +23918,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:17:09.921Z"
-  },
-  "Gift Throw Toy": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:14:29.022Z"
+    "lastUpdatedAt": "2026-10-10T11:11:47.342Z"
   },
   "Duck Balloon": {
     "demand": {
@@ -23901,7 +23939,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:56:49.078Z"
   },
-  "Ice Cream Plush": {
+  "Kangaroo Pogo": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -23918,64 +23956,7 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:11:47.342Z"
-  },
-  "Donut Rattle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:11:09.489Z"
-  },
-  "Elf Rattle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:10:16.608Z"
-  },
-  "Santa Rattle": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:09:41.636Z"
+    "lastUpdatedAt": "2026-10-10T10:57:29.764Z"
   },
   "Sleigh Bells Rattle": {
     "demand": {
@@ -23996,25 +23977,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:58:39.981Z"
   },
-  "Kangaroo Pogo": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:57:29.764Z"
-  },
   "Strawberry Toast Flying Disc": {
     "demand": {
       "fr": "Low",
@@ -24034,7 +23996,7 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:04:15.587Z"
   },
-  "Camping Tent": {
+  "Santa Rattle": {
     "demand": {
       "fr": "Low",
       "f": "Low",
@@ -24051,7 +24013,83 @@ window.amvggMeta = {
     },
     "category": "toys",
     "origin": null,
-    "lastUpdatedAt": "2026-10-10T11:12:46.144Z"
+    "lastUpdatedAt": "2026-10-10T11:09:41.636Z"
+  },
+  "Sock Chew Toy": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:17:09.921Z"
+  },
+  "Elf Rattle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:10:16.608Z"
+  },
+  "Gift Throw Toy": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:14:29.022Z"
+  },
+  "Donut Rattle": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:11:09.489Z"
   },
   "Snowball Launcher": {
     "demand": {
@@ -24071,6 +24109,25 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:16:26.176Z"
+  },
+  "Camping Tent": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T11:12:46.144Z"
   },
   "Paint Sealer": {
     "demand": {
@@ -24129,25 +24186,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-10T10:59:41.013Z"
   },
-  "Aestus Kite": {
-    "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
-    },
-    "category": "toys",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-10T10:55:57.115Z"
-  },
   "Teddy Bear": {
     "demand": {
       "fr": "Low",
@@ -24166,6 +24204,25 @@ window.amvggMeta = {
     "category": "toys",
     "origin": null,
     "lastUpdatedAt": "2026-10-10T11:04:15.587Z"
+  },
+  "Aestus Kite": {
+    "demand": {
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
+    },
+    "category": "toys",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-10T10:55:57.115Z"
   },
   "Wallet Chew Toy": {
     "demand": {
