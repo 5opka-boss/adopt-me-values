@@ -814,8 +814,8 @@
 {"section":"eggs","id":"6aa450fe27f127cc0e8912f1","name":"Royal Fairytale Egg","value":"0.0015","demand":"Low","lastUpdatedAt":"$D2026-11-24T14:10:20.318Z"}
 {"section":"eggs","id":"66dda977e8981c25c181c9c4","name":"Garden Egg","value":"0.0007","demand":"Low","lastUpdatedAt":"$D2026-11-21T17:59:08.300Z"}
 {"section":"eggs","id":"67f0abb3abae89b678a25c95","name":"Moon Egg","value":"0.00065","demand":"Low","lastUpdatedAt":"$D2026-08-06T19:51:20.358Z"}
-{"section":"eggs","id":"68c578c3f9a418ea3b4b0198","name":"Crystal Egg","value":"0.0004","demand":"Medium","lastUpdatedAt":"$D2026-08-17T20:51:48.518Z"}
 {"section":"eggs","id":"69ac64d3fc680d64e0e86a8c","name":"Admin Abuse Egg","value":"0.0004","demand":"Medium","lastUpdatedAt":"$D2026-08-22T17:34:26.025Z"}
+{"section":"eggs","id":"68c578c3f9a418ea3b4b0198","name":"Crystal Egg","value":"0.00038","demand":"Medium","lastUpdatedAt":"$D2026-12-26T17:22:41.705Z"}
 {"section":"eggs","id":"68a0966771a354b4863276c1","name":"Aztec Egg","value":"0.00035","demand":"Low","lastUpdatedAt":"$D2026-08-06T19:54:56.405Z"}
 {"section":"eggs","id":"64cbbe822446bd991c4ed3be","name":"Royal Egg","value":"0.0003","demand":"Low","lastUpdatedAt":"$D2026-06-17T10:48:13.526Z"}
 {"section":"eggs","id":"66dda9b8e8981c25c181c9c6","name":"Retired Egg","value":"0.0002","demand":"Low","lastUpdatedAt":"$D2026-06-22T10:52:06.761Z"}

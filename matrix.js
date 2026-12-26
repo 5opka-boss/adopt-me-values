@@ -1638,8 +1638,8 @@ window.amvggMatrix = {
   "Royal Fairytale Egg": [0, 0, 0, 0.2, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:eggs | upd:2026-11-24T14:10:20.318Z
   "Garden Egg": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:eggs | upd:2026-11-21T17:59:08.300Z
   "Moon Egg": [0, 0, 0, 0.1, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:eggs | upd:2026-08-06T19:51:20.358Z
-  "Crystal Egg": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:eggs | upd:2026-08-17T20:51:48.518Z
   "Admin Abuse Egg": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:eggs | upd:2026-08-22T17:34:26.025Z
+  "Crystal Egg": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Medium) | cat:eggs | upd:2026-12-26T17:22:41.705Z
   "Aztec Egg": [0, 0, 0, 0.05, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:eggs | upd:2026-08-06T19:54:56.405Z
   "Royal Egg": [0, 0, 0, 0.043, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:eggs | upd:2026-06-17T10:48:13.526Z
   "Retired Egg": [0, 0, 0, 0.029, 0, 0, 0, 0, 0, 0, 0, 0], // demand(Low) | cat:eggs | upd:2026-06-22T10:52:06.761Z

@@ -31140,25 +31140,6 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-08-06T19:51:20.358Z"
   },
-  "Crystal Egg": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "eggs",
-    "origin": null,
-    "lastUpdatedAt": "2026-08-17T20:51:48.518Z"
-  },
   "Admin Abuse Egg": {
     "demand": {
       "fr": "Medium",
@@ -31177,6 +31158,25 @@ window.amvggMeta = {
     "category": "eggs",
     "origin": null,
     "lastUpdatedAt": "2026-08-22T17:34:26.025Z"
+  },
+  "Crystal Egg": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "eggs",
+    "origin": null,
+    "lastUpdatedAt": "2026-12-26T17:22:41.705Z"
   },
   "Aztec Egg": {
     "demand": {
