@@ -13069,7 +13069,7 @@ window.amvggMeta = {
     },
     "category": 1,
     "origin": "Desert Egg",
-    "lastUpdatedAt": "2026-11-08T12:17:56.378Z"
+    "lastUpdatedAt": "2026-12-26T16:46:11.939Z"
   },
   "Snorgle": {
     "demand": {
