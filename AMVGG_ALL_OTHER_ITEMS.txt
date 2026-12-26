@@ -29,7 +29,7 @@
 {"section":"petwear","id":"65d9c334412a333b3bd41399","name":"Ice Cream Cone Hat","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-10-12T16:03:32.356Z"}
 {"section":"petwear","id":"67b4ea6524f815546f60a967","name":"Strawberry Shortcake Bat Dragon Backpack","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:49:39.390Z"}
 {"section":"petwear","id":"684d91edf8879759774dcc13","name":"Head Chef","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-07-22T13:22:26.471Z"}
-{"section":"petwear","id":"65d9bc84412a333b3bd41398","name":"Santa Hat","value":"0.039","demand":"Medium","lastUpdatedAt":"$D2026-12-25T14:16:18.744Z"}
+{"section":"petwear","id":"65d9bc84412a333b3bd41398","name":"Santa Hat","value":"0.035","demand":"Medium","lastUpdatedAt":"$D2026-12-26T12:56:14.161Z"}
 {"section":"petwear","id":"681b7442df6b075db726f0bd","name":"Spring Bunny Hood","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
 {"section":"petwear","id":"68d42b3c5ddab6f21778bba2","name":"Ember Wings","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:39:24.661Z"}
 {"section":"petwear","id":"68b1ac72b302dc5fde751e5b","name":"Unicorn Backpack","value":"0.0275","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:41:53.536Z"}
@@ -59,8 +59,8 @@
 {"section":"petwear","id":"66f964600932eb0782f3e0c6","name":"Pink Cat Ear Headphones","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-10-26T16:07:43.206Z"}
 {"section":"petwear","id":"67028ad50932eb0782f3e0ca","name":"Pink Heart Glasses","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:42:49.040Z"}
 {"section":"petwear","id":"6822ab45623c4b2f9976d15f","name":"Banana Hat","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-08-22T13:50:11.837Z"}
-{"section":"petwear","id":"65d9bc6f412a333b3bd41397","name":"Elf Hat","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-12-25T14:16:52.389Z"}
 {"section":"petwear","id":"685cfab9f8879759774dcc6b","name":"Jeff's Nametag","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:38:45.001Z"}
+{"section":"petwear","id":"65d9bc6f412a333b3bd41397","name":"Elf Hat","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-12-26T12:56:40.402Z"}
 {"section":"petwear","id":"684d915af8879759774dcc11","name":"Strawberry Hat","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-01-01T16:00:44.563Z"}
 {"section":"petwear","id":"6b02d17b27f127cc0e892175","name":"Admin Vision Wings","value":"0.007","demand":"Medium","lastUpdatedAt":"$D2026-12-19T15:12:34.338Z"}
 {"section":"petwear","id":"6b02d19e27f127cc0e892176","name":"Admin Vision Glasses","value":"0.007","demand":"Medium","lastUpdatedAt":"$D2026-12-19T15:12:34.338Z"}
