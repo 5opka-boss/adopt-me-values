@@ -28155,7 +28155,7 @@ window.amvggMeta = {
     },
     "category": "food",
     "origin": null,
-    "lastUpdatedAt": "2026-12-25T14:17:01.527Z"
+    "lastUpdatedAt": "2026-12-27T12:06:24.721Z"
   },
   "Snowflake Potion": {
     "demand": {
@@ -28290,24 +28290,24 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2025-12-03T21:11:59.659Z"
   },
-  "Sugar Skull Potion": {
+  "Levitation Potion": {
     "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
+      "fr": "Low",
+      "f": "Low",
+      "r": "Low",
+      "nopot": "Low",
+      "nfr": "Low",
+      "nf": "Low",
+      "nr": "Low",
+      "nnopot": "Low",
+      "mfr": "Low",
+      "mf": "Low",
+      "mr": "Low",
+      "mnopot": "Low"
     },
     "category": "food",
     "origin": null,
-    "lastUpdatedAt": "2026-09-06T14:51:31.100Z"
+    "lastUpdatedAt": "2026-08-29T14:24:07.627Z"
   },
   "Chocolate Drop": {
     "demand": {
@@ -28328,24 +28328,43 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2025-12-03T21:13:33.228Z"
   },
-  "Levitation Potion": {
+  "Sugar Skull Potion": {
     "demand": {
-      "fr": "Low",
-      "f": "Low",
-      "r": "Low",
-      "nopot": "Low",
-      "nfr": "Low",
-      "nf": "Low",
-      "nr": "Low",
-      "nnopot": "Low",
-      "mfr": "Low",
-      "mf": "Low",
-      "mr": "Low",
-      "mnopot": "Low"
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
     },
     "category": "food",
     "origin": null,
-    "lastUpdatedAt": "2026-08-29T14:24:07.627Z"
+    "lastUpdatedAt": "2026-09-06T14:51:31.100Z"
+  },
+  "Fly-A-Pet Potion": {
+    "demand": {
+      "fr": "High",
+      "f": "High",
+      "r": "High",
+      "nopot": "High",
+      "nfr": "High",
+      "nf": "High",
+      "nr": "High",
+      "nnopot": "High",
+      "mfr": "High",
+      "mf": "High",
+      "mr": "High",
+      "mnopot": "High"
+    },
+    "category": "food",
+    "origin": null,
+    "lastUpdatedAt": "2026-10-16T12:29:37.202Z"
   },
   "Teleportation Potion": {
     "demand": {
@@ -28384,25 +28403,6 @@ window.amvggMeta = {
     "category": "food",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:56:47.379Z"
-  },
-  "Fly-A-Pet Potion": {
-    "demand": {
-      "fr": "High",
-      "f": "High",
-      "r": "High",
-      "nopot": "High",
-      "nfr": "High",
-      "nf": "High",
-      "nr": "High",
-      "nnopot": "High",
-      "mfr": "High",
-      "mf": "High",
-      "mr": "High",
-      "mnopot": "High"
-    },
-    "category": "food",
-    "origin": null,
-    "lastUpdatedAt": "2026-10-16T12:29:37.202Z"
   },
   "Leaf": {
     "demand": {
@@ -28499,6 +28499,44 @@ window.amvggMeta = {
     "origin": null,
     "lastUpdatedAt": "2026-10-16T12:29:28.474Z"
   },
+  "Golden Petunia": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "food",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:57:00.674Z"
+  },
+  "Maple Leaf Treat": {
+    "demand": {
+      "fr": "Medium",
+      "f": "Medium",
+      "r": "Medium",
+      "nopot": "Medium",
+      "nfr": "Medium",
+      "nf": "Medium",
+      "nr": "Medium",
+      "nnopot": "Medium",
+      "mfr": "Medium",
+      "mf": "Medium",
+      "mr": "Medium",
+      "mnopot": "Medium"
+    },
+    "category": "food",
+    "origin": null,
+    "lastUpdatedAt": "2026-06-16T16:57:05.926Z"
+  },
   "Golden Dandelion": {
     "demand": {
       "fr": "Medium",
@@ -28555,44 +28593,6 @@ window.amvggMeta = {
     "category": "food",
     "origin": null,
     "lastUpdatedAt": "2026-06-16T16:57:35.328Z"
-  },
-  "Golden Petunia": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "food",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:57:00.674Z"
-  },
-  "Maple Leaf Treat": {
-    "demand": {
-      "fr": "Medium",
-      "f": "Medium",
-      "r": "Medium",
-      "nopot": "Medium",
-      "nfr": "Medium",
-      "nf": "Medium",
-      "nr": "Medium",
-      "nnopot": "Medium",
-      "mfr": "Medium",
-      "mf": "Medium",
-      "mr": "Medium",
-      "mnopot": "Medium"
-    },
-    "category": "food",
-    "origin": null,
-    "lastUpdatedAt": "2026-06-16T16:57:05.926Z"
   },
   "Golden Goldfish": {
     "demand": {
