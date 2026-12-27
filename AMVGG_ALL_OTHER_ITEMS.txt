@@ -656,7 +656,7 @@
 {"section":"food","id":"65cf9bb07ca8946035cc572d","name":"Golden Leaf","value":"0.13","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:13:57.989Z"}
 {"section":"food","id":"64f192ae7196b4eb039ac09a","name":"Candy Cane","value":"0.12","demand":"Medium","lastUpdatedAt":"$D2026-08-05T22:14:12.518Z"}
 {"section":"food","id":"684464c408e3d3b12d380404","name":"Goldenrod Flower","value":"0.05","demand":"Medium","lastUpdatedAt":"$D2026-02-28T11:41:09.919Z"}
-{"section":"food","id":"69fdfd0641eb96d506308e78","name":"Super Age-Up Potion","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-12-25T14:17:01.527Z"}
+{"section":"food","id":"69fdfd0641eb96d506308e78","name":"Super Age-Up Potion","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-12-27T12:06:24.721Z"}
 {"section":"food","id":"6588fcd4d677a0140255eea9","name":"Snowflake Potion","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-04-12T17:55:24.141Z"}
 {"section":"food","id":"64d503ca53f0d49edb9f1be6","name":"Dim Sum","value":"0.0275","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:08:45.118Z"}
 {"section":"food","id":"683ddcd608e3d3b12d3803dd","name":"Christmas Pudding Pup Bait","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-12-10T14:28:57.833Z"}
@@ -664,22 +664,22 @@
 {"section":"food","id":"64f194bc7196b4eb039ac09b","name":"Heart Potion","value":"0.02","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:28.839Z"}
 {"section":"food","id":"69d0e4c1d677162ac1d6e7d7","name":"Golden Lettuce","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2026-04-30T12:32:59.692Z"}
 {"section":"food","id":"683ddd6308e3d3b12d3803e1","name":"Chocolate Egg","value":"0.0175","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:11:59.659Z"}
-{"section":"food","id":"6739ba040932eb0782f3e0e0","name":"Sugar Skull Potion","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2026-09-06T14:51:31.100Z"}
-{"section":"food","id":"683ddd1a08e3d3b12d3803df","name":"Chocolate Drop","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:13:33.228Z"}
 {"section":"food","id":"69b94990fc680d64e0e86b9e","name":"Levitation Potion","value":"0.015","demand":"Low","lastUpdatedAt":"$D2026-08-29T14:24:07.627Z"}
+{"section":"food","id":"683ddd1a08e3d3b12d3803df","name":"Chocolate Drop","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:13:33.228Z"}
+{"section":"food","id":"6739ba040932eb0782f3e0e0","name":"Sugar Skull Potion","value":"0.015","demand":"Medium","lastUpdatedAt":"$D2026-09-06T14:51:31.100Z"}
+{"section":"food","id":"64d4cdc12050d1fdab2b4182","name":"Fly-A-Pet Potion","value":"0.013","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:37.202Z"}
 {"section":"food","id":"6588fb5bd677a0140255eea8","name":"Teleportation Potion","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-09-26T19:34:47.492Z"}
 {"section":"food","id":"685d66c3f8879759774dcc6d","name":"Broken Egg","value":"0.013","demand":"Low","lastUpdatedAt":"$D2026-06-16T16:56:47.379Z"}
-{"section":"food","id":"64d4cdc12050d1fdab2b4182","name":"Fly-A-Pet Potion","value":"0.013","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:37.202Z"}
 {"section":"food","id":"683ddcca08e3d3b12d3803dc","name":"Leaf","value":"0.0125","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:14:45.110Z"}
 {"section":"food","id":"683ddd9708e3d3b12d3803e2","name":"Chocolate Twist","value":"0.011","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:16:19.807Z"}
 {"section":"food","id":"683ddd0d08e3d3b12d3803de","name":"Ice Tub","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:19:29.628Z"}
 {"section":"food","id":"6851ae42f8879759774dcc36","name":"Baked Alaska Bait","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2025-12-03T21:17:31.710Z"}
 {"section":"food","id":"64d4ce0b2050d1fdab2b4183","name":"Ride-A-Pet Potion","value":"0.007","demand":"High","lastUpdatedAt":"$D2026-10-16T12:29:28.474Z"}
+{"section":"food","id":"66e8f56ae8981c25c181c9c9","name":"Golden Petunia","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:00.674Z"}
+{"section":"food","id":"683ddbc908e3d3b12d3803d5","name":"Maple Leaf Treat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:05.926Z"}
 {"section":"food","id":"69f4c8c741eb96d506308d8d","name":"Golden Dandelion","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:51.142Z"}
 {"section":"food","id":"65cf9c557ca8946035cc572e","name":"Golden Plantain","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:39.296Z"}
 {"section":"food","id":"69612a910e2d3da220d65d93","name":"Golden Seed Ball","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:35.328Z"}
-{"section":"food","id":"66e8f56ae8981c25c181c9c9","name":"Golden Petunia","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:00.674Z"}
-{"section":"food","id":"683ddbc908e3d3b12d3803d5","name":"Maple Leaf Treat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:57:05.926Z"}
 {"section":"food","id":"683ddc9a08e3d3b12d3803db","name":"Golden Goldfish","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:59:08.891Z"}
 {"section":"food","id":"683ddc8908e3d3b12d3803da","name":"Golden Wheat","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:58:42.360Z"}
 {"section":"food","id":"683ddc5408e3d3b12d3803d9","name":"Diamond Lavender","value":"0.0065","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:56:49.729Z"}
