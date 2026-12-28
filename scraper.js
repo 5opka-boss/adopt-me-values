@@ -10,10 +10,9 @@ const PETS_FILE = path.resolve('AMVGG_ALL_PETS.txt');
 const OTHER_ITEMS_FILE = path.resolve('AMVGG_ALL_OTHER_ITEMS.txt');
 const MATRIX_FILE = path.resolve('matrix.js');
 const META_FILE = path.resolve('meta.js');
-const HISTORY_FILE = path.resolve('history.jsonl');
+const HISTORY_DIR = path.resolve('history');
 
 const SAVE_META_FILE = true; // поставь false, если временно не нужно обновлять meta.js
-const HISTORY_INTERVAL_MS = 6 * 60 * 60 * 1000;
 const DISPLAY_MODE = 'ridePotion'; // 'baseless' | 'frostDragon' | 'ridePotion'
 
 // [0: fr, 1: f, 2: r, 3: nopot, 4: nfr, 5: nf, 6: nr, 7: nnopot, 8: mfr, 9: mf, 10: mr, 11: mnopot]
@@ -22,6 +21,14 @@ const SLOT_ORDER = [
   'nfr', 'nf', 'nr', 'nnopot',
   'mfr', 'mf', 'mr', 'mnopot',
 ];
+
+const DEM_PACK = {
+  'Very High': 'V',
+  'High': 'H',
+  'Medium': 'M',
+  'Low': 'L',
+  'Very Low': 'W',
+};
 
 const DEFAULT_COEFFS = {
   NP: 1, R: 1, F: 1,
@@ -312,6 +319,18 @@ function cleanDate(val) {
   return String(val).replace(/^\$D/, '');
 }
 
+function packDemand(d) {
+  if (!d || typeof d !== 'object') return '------------';
+  const chars = [];
+  for (const slot of SLOT_ORDER) {
+    const val = d[slot];
+    if (val == null) chars.push('-');
+    else if (DEM_PACK[val]) chars.push(DEM_PACK[val]);
+    else return d;
+  }
+  return chars.join('');
+}
+
 async function loadJsonlOrArray(filePath, { optional = false } = {}) {
   try {
     const raw = await fs.readFile(filePath, 'utf8');
@@ -389,16 +408,72 @@ async function writeIfChanged(filePath, nextContent, label) {
   }
 }
 
-async function readLastHistoryEntry() {
-  try {
-    const raw = await fs.readFile(HISTORY_FILE, 'utf8');
-    const lines = raw.trim().split('\n').filter(Boolean);
-    if (!lines.length) return null;
-    return JSON.parse(lines[lines.length - 1]);
-  } catch (err) {
-    if (err.code === 'ENOENT') return null;
-    throw err;
+async function appendCompactHistory(rawHistoryItems) {
+  await fs.mkdir(HISTORY_DIR, { recursive: true });
+  const ts = new Date().toISOString();
+  const month = ts.slice(0, 7); // YYYY-MM
+  const filePath = path.join(HISTORY_DIR, `${month}.jsonl`);
+
+  const packed = {};
+  for (const [name, entry] of Object.entries(rawHistoryItems)) {
+    packed[name] = { v: entry.v, d: packDemand(entry.d) };
   }
+
+  let prevState = null;
+  try {
+    const raw = await fs.readFile(filePath, 'utf8');
+    const lines = raw.trim().split('\n').filter(Boolean);
+    if (lines.length) {
+      prevState = {};
+      for (const line of lines) {
+        const rec = JSON.parse(line);
+        if (rec.type === 'full' && rec.items) {
+          prevState = { ...rec.items };
+        } else if (rec.type === 'delta') {
+          if (rec.changes) Object.assign(prevState, rec.changes);
+          if (rec.removed) for (const k of rec.removed) delete prevState[k];
+        } else if (rec.items) {
+          prevState = {};
+          for (const [n, e] of Object.entries(rec.items)) {
+            prevState[n] = { v: e.v, d: packDemand(e.d) };
+          }
+        }
+      }
+    }
+  } catch (err) {
+    if (err.code !== 'ENOENT') throw err;
+  }
+
+  if (!prevState) {
+    await fs.appendFile(
+      filePath,
+      JSON.stringify({ type: 'full', ts, source: 'amvgg', slots: SLOT_ORDER, items: packed }) + '\n',
+      'utf8',
+    );
+    console.log(`Создан полный снимок в history/${month}.jsonl.`);
+    return;
+  }
+
+  const eq = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const changes = {};
+  for (const [name, cur] of Object.entries(packed)) {
+    const prev = prevState[name];
+    if (!prev || !eq(cur.v, prev.v) || !eq(cur.d, prev.d)) {
+      changes[name] = cur;
+    }
+  }
+
+  const removed = Object.keys(prevState).filter((k) => !(k in packed));
+
+  if (!Object.keys(changes).length && !removed.length) {
+    console.log('Изменений нет — запись в history не требуется.');
+    return;
+  }
+
+  const delta = { type: 'delta', ts, changes };
+  if (removed.length) delta.removed = removed;
+  await fs.appendFile(filePath, JSON.stringify(delta) + '\n', 'utf8');
+  console.log(`Записан delta в history/${month}.jsonl (изм.: ${Object.keys(changes).length}, уд.: ${removed.length}).`);
 }
 
 async function main() {
@@ -452,26 +527,7 @@ async function main() {
     await writeIfChanged(META_FILE, formatMetaJs(entries), 'meta.js');
   }
 
-  const lastHistory = await readLastHistoryEntry();
-  const prevHistoryItems =
-    lastHistory && typeof lastHistory.items === 'object' ? lastHistory.items : null;
-
-  const dataChanged = JSON.stringify(historyItems) !== JSON.stringify(prevHistoryItems);
-  const lastTs = lastHistory?.ts ? Date.parse(lastHistory.ts) : NaN;
-  const dueByTime = !lastHistory || Number.isNaN(lastTs) || Date.now() - lastTs >= HISTORY_INTERVAL_MS;
-
-  if (dataChanged || dueByTime) {
-    const snapshot = {
-      ts: new Date().toISOString(),
-      source: 'amvgg',
-      slots: SLOT_ORDER,
-      items: historyItems,
-    };
-    await fs.appendFile(HISTORY_FILE, JSON.stringify(snapshot) + '\n', 'utf8');
-    console.log('Добавлена запись в history.jsonl.');
-  } else {
-    console.log('Запись в history.jsonl не требуется.');
-  }
+  await appendCompactHistory(historyItems);
 }
 
 main().catch((err) => {
