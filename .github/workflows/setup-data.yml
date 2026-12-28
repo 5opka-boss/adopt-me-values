@@ -1,0 +1,32 @@
+name: Setup Data (Compact + Wiki)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Сжать history.jsonl в папку history/
+        if: hashFiles('history.jsonl') != ''
+        run: node compact-history.js
+
+      - name: Собрать картинки и цены с Вики в wiki_meta.json
+        if: hashFiles('fetch-wiki-meta.js') != ''
+        run: node fetch-wiki-meta.js
+
+      - name: Сохранить в репо
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A history/ wiki_meta.json || true
+          git diff --cached --quiet && echo "Нечего сохранять" || (git commit -m "chore: compact history + wiki meta" && git push)
