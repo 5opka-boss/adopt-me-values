@@ -299,9 +299,9 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 48,
+    "category": 46,
     "origin": null,
-    "lastUpdatedAt": "2026-12-24T11:45:31.066Z"
+    "lastUpdatedAt": "2026-12-28T11:41:18.966Z"
   },
   "Orchid Butterfly": {
     "demand": {
@@ -318,9 +318,9 @@ window.amvggMeta = {
       "mr": "Medium",
       "mnopot": "Medium"
     },
-    "category": 50,
+    "category": 81,
     "origin": "Butterfly Sanctuary",
-    "lastUpdatedAt": "2026-12-26T12:48:51.553Z"
+    "lastUpdatedAt": "2026-12-28T11:41:18.966Z"
   },
   "Dalmatian": {
     "demand": {
