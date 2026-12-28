@@ -1,1 +1,1715 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adopt Me Яичница — Карточки, Сезоны и Аналитика</title>
+  <style>
+    :root {
+      --bg: #fff6df;
+      --bg-dot: #f7e4b2;
+      --panel: #fffdf7;
+      --panel-2: #fef1c7;
+      --plate-edge: #e9d19f;
+      --border: #e2c892;
+      --text: #3b2410;
+      --muted: #7a5a36;
+      --yolk: #f59e0b;
+      --yolk-bright: #fbbf24;
+      --yolk-deep: #d97706;
+      --crispy: #b45309;
+      --up: #15803d;
+      --up-bg: #dcfce7;
+      --down: #dc2626;
+      --down-bg: #fee2e2;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --floor: #0369a1;
+      --floor-bg: #e0f2fe;
+      --old: #7e22ce;
+      --old-bg: #f3e8ff;
+      --robux: #1d4ed8;
+      --robux-bg: #dbeafe;
+      --shadow: 0 6px 18px rgba(120, 72, 16, 0.10);
+      --shadow-hover: 0 10px 24px rgba(120, 72, 16, 0.17);
+    }
 
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.4;
+      min-height: 100vh;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(251, 191, 36, 0.22) 0, rgba(251, 191, 36, 0) 24%),
+        radial-gradient(circle at 88% 12%, rgba(245, 158, 11, 0.18) 0, rgba(245, 158, 11, 0) 22%),
+        radial-gradient(var(--bg-dot) 1.6px, transparent 1.6px);
+      background-size: 100% 100%, 100% 100%, 26px 26px;
+    }
+
+    .container { max-width: 1480px; margin: 0 auto; padding: 14px 16px 38px; }
+
+    /* Шапка с яичницей-логотипом */
+    header {
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 12px; margin-bottom: 14px;
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 26px 22px 28px 20px / 22px 26px 20px 24px;
+      padding: 12px 18px;
+      box-shadow: var(--shadow);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .fried-logo {
+      width: 52px; height: 48px; flex: 0 0 52px;
+      filter: drop-shadow(0 3px 4px rgba(146, 64, 14, 0.2));
+      animation: wobble 5s ease-in-out infinite;
+    }
+    @keyframes wobble {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2.5deg) translateY(-1px); }
+    }
+    header h1 { margin: 0; font-size: 22px; font-weight: 900; letter-spacing: -0.02em; color: #3b2410; }
+    header h1 span { color: var(--yolk-deep); }
+    header .sub { color: var(--muted); font-size: 12px; }
+
+    /* Статус-пилюля в виде варёного яйца */
+    .status-pill {
+      background: #fff; border: 2px solid var(--border);
+      border-radius: 50% 50% 46% 46% / 60% 60% 40% 40%;
+      padding: 6px 14px; font-size: 12px; font-weight: 700; color: var(--muted);
+      box-shadow: 0 2px 6px rgba(120, 72, 16, 0.08);
+    }
+    .status-pill.ok { color: var(--up); background: var(--up-bg); border-color: #86efac; }
+    .status-pill.error { color: var(--down); background: var(--down-bg); border-color: #fca5a5; }
+
+    /* Тарелки-панели */
+    .panel {
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 13px 15px;
+      margin-bottom: 13px;
+      box-shadow: var(--shadow);
+    }
+
+    /* КНОПКИ В ВИДЕ ЯИЧНИЦЫ */
+    button {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text);
+      background: linear-gradient(180deg, #ffffff 0%, #fff6df 100%);
+      border: 2px solid #d9a043;
+      border-radius: 54% 46% 48% 52% / 48% 54% 46% 52%;
+      padding: 8px 16px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-shadow: 0 4px 0 #d49b3b, 0 6px 12px rgba(146, 64, 14, 0.14);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+    }
+    button:hover {
+      transform: translateY(-1px);
+      background: linear-gradient(180deg, #fff 0%, #ffefc2 100%);
+      box-shadow: 0 5px 0 #c98a29, 0 8px 16px rgba(146, 64, 14, 0.18);
+    }
+    button:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #c98a29;
+    }
+    button:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: 0 2px 0 #d4c09a; }
+
+    /* Желток на кнопке яичницы */
+    .egg-btn::before {
+      content: "";
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      flex: 0 0 14px;
+      background:
+        radial-gradient(circle at 35% 32%, #fff7d6 0%, #fff7d6 14%, transparent 16%),
+        radial-gradient(circle at 42% 40%, #fde047 0%, #f59e0b 58%, #d97706 100%);
+      box-shadow: inset 0 -1px 2px rgba(180, 83, 9, 0.45), 0 1px 2px rgba(146, 64, 14, 0.35);
+    }
+
+    .btn-ghost {
+      background: linear-gradient(180deg, #ffffff 0%, #fef4d9 100%);
+      border-color: var(--border);
+      box-shadow: 0 3px 0 #d9c08e;
+      border-radius: 999px;
+      padding: 7px 14px;
+    }
+    .btn-ghost:hover { border-color: var(--yolk); box-shadow: 0 4px 0 #d49b3b; }
+
+    /* ДВЕ ГЛАВНЫЕ ВКЛАДКИ — БОЛЬШИЕ ГЛАЗУНЬИ */
+    .main-tabs { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .main-tab {
+      flex: 1 1 240px;
+      padding: 13px 20px;
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--muted);
+      background: linear-gradient(180deg, #fffdf7 0%, #f9eccb 100%);
+      border: 2.5px solid var(--border);
+      border-radius: 34% 66% 42% 58% / 55% 44% 56% 45%;
+      box-shadow: 0 5px 0 #dac18d, var(--shadow);
+      gap: 10px;
+    }
+    .main-tab::before {
+      content: "";
+      width: 22px; height: 22px; border-radius: 50%; flex: 0 0 22px;
+      background:
+        radial-gradient(circle at 36% 32%, rgba(255,255,255,0.85) 0%, rgba(255,255,255,0.85) 14%, transparent 17%),
+        radial-gradient(circle at 44% 40%, #fde68a 0%, #f59e0b 65%, #b45309 100%);
+      opacity: 0.45;
+      transition: 0.16s ease;
+    }
+    .main-tab:hover { color: var(--text); border-color: var(--yolk); }
+    .main-tab.active {
+      color: #3b2410;
+      background: linear-gradient(180deg, #ffffff 0%, #fff7dd 100%);
+      border-color: #d97706;
+      box-shadow: 0 6px 0 #d97706, 0 10px 22px rgba(217, 119, 6, 0.22);
+    }
+    .main-tab.active::before {
+      opacity: 1;
+      transform: scale(1.12);
+      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.35), 0 2px 4px rgba(146, 64, 14, 0.3);
+    }
+
+    /* Поля ввода и селекты */
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input[type="text"], select {
+      font-family: inherit;
+      background: #fff;
+      color: var(--text);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      outline: none;
+      box-shadow: inset 0 2px 4px rgba(120, 72, 16, 0.06);
+    }
+    input[type="text"]:focus, select:focus {
+      border-color: var(--yolk);
+      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.28);
+    }
+    .search { flex: 1 1 230px; min-width: 190px; max-width: 340px; }
+
+    /* Лоток для яиц (сегментированные переключатели) */
+    .seg {
+      display: inline-flex;
+      background: #efe0b9;
+      border: 2px solid #d9bf88;
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+      box-shadow: inset 0 2px 5px rgba(120, 72, 16, 0.14);
+    }
+    .seg button {
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      color: var(--muted);
+      padding: 5px 12px;
+      font-size: 12px;
+      border-radius: 999px;
+      font-weight: 800;
+    }
+    .seg button:hover { transform: none; color: var(--text); background: rgba(255,255,255,0.45); box-shadow: none; }
+    .seg button.active {
+      background: linear-gradient(180deg, #fff 0%, #fef3c7 100%);
+      color: #3b2410;
+      border: 1.5px solid #d9a043;
+      box-shadow: 0 2px 5px rgba(120, 72, 16, 0.16);
+    }
+
+    /* Бейджи */
+    .badge {
+      display: inline-flex; align-items: center; gap: 3px; font-size: 10.5px;
+      font-weight: 800; padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+      border: 1px solid rgba(120, 72, 16, 0.12);
+    }
+    .b-up { background: var(--up-bg); color: var(--up); border-color: #86efac; }
+    .b-down { background: var(--down-bg); color: var(--down); border-color: #fca5a5; }
+    .b-floor { background: var(--floor-bg); color: var(--floor); border-color: #7dd3fc; }
+    .b-warn { background: var(--warn-bg); color: var(--warn); border-color: #fcd34d; }
+    .b-old { background: var(--old-bg); color: var(--old); border-color: #d8b4fe; }
+    .b-robux { background: var(--robux-bg); color: var(--robux); border-color: #93c5fd; }
+    .b-flat { background: #f5ebd1; color: var(--muted); border-color: #e2cfa1; }
+
+    /* Редкость */
+    .r-legendary { background: linear-gradient(180deg, #fef08a 0%, #fde047 100%); color: #78350f; border-color: #f59e0b; }
+    .r-ultra-rare { background: #fce7f3; color: #be185d; border-color: #f9a8d4; }
+    .r-rare { background: #dcfce7; color: #166534; border-color: #86efac; }
+    .r-uncommon { background: #dbeafe; color: #1e40af; border-color: #93c5fd; }
+    .r-common { background: #f1f5f9; color: #475569; border-color: #cbd5e1; }
+
+    /* Сетка яичных карточек */
+    .cards-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(282px, 1fr)); gap: 14px;
+    }
+    .pet-card {
+      position: relative;
+      background:
+        radial-gradient(circle at 96% 8%, rgba(251, 191, 36, 0.22) 0%, rgba(251, 191, 36, 0) 28%),
+        linear-gradient(180deg, #ffffff 0%, #fff9ea 100%);
+      border: 2px solid var(--border);
+      border-radius: 26px 22px 24px 26px / 22px 26px 24px 22px;
+      padding: 13px;
+      cursor: pointer;
+      display: flex; flex-direction: column; gap: 9px;
+      box-shadow: 0 5px 0 #e5cf9c, var(--shadow);
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    .pet-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--yolk);
+      box-shadow: 0 8px 0 #d9a043, var(--shadow-hover);
+    }
+
+    .card-top { display: flex; gap: 11px; align-items: center; }
+
+    /* Картинка пета ВНУТРИ ФОРМЫ ЯЙЦА */
+    .pet-img {
+      width: 60px; height: 66px; flex: 0 0 60px;
+      border-radius: 50% 50% 48% 48% / 60% 60% 40% 40%;
+      background: linear-gradient(180deg, #fff8e1 0%, #fde68a 100%);
+      border: 2.5px solid #e5b75a;
+      object-fit: contain; padding: 6px;
+      box-shadow: inset 0 -3px 6px rgba(180, 83, 9, 0.16), 0 3px 6px rgba(120, 72, 16, 0.12);
+    }
+    .pet-img-ph {
+      width: 60px; height: 66px; flex: 0 0 60px;
+      border-radius: 50% 50% 48% 48% / 60% 60% 40% 40%;
+      background: linear-gradient(180deg, #fff8e1 0%, #fde68a 100%);
+      border: 2.5px solid #e5b75a;
+      display: flex; align-items: center; justify-content: center; font-size: 26px;
+    }
+
+    .card-top-info { min-width: 0; flex: 1; }
+    .pet-title {
+      font-weight: 900; font-size: 15.5px; color: #3b2410;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .origin-txt {
+      font-size: 11px; color: var(--muted); margin-top: 2px;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+
+    .spark-wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      background: #fff7e0; border: 1.5px dashed #e2c27c;
+      border-radius: 14px; padding: 5px 10px; gap: 8px;
+    }
+    .spark-wrap svg { flex: 1; height: 26px; display: block; }
+    .spark-pct { font-size: 12.5px; font-weight: 900; white-space: nowrap; }
+
+    .val-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+    .val-grid.single { grid-template-columns: 1fr; }
+    .val-grid.all { grid-template-columns: repeat(4, 1fr); }
+    .val-cell {
+      background: #fff; border: 1.5px solid #ead8b0;
+      border-radius: 13px; padding: 5px 8px;
+      box-shadow: inset 0 -2px 0 #f4e6c3;
+    }
+    .val-lbl { display: flex; justify-content: space-between; font-size: 10px; font-weight: 700; color: var(--muted); }
+    .val-num { font-size: 14.5px; font-weight: 900; margin-top: 1px; color: #3b2410; }
+    .val-grid.all .val-num { font-size: 11.5px; }
+
+    .card-foot {
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+      font-size: 11px; color: var(--muted); font-weight: 700;
+      border-top: 1.5px dashed #e7d19f; padding-top: 7px;
+    }
+
+    .up-txt { color: var(--up); }
+    .down-txt { color: var(--down); }
+    .warn-txt { color: var(--warn); }
+    .floor-txt { color: var(--floor); }
+    .muted-txt { color: var(--muted); }
+
+    .pagination {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-top: 16px; color: var(--muted); font-size: 13px; font-weight: 700;
+    }
+    .pagination .btns { display: flex; gap: 8px; }
+
+    /* Сезонные крашеные яйца */
+    .season-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px; margin-bottom: 13px;
+    }
+    .season-card {
+      background: linear-gradient(180deg, #fff 0%, #fff4d1 100%);
+      border: 2px solid var(--border);
+      border-radius: 40% 40% 34% 34% / 55% 55% 45% 45%;
+      padding: 12px 16px;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 0 4px 0 #dec58e, var(--shadow);
+      transition: 0.13s ease;
+    }
+    .season-card:hover { transform: translateY(-2px); border-color: var(--yolk); }
+    .season-card.active {
+      border-color: var(--yolk-deep);
+      background: linear-gradient(180deg, #fef9c3 0%, #fde68a 100%);
+      box-shadow: 0 5px 0 #d97706, var(--shadow-hover);
+    }
+    .s-top { display: flex; justify-content: center; gap: 6px; align-items: center; font-weight: 900; font-size: 13.5px; }
+    .s-sub { font-size: 11px; color: var(--muted); font-weight: 700; margin-top: 3px; }
+
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px; margin-bottom: 13px;
+    }
+    .kpi {
+      background: linear-gradient(180deg, #fff 0%, #fff8e4 100%);
+      border: 2px solid var(--border); border-radius: 20px;
+      padding: 12px 14px; box-shadow: var(--shadow);
+    }
+    .k-lbl { font-size: 11.5px; font-weight: 700; color: var(--muted); }
+    .k-val { font-size: 23px; font-weight: 900; margin-top: 2px; }
+    .k-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    .charts-row {
+      display: grid; grid-template-columns: 1.65fr 1fr; gap: 13px; margin-bottom: 13px;
+    }
+    @media (max-width: 980px) { .charts-row { grid-template-columns: 1fr; } }
+
+    .chart-title {
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 8px; margin-bottom: 9px;
+    }
+    .chart-title h3 { margin: 0; font-size: 15.5px; font-weight: 900; }
+    .chart-box {
+      position: relative; background: #fffdf8; border: 2px solid #ebd7aa;
+      border-radius: 16px; padding: 8px;
+      box-shadow: inset 0 2px 6px rgba(120, 72, 16, 0.06);
+    }
+    canvas { width: 100%; display: block; }
+    .tooltip {
+      position: absolute; pointer-events: none; background: #fffdf5;
+      color: var(--text); border: 2px solid var(--yolk-deep); border-radius: 12px;
+      padding: 6px 10px; font-size: 12px; font-weight: 700; display: none;
+      white-space: nowrap; z-index: 20; box-shadow: 0 6px 14px rgba(120, 72, 16, 0.2);
+    }
+
+    .bar-row { margin-bottom: 9px; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; margin-bottom: 3px; }
+    .bar-track { height: 10px; background: #f4e8c9; border-radius: 999px; overflow: hidden; border: 1px solid #e2c991; }
+    .bar-fill { height: 100%; border-radius: 999px; }
+
+    .explain-box {
+      margin-top: 10px; background: #fff7dc; border: 2px dashed #e2bd6b;
+      border-left: 5px solid var(--yolk); border-radius: 14px; padding: 9px 12px;
+      font-size: 13px; color: #4a2f14; font-weight: 600;
+    }
+    .meta-line { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 9px; font-size: 12px; color: var(--muted); }
+    .meta-line b { color: var(--text); }
+
+    .insights-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 13px; }
+    @media (max-width: 980px) { .insights-grid { grid-template-columns: 1fr; } }
+    .insight-card h3 { margin: 0 0 2px 0; font-size: 15.5px; font-weight: 900; }
+    .insight-desc { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+    .insight-list { display: flex; flex-direction: column; gap: 7px; }
+    .insight-item {
+      background: #fff; border: 1.5px solid #ead5a7; border-radius: 15px;
+      padding: 7px 10px; display: flex; align-items: center; gap: 9px;
+      cursor: pointer; transition: 0.12s ease;
+      box-shadow: 0 2px 0 #ead8b0;
+    }
+    .insight-item:hover { border-color: var(--yolk); transform: translateX(2px); }
+    .i-img {
+      width: 36px; height: 40px;
+      border-radius: 50% 50% 48% 48% / 60% 60% 40% 40%;
+      object-fit: contain; background: #fef3c7; border: 1.5px solid #e5b75a;
+      flex: 0 0 36px; padding: 3px;
+    }
+    .i-left { min-width: 0; flex: 1; }
+    .i-name { font-weight: 800; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .i-sub { font-size: 11px; color: var(--muted); margin-top: 1px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .i-right { text-align: right; white-space: nowrap; }
+    .i-main { font-weight: 900; font-size: 13px; }
+    .i-sub-r { font-size: 11px; color: var(--muted); }
+
+    /* Модалка-тарелка */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(65, 38, 12, 0.55);
+      backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center; padding: 14px; z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: linear-gradient(180deg, #fffdf8 0%, #fff4d8 100%);
+      border: 3px solid #d9a043; border-radius: 28px;
+      width: 100%; max-width: 960px; max-height: 92vh;
+      display: flex; flex-direction: column; overflow: hidden;
+      box-shadow: 0 18px 46px rgba(65, 38, 12, 0.35);
+    }
+    .modal-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 18px; border-bottom: 2px dashed #e2c588; gap: 12px;
+      background: #fff;
+    }
+    .modal-head-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .modal-img {
+      width: 64px; height: 70px;
+      border-radius: 50% 50% 48% 48% / 60% 60% 40% 40%;
+      object-fit: contain; background: linear-gradient(180deg, #fff8e1 0%, #fde68a 100%);
+      border: 2.5px solid #e5b75a; padding: 6px;
+    }
+    .modal-head h2 { margin: 0; font-size: 20px; font-weight: 900; }
+    .modal-body { padding: 14px 18px; overflow-y: auto; }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .pill {
+      background: #fff; color: var(--muted); border: 1.5px solid var(--border);
+      padding: 5px 11px; font-size: 11px; border-radius: 999px; font-weight: 800;
+      box-shadow: 0 2px 0 #e2cba0;
+    }
+    .pill.active {
+      background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
+      color: #3b2410; border-color: #d97706; box-shadow: 0 2px 0 #b45309;
+    }
+
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { padding: 7px 10px; border-bottom: 1px solid #f0e1bf; text-align: right; white-space: nowrap; font-size: 13px; }
+    th:first-child, td:first-child { text-align: left; }
+    th { background: #fef3c7; color: #78350f; font-size: 12px; font-weight: 900; }
+
+    .hidden { display: none !important; }
+    .empty-msg { color: var(--muted); font-size: 13px; font-weight: 700; padding: 16px; text-align: center; }
+    .disclaimer { font-size: 11.5px; color: var(--muted); margin-top: 14px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <!-- SVG яичницы-глазуньи -->
+        <svg class="fried-logo" viewBox="0 0 100 92" aria-hidden="true">
+          <path d="M51 6 C68 4, 83 14, 90 29 C97 44, 95 63, 82 74 C69 85, 51 87, 34 83 C16 79, 5 64, 7 46 C9 29, 18 17, 33 10 C39 7, 45 6, 51 6 Z"
+                fill="#fffdf7" stroke="#d9a043" stroke-width="4.5"/>
+          <circle cx="52" cy="46" r="19" fill="#f59e0b" stroke="#d97706" stroke-width="3"/>
+          <circle cx="46" cy="40" r="6" fill="#fef08a" opacity="0.85"/>
+          <circle cx="42" cy="36" r="2.6" fill="#ffffff"/>
+        </svg>
+        <div>
+          <h1>Adopt Me <span>Яичница</span></h1>
+          <div class="sub" id="subInfo">Жарим данные: <code>history/</code> + <code>meta.js</code> + <code>wiki_meta.json</code>…</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <span class="status-pill" id="statusPill">🥚 Загрузка…</span>
+        <button class="egg-btn" id="reloadBtn">Обновить</button>
+      </div>
+    </header>
+
+    <div class="main-tabs">
+      <button class="main-tab active" data-tab="cards">Валюты и яйца-карточки</button>
+      <button class="main-tab" data-tab="analytics">Графики, сезоны и идеи</button>
+    </div>
+
+    <!-- ВКЛАДКА 1: КАРТОЧКИ -->
+    <section id="tabCards">
+      <div class="panel">
+        <div class="controls">
+          <div class="seg" id="kindSeg">
+            <button data-kind="pets" class="active">🐾 Петы</button>
+            <button data-kind="items">📦 Предметы</button>
+          </div>
+          <input type="text" class="search" id="cardSearch" placeholder="Поиск: имя, origin, 2019, Winter, Robux…">
+          <select id="demandFilter">
+            <option value="all">Demand: любой</option>
+            <option value="3">High</option>
+            <option value="2">Medium</option>
+            <option value="1">Low</option>
+          </select>
+          <select id="rarityFilter">
+            <option value="all">Редкость: любая</option>
+            <option value="Legendary">Legendary</option>
+            <option value="Ultra-Rare">Ultra-Rare</option>
+            <option value="Rare">Rare</option>
+            <option value="Uncommon">Uncommon</option>
+            <option value="Common">Common</option>
+          </select>
+          <select id="statusFilter">
+            <option value="all">Статус: любой</option>
+            <option value="offsale">Вышел (off-sale)</option>
+            <option value="onsale">В продаже</option>
+            <option value="robux">За Robux</option>
+            <option value="old">Старые (≥3 лет)</option>
+          </select>
+          <select id="seasonFilter">
+            <option value="all">Сезон: любой</option>
+            <option value="winter">❄ Зима / Рождество</option>
+            <option value="lunar">🧧 Lunar New Year</option>
+            <option value="spring">🌸 Весна / Пасха</option>
+            <option value="summer">☀ Лето</option>
+            <option value="autumn">🎃 Осень / Хэллоуин</option>
+          </select>
+          <select id="cardSort">
+            <option value="val_desc">Сначала дорогие</option>
+            <option value="val_asc">Сначала дешёвые</option>
+            <option value="change_desc">Лучший рост %</option>
+            <option value="change_asc">Сильнее упали %</option>
+            <option value="age_desc">Самые старые</option>
+            <option value="updated_desc">Недавно обновлённые</option>
+            <option value="demand_desc">Высший demand</option>
+            <option value="name_asc">По имени (А–Я)</option>
+          </select>
+          <div class="seg" id="groupSeg">
+            <button data-group="regular" class="active">Regular</button>
+            <button data-group="neon">Neon</button>
+            <button data-group="mega">Mega</button>
+            <button data-group="all">Все 12</button>
+          </div>
+        </div>
+        <div id="cardsMeta" style="margin-top:8px;font-size:12px;color:var(--muted);font-weight:700"></div>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid"></div>
+
+      <div class="pagination">
+        <div id="pageInfo"></div>
+        <div class="btns">
+          <button class="btn-ghost" id="prevPage">← Назад</button>
+          <button class="btn-ghost" id="nextPage">Вперёд →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ВКЛАДКА 2: ГРАФИКИ И СЕЗОНЫ -->
+    <section id="tabAnalytics" class="hidden">
+      <div class="season-strip" id="seasonStrip"></div>
+
+      <div class="panel">
+        <div class="controls">
+          <label class="muted-txt" style="font-size:12px;font-weight:700">Вариант:</label>
+          <select id="anVariant"></select>
+          <label class="muted-txt" style="font-size:12px;font-weight:700">Окно:</label>
+          <select id="anWindow">
+            <option value="0">Вся история</option>
+            <option value="30">Последние 30 дн.</option>
+            <option value="14">Последние 14 дн.</option>
+            <option value="7">Последние 7 дн.</option>
+          </select>
+          <label class="muted-txt" style="font-size:12px;font-weight:700">Мин. цена:</label>
+          <select id="anMinPrice">
+            <option value="0">0+</option>
+            <option value="1" selected>от 1</option>
+            <option value="5">от 5</option>
+            <option value="20">от 20</option>
+            <option value="50">от 50</option>
+          </select>
+          <select id="anStatus">
+            <option value="all">Все петы</option>
+            <option value="offsale">Только вышедшие (off-sale)</option>
+            <option value="onsale">В продаже</option>
+            <option value="robux">Донатные (Robux)</option>
+            <option value="old">Старые (≥3 лет)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="charts-row">
+        <div class="panel" style="margin-bottom:0">
+          <div class="chart-title">
+            <h3>🍳 Индекс рынка петов (база = 100)</h3>
+            <span id="marketSpan" class="muted-txt" style="font-size:12px;font-weight:700"></span>
+          </div>
+          <div class="chart-box">
+            <canvas id="marketCanvas" height="240"></canvas>
+            <div class="tooltip" id="marketTip"></div>
+          </div>
+        </div>
+        <div class="panel" style="margin-bottom:0">
+          <div class="chart-title"><h3>🥚 Фазы и спрос</h3></div>
+          <div id="sentimentBars"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="chart-title">
+          <h3>Разбор питомца (возраст, статус и затухающий коридор)</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+            <input type="text" id="forecastPetInput" list="petsDatalist" placeholder="Выбери питомца…" style="width:230px">
+            <datalist id="petsDatalist"></datalist>
+            <button class="egg-btn" id="openForecastModalBtn">Полная карточка</button>
+          </div>
+        </div>
+        <div class="chart-box">
+          <canvas id="forecastCanvas" height="280"></canvas>
+          <div class="tooltip" id="forecastTip"></div>
+        </div>
+        <div class="explain-box" id="phaseExplain"></div>
+        <div class="meta-line" id="forecastMeta"></div>
+      </div>
+
+      <div class="insights-grid">
+        <div class="panel insight-card" style="margin-bottom:0">
+          <h3>💎 Надёжные / старые</h3>
+          <div class="insight-desc">Вышедшие (off-sale), возраст, High/Medium demand и ровная кривая</div>
+          <div class="insight-list" id="listInvest"></div>
+        </div>
+        <div class="panel insight-card" style="margin-bottom:0">
+          <h3>🎯 Похоже на дно (тормозят)</h3>
+          <div class="insight-desc">Падение замедляется или держится у минимума окна при живом спросе</div>
+          <div class="insight-list" id="listFloor"></div>
+        </div>
+        <div class="panel insight-card" style="margin-bottom:0">
+          <h3>🚀 Устойчивый рост</h3>
+          <div class="insight-desc">Реальный рост цены за окно и хороший спрос</div>
+          <div class="insight-list" id="listGrow"></div>
+        </div>
+        <div class="panel insight-card" style="margin-bottom:0">
+          <h3>🔻 Риск снижения / перегрев</h3>
+          <div class="insight-desc">В продаже, Low demand, падение или резкий свежий скачок</div>
+          <div class="insight-list" id="listRisk"></div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        🍳 Пока история короткая, сезонный блок показывает календарь событий, а не доказанный % роста к лету/Хэллоуину. С каждым месяцем в <code>history/</code> яичница становится точнее!
+      </div>
+    </section>
+  </div>
+
+  <!-- МОДАЛЬНАЯ ТАРЕЛКА -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-head-left">
+          <img id="modalImg" class="modal-img hidden" referrerpolicy="no-referrer" alt="">
+          <div>
+            <h2 id="modalTitle">Питомец</h2>
+            <div class="chip-row" id="modalChips"></div>
+          </div>
+        </div>
+        <button class="egg-btn" id="closeModal">Закрыть</button>
+      </div>
+      <div class="modal-body">
+        <div class="pills" id="modalPills"></div>
+        <div class="chart-box" style="margin-bottom:10px">
+          <canvas id="modalCanvas" height="260"></canvas>
+          <div class="tooltip" id="modalTip"></div>
+        </div>
+        <div class="explain-box" id="modalExplain" style="margin-bottom:12px"></div>
+        <div class="val-grid all" id="modalAllVals" style="margin-bottom:12px"></div>
+        <div style="overflow-x:auto;border:2px solid var(--border);border-radius:16px;background:#fff">
+          <table>
+            <thead><tr><th>Дата изменения</th><th>Значение</th><th>Шаг</th><th>От дна</th></tr></thead>
+            <tbody id="modalHistoryBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const REPO_OWNER = '5opka-boss';
+    const REPO_NAME = 'adopt-me-values';
+    const BRANCH = 'main';
+    const RAW_BASE = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/refs/heads/${BRANCH}`;
+
+    const VARIANT_KEYS = ['fr', 'f', 'r', 'nopot', 'nfr', 'nf', 'nr', 'nnopot', 'mfr', 'mf', 'mr', 'mnopot'];
+    const VARIANT_LABELS = ['FR', 'F', 'R', 'No-Pot', 'NFR', 'NF', 'NR', 'N No-Pot', 'MFR', 'MF', 'MR', 'M No-Pot'];
+    const GROUPS = { regular: [0, 1, 2, 3], neon: [4, 5, 6, 7], mega: [8, 9, 10, 11], all: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] };
+    const DEM_UNPACK = { V: 'Very High', H: 'High', M: 'Medium', L: 'Low', W: 'Very Low', '-': null };
+    const CARDS_PER_PAGE = 48;
+    const NOW = new Date();
+    const NOW_YEAR = NOW.getFullYear();
+
+    const SEASONS = [
+      { key: 'winter', name: 'Зима', icon: '❄', month: 12 },
+      { key: 'lunar', name: 'Lunar NY', icon: '🧧', month: 2 },
+      { key: 'spring', name: 'Весна', icon: '🌸', month: 4 },
+      { key: 'summer', name: 'Лето', icon: '☀', month: 6 },
+      { key: 'autumn', name: 'Осень', icon: '🎃', month: 10 },
+    ];
+
+    const state = {
+      meta: {},
+      wiki: {},
+      latest: {},
+      itemHist: new Map(),
+      timelineTs: [],
+      minTs: 0,
+      maxTs: 0,
+      monthsLoaded: [],
+      activeTab: 'cards',
+      kind: 'pets',
+      group: 'regular',
+      search: '',
+      demandFilter: 'all',
+      rarityFilter: 'all',
+      statusFilter: 'all',
+      seasonFilter: 'all',
+      sort: 'val_desc',
+      page: 1,
+      anVariant: 0,
+      anWindowDays: 0,
+      anMinPrice: 1,
+      anStatus: 'all',
+      anSeason: 'all',
+      forecastPet: '',
+      modalPet: null,
+      modalVariant: 0,
+      analysis: null
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[c]));
+
+    const fmtNum = (n) => {
+      if (typeof n !== 'number' || !Number.isFinite(n)) return '—';
+      return n.toLocaleString('ru-RU', { maximumFractionDigits: Math.abs(n) >= 1000 ? 1 : 2 });
+    };
+    const fmtPct = (p) => Number.isFinite(p) ? `${p > 0 ? '+' : ''}${p.toFixed(1)}%` : '—';
+    const fmtDate = (ms, raw) => Number.isFinite(ms)
+      ? new Date(ms).toLocaleString('ru-RU', { year: '2-digit', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })
+      : (raw || '—');
+    const fmtShort = (ms) => Number.isFinite(ms)
+      ? new Date(ms).toLocaleDateString('ru-RU', { day: '2-digit', month: '2-digit' }) : '';
+
+    function fmtAgo(iso) {
+      if (!iso) return '—';
+      const ms = Date.parse(iso);
+      if (!Number.isFinite(ms)) return '—';
+      const hrs = Math.max(0, (Date.now() - ms) / 3600000);
+      if (hrs < 24) return hrs < 1 ? 'только что' : `${Math.round(hrs)}ч назад`;
+      const d = Math.floor(hrs / 24);
+      return d === 1 ? 'вчера' : (d < 14 ? `${d}д назад` : fmtShort(ms));
+    }
+
+    function setPill(text, cls = '') {
+      const el = $('statusPill');
+      el.textContent = text;
+      el.className = 'status-pill' + (cls ? ' ' + cls : '');
+    }
+
+    const isPet = (name) => typeof state.meta[name]?.category === 'number';
+
+    function demandScore(val) {
+      if (!val) return 0;
+      const low = String(val).toLowerCase();
+      if (low.includes('high')) return 3;
+      if (low.includes('med') || low.includes('mid')) return 2;
+      if (low.includes('low')) return 1;
+      return 0;
+    }
+
+    function getDemand(name, vIdx) {
+      const m = state.meta[name]?.demand?.[VARIANT_KEYS[vIdx]];
+      if (m) return { label: m, score: demandScore(m) };
+      const d = state.latest[name]?.d;
+      if (typeof d === 'string' && d.length >= 12) {
+        const label = DEM_UNPACK[d[vIdx]] || '—';
+        return { label, score: demandScore(label) };
+      }
+      if (d && typeof d === 'object' && d[VARIANT_KEYS[vIdx]]) {
+        const label = d[VARIANT_KEYS[vIdx]];
+        return { label, score: demandScore(label) };
+      }
+      return { label: '—', score: 0 };
+    }
+
+    function demandCls(score) {
+      return score >= 3 ? 'b-up' : (score === 2 ? 'b-warn' : (score === 1 ? 'b-down' : 'b-flat'));
+    }
+
+    function rarityCls(r) {
+      if (!r) return 'b-flat';
+      const k = r.toLowerCase().replace(/\s+/g, '-');
+      if (k.includes('legendary')) return 'r-legendary';
+      if (k.includes('ultra')) return 'r-ultra-rare';
+      if (k.includes('rare')) return 'r-rare';
+      if (k.includes('uncommon')) return 'r-uncommon';
+      if (k.includes('common')) return 'r-common';
+      return 'b-flat';
+    }
+
+    function monthsUntil(targetMonth) {
+      const curM = NOW.getMonth() + 1;
+      return curM === targetMonth ? 0 : (targetMonth - curM + 12) % 12;
+    }
+
+    function parseOrigin(name) {
+      const w = state.wiki[name] || {};
+      const origin = state.meta[name]?.origin || w.source || (w.release ? `вышел ${w.release}` : '');
+      const low = `${origin} ${w.source || ''}`.toLowerCase();
+      const ym = origin.match(/\(?(20\d{2})\)?/);
+      const year = w.releaseYear || (ym ? Number(ym[1]) : null);
+      const age = year ? Math.max(0, NOW_YEAR - year) : null;
+
+      let seasonKey = null;
+      if (/winter|christmas|advent|frost|snow|ice|yule/.test(low)) seasonKey = 'winter';
+      else if (/lunar|chinese/.test(low)) seasonKey = 'lunar';
+      else if (/spring|easter|cherry|blossom|flower/.test(low)) seasonKey = 'spring';
+      else if (/summer|beach|sunshine|state fair|pool/.test(low)) seasonKey = 'summer';
+      else if (/halloween|autumn|fall|spooky|pumpk/.test(low)) seasonKey = 'autumn';
+
+      const ongoing = /lure|sanctuary|basic egg|crystal egg|campfire|permanent|farm zone/.test(low);
+      const seasonObj = seasonKey ? SEASONS.find((s) => s.key === seasonKey) : null;
+      const inMonths = seasonObj ? monthsUntil(seasonObj.month) : null;
+
+      return { origin, year, age, seasonKey, seasonObj, inMonths, ongoing };
+    }
+
+    function ageLabel(yrs) {
+      if (yrs === null) return '';
+      if (yrs === 0) return 'новый (2026)';
+      if (yrs === 1) return '1 год';
+      if (yrs >= 2 && yrs <= 4) return `${yrs} года`;
+      return `${yrs} лет`;
+    }
+
+    function getPetProfile(name) {
+      const w = state.wiki[name] || {};
+      const m = state.meta[name] || {};
+      const orig = parseOrigin(name);
+      return {
+        image: w.image || null,
+        rarity: w.rarity || null,
+        price: w.price || null,
+        isRobux: !!w.isRobux,
+        costRobux: w.costRobux || null,
+        offSale: w.offSale === true ? true : (w.offSale === false ? false : (orig.age >= 1 ? true : null)),
+        origin: orig.origin || '',
+        year: orig.year,
+        age: orig.age,
+        release: w.release || null,
+        seasonObj: orig.seasonObj,
+        inMonths: orig.inMonths,
+        ongoing: orig.ongoing,
+        updatedIso: m.lastUpdatedAt || ''
+      };
+    }
+
+    function parseMetaJs(text) {
+      const s = text.indexOf('{'), e = text.lastIndexOf('}');
+      if (s === -1 || e <= s) return {};
+      const body = text.slice(s, e + 1);
+      try { return JSON.parse(body); } catch {
+        return JSON.parse(body.replace(/^\s*\/\/.*$/gm, '').replace(/,\s*([}\]])/g, '$1'));
+      }
+    }
+
+    async function discoverHistoryFiles() {
+      try {
+        const res = await fetch(`https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/history?ref=${BRANCH}`);
+        if (res.ok) {
+          const list = await res.json();
+          const files = list
+            .filter((f) => f.name && /^\d{4}-\d{2}\.jsonl$/.test(f.name))
+            .sort((a, b) => a.name.localeCompare(b.name));
+          if (files.length) return files.map((f) => ({ name: f.name, url: f.download_url || `${RAW_BASE}/history/${f.name}` }));
+        }
+      } catch {}
+      const out = [];
+      for (let i = 3; i >= 0; i--) {
+        const d = new Date(NOW.getFullYear(), NOW.getMonth() - i, 1);
+        const name = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}.jsonl`;
+        out.push({ name, url: `${RAW_BASE}/history/${name}` });
+      }
+      return out;
+    }
+
+    async function loadAllData() {
+      setPill('🥚 Жарим…');
+      $('reloadBtn').disabled = true;
+      try {
+        const [metaRes, wikiRes, histFiles] = await Promise.all([
+          fetch(`${RAW_BASE}/meta.js`, { cache: 'no-store' }).then((r) => r.ok ? r.text() : '').catch(() => ''),
+          fetch(`${RAW_BASE}/wiki_meta.json`, { cache: 'no-store' }).then((r) => r.ok ? r.json() : {}).catch(() => ({})),
+          discoverHistoryFiles()
+        ]);
+
+        state.meta = metaRes ? parseMetaJs(metaRes) : {};
+        state.wiki = wikiRes || {};
+
+        const loadedTexts = await Promise.all(
+          histFiles.map((f) => fetch(f.url, { cache: 'no-store' }).then(async (r) => r.ok ? { name: f.name, text: await r.text() } : null).catch(() => null))
+        );
+        const valid = loadedTexts.filter(Boolean);
+        if (!valid.length) throw new Error('Не найдены файлы в history/');
+
+        state.latest = {};
+        state.itemHist = new Map();
+        const tsSet = new Set();
+        const months = [];
+
+        const pushChange = (name, tsMs, tsRaw, entry) => {
+          state.latest[name] = entry;
+          if (!state.itemHist.has(name)) state.itemHist.set(name, []);
+          const arr = state.itemHist.get(name);
+          const prev = arr[arr.length - 1];
+          if (prev && prev.tsMs === tsMs) { prev.v = entry.v; prev.d = entry.d; }
+          else arr.push({ tsMs, tsRaw, v: entry.v, d: entry.d });
+        };
+
+        for (const file of valid) {
+          months.push(file.name.replace('.jsonl', ''));
+          for (const line of file.text.split(/\r?\n/)) {
+            const t = line.trim();
+            if (!t) continue;
+            let rec;
+            try { rec = JSON.parse(t); } catch { continue; }
+            const tsMs = Date.parse(rec.ts);
+            if (!Number.isFinite(tsMs)) continue;
+            tsSet.add(tsMs);
+
+            if (rec.type === 'full' && rec.items) {
+              for (const [name, entry] of Object.entries(rec.items)) {
+                const prev = state.latest[name];
+                if (!prev || JSON.stringify(prev.v) !== JSON.stringify(entry.v) || prev.d !== entry.d) {
+                  pushChange(name, tsMs, rec.ts, entry);
+                }
+              }
+            } else if (rec.type === 'delta' && rec.changes) {
+              for (const [name, entry] of Object.entries(rec.changes)) pushChange(name, tsMs, rec.ts, entry);
+            } else if (rec.items) {
+              for (const [name, entry] of Object.entries(rec.items)) {
+                const prev = state.latest[name];
+                if (!prev || JSON.stringify(prev.v) !== JSON.stringify(entry.v)) pushChange(name, tsMs, rec.ts, entry);
+              }
+            }
+          }
+        }
+
+        state.timelineTs = [...tsSet].sort((a, b) => a - b);
+        state.minTs = state.timelineTs[0] || 0;
+        state.maxTs = state.timelineTs[state.timelineTs.length - 1] || 0;
+        state.monthsLoaded = months;
+
+        const petNames = Object.keys(state.latest).filter(isPet).sort();
+        $('petsDatalist').innerHTML = petNames.map((n) => `<option value="${esc(n)}"></option>`).join('');
+        if (!state.forecastPet || !state.latest[state.forecastPet]) {
+          state.forecastPet = petNames.includes('Bat Dragon') ? 'Bat Dragon' : (petNames[0] || '');
+        }
+        $('forecastPetInput').value = state.forecastPet;
+
+        const imgCount = Object.values(state.wiki).filter((x) => x?.image).length;
+        $('subInfo').textContent = `Месяцы: ${months.join(', ')} · Точек: ${state.timelineTs.length} · Петов: ${petNames.length} · Картинок: ${imgCount}`;
+        setPill(`🍳 Свежее ${fmtShort(state.maxTs)}`, 'ok');
+
+        renderCards();
+        computeAnalytics();
+        if (state.activeTab === 'analytics') renderAnalytics();
+      } catch (err) {
+        setPill(`Ой: ${err.message}`, 'error');
+      } finally {
+        $('reloadBtn').disabled = false;
+      }
+    }
+
+    function getSeries(name, vIdx, windowStartMs = 0) {
+      const hist = state.itemHist.get(name) || [];
+      const out = [];
+      let carried = null;
+
+      for (const h of hist) {
+        const val = h.v?.[vIdx];
+        if (typeof val !== 'number' || val <= 0) continue;
+        if (windowStartMs && h.tsMs < windowStartMs) {
+          carried = { tsMs: windowStartMs, tsRaw: new Date(windowStartMs).toISOString(), val };
+          continue;
+        }
+        if (carried) { out.push(carried); carried = null; }
+        out.push({ tsMs: h.tsMs, tsRaw: h.tsRaw, val });
+      }
+      if (carried) out.push(carried);
+      if (out.length && state.maxTs > out[out.length - 1].tsMs) {
+        out.push({ tsMs: state.maxTs, tsRaw: new Date(state.maxTs).toISOString(), val: out[out.length - 1].val });
+      }
+      return out;
+    }
+
+    function analyzePet(name, vIdx, windowStartMs = 0) {
+      const pts = getSeries(name, vIdx, windowStartMs);
+      const prof = getPetProfile(name);
+      const dem = getDemand(name, vIdx);
+      const hist = (state.itemHist.get(name) || []).filter((h) => !windowStartMs || h.tsMs >= windowStartMs);
+      const changeCount = Math.max(0, hist.length - (windowStartMs ? 0 : 1));
+
+      const last = pts[pts.length - 1]?.val ?? 0;
+      const first = pts[0]?.val ?? last;
+      const vals = pts.map((p) => p.val);
+      const minV = vals.length ? Math.min(...vals) : last;
+      const maxV = vals.length ? Math.max(...vals) : last;
+      const totalPct = first > 0 ? ((last - first) / first) * 100 : 0;
+      const distMin = minV > 0 ? ((last - minV) / minV) * 100 : 0;
+      const distMax = maxV > 0 ? ((last - maxV) / maxV) * 100 : 0;
+
+      const rawSteps = [];
+      for (let i = 1; i < pts.length; i++) {
+        if (pts[i].val !== pts[i - 1].val && pts[i - 1].val > 0) {
+          rawSteps.push(((pts[i].val - pts[i - 1].val) / pts[i - 1].val) * 100);
+        }
+      }
+      const lastStep = rawSteps.length ? rawSteps[rawSteps.length - 1] : 0;
+      const maxJump = rawSteps.length ? Math.max(...rawSteps.map(Math.abs)) : 0;
+      const split = Math.max(1, Math.floor(rawSteps.length / 2));
+      const earlyAvg = rawSteps.length ? rawSteps.slice(0, split).reduce((a, b) => a + b, 0) / split : 0;
+      const lateAvg = rawSteps.length >= 2 ? rawSteps.slice(split).reduce((a, b) => a + b, 0) / (rawSteps.length - split) : earlyAvg;
+      const meanAbs = rawSteps.length ? rawSteps.reduce((a, b) => a + Math.abs(b), 0) / rawSteps.length : 0;
+
+      const decelDrop = rawSteps.length >= 2 && earlyAvg < -0.5 && lateAvg > earlyAvg * 0.65 && lateAvg >= -2;
+      let wSum = 0, wPct = 0;
+      rawSteps.forEach((s, i) => { const w = Math.exp(i * 0.35); wSum += w; wPct += w * s; });
+      const wStep = wSum ? wPct / wSum : 0;
+      let projPct = Math.max(-18, Math.min(20, wStep * (decelDrop ? 0.6 : 1.15)));
+      if (prof.age >= 3 && prof.offSale && projPct < -4) projPct *= 0.6;
+      const spreadPct = Math.max(2, Math.min(16, meanAbs * 1.1 + 1.8));
+      const band = pts.length >= 2 ? {
+        mid: Math.max(0, last * (1 + projPct / 100)),
+        low: Math.max(0, last * (1 + (projPct - spreadPct) / 100)),
+        high: Math.max(0, last * (1 + (projPct + spreadPct) / 100)),
+        label: 'коридор'
+      } : null;
+
+      const ageCtx = prof.age !== null ? `${ageLabel(prof.age)}` : 'возраст неизвестен';
+      const saleCtx = prof.offSale === true ? 'вышел (off-sale)' : (prof.offSale === false ? 'в продаже' : '');
+      const priceCtx = prof.costRobux ? `стоил ${prof.costRobux.toLocaleString('ru-RU')} R$` : (prof.price ? `получение: ${prof.price}` : '');
+      const seasonCtx = prof.seasonObj ? `${prof.seasonObj.icon} ${prof.seasonObj.name} (${prof.inMonths === 0 ? 'идёт сейчас' : `через ~${prof.inMonths} мес.`})` : '';
+
+      let phaseKey = 'flat';
+      let phase = { text: '≈ Стабилен', cls: 'b-flat' };
+      let explanation = 'Цена почти не менялась за выбранное окно.';
+
+      if (maxJump >= 22 || Math.abs(lastStep) >= 18) {
+        phaseKey = 'volatile';
+        phase = { text: '⚡ Волатилен', cls: 'b-warn' };
+        explanation = `Был резкий скачок (${fmtPct(maxJump)}). После вертикальных движений часто бывает откат.`;
+      } else if (decelDrop || (totalPct < -2 && distMin <= 4.5 && dem.score >= 2)) {
+        phaseKey = 'floor';
+        phase = { text: '🎯 Ищет дно', cls: 'b-floor' };
+        explanation = `Падение тормозит (${earlyAvg.toFixed(1)}% → ${lateAvg.toFixed(1)}%/изм.), цена рядом с минимумом окна (+${distMin.toFixed(1)}% от дна).`;
+      } else if (totalPct >= 1.5 && lateAvg >= 0) {
+        phaseKey = 'grow';
+        phase = { text: '↑ Растёт', cls: 'b-up' };
+        explanation = `Уверенный плюс за окно (${fmtPct(totalPct)}, изменений: ${rawSteps.length}).`;
+      } else if (totalPct <= -1.5 && lateAvg < 0) {
+        phaseKey = 'drop';
+        phase = { text: '↓ Под давлением', cls: 'b-down' };
+        explanation = `Идёт снижение (${fmtPct(totalPct)} за окно). ${prof.age >= 3 && prof.offSale ? 'Но пет старый и вне продажи — обычно это локальная коррекция, а не обвал.' : (prof.offSale === false ? 'Пет ещё доступен в игре, давление может держаться до ухода.' : '')}`;
+      } else if (prof.age >= 3 && prof.offSale) {
+        phase = { text: '🏛 Старый редкий', cls: 'b-old' };
+        explanation = 'Старый редкий пет вне продажи — держит цену ровно.';
+      }
+
+      const contextParts = [ageCtx, saleCtx, priceCtx, seasonCtx].filter(Boolean);
+      if (contextParts.length) explanation += ` Контекст: ${contextParts.join(' · ')}.`;
+
+      const demB = dem.score === 3 ? 1.5 : (dem.score === 2 ? 1.0 : 0.45);
+      const oldB = prof.age >= 4 ? 1.45 : (prof.age >= 2 ? 1.2 : 0.85);
+      const saleB = prof.offSale === true ? 1.25 : (prof.offSale === false ? 0.6 : 1.0);
+      const ongoingB = prof.ongoing ? 0.55 : 1.0;
+
+      const investScore = (dem.score >= 2 && totalPct >= -2 && !prof.ongoing && maxJump < 25)
+        ? (Math.max(1, totalPct + 5) * demB * oldB * saleB * ongoingB) : 0;
+      const floorScore = (phaseKey === 'floor' || (totalPct < -1.5 && distMin <= 5 && dem.score >= 2))
+        ? (Math.max(1, -totalPct) * demB * saleB * (1 / (1 + distMin / 4))) : 0;
+      const growScore = (totalPct > 1 && lateAvg >= 0) ? (totalPct * demB * (0.7 + Math.min(rawSteps.length, 6) * 0.1)) : 0;
+      const riskScore = (
+        (totalPct < -1.5 ? Math.abs(totalPct) * (dem.score <= 1 ? 1.5 : 0.9) : 0) +
+        (maxJump >= 20 ? maxJump * 0.7 : 0) +
+        (prof.offSale === false ? 5 : 0) +
+        (prof.ongoing ? 4 : 0)
+      ) * (prof.age >= 4 && prof.offSale ? 0.6 : 1);
+
+      return {
+        pts, prof, dem, last, first, minV, maxV, totalPct, distMin, distMax,
+        rawSteps, lastStep, maxJump, meanAbs, earlyAvg, lateAvg, changeCount,
+        band, phaseKey, phase, explanation,
+        investScore, floorScore, growScore, riskScore
+      };
+    }
+
+    function sparkSvg(vals, pct) {
+      if (!vals || vals.length < 2) return `<svg viewBox="0 0 100 26"><line x1="0" y1="13" x2="100" y2="13" stroke="#c9b27e" stroke-width="2" stroke-dasharray="3 3"/></svg>`;
+      const min = Math.min(...vals), max = Math.max(...vals), range = max - min || 1;
+      const pts = vals.map((v, i) => `${((i / (vals.length - 1)) * 96 + 2).toFixed(1)},${(22 - ((v - min) / range) * 18).toFixed(1)}`).join(' ');
+      const col = pct > 0.3 ? '#15803d' : (pct < -0.3 ? '#dc2626' : '#b45309');
+      return `<svg viewBox="0 0 100 26" preserveAspectRatio="none"><polyline fill="none" stroke="${col}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" points="${pts}"/></svg>`;
+    }
+
+    function imgTag(src, cls, alt) {
+      if (!src) return cls === 'pet-img' ? `<div class="pet-img-ph">🥚</div>` : '';
+      return `<img src="${esc(src)}" class="${cls}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">`;
+    }
+
+    // --- ВКЛАДКА 1: КАРТОЧКИ ---
+    function renderCards() {
+      const names = Object.keys(state.latest);
+      if (!names.length) { $('cardsGrid').innerHTML = ''; return; }
+
+      const itemsMode = state.kind === 'items';
+      const cols = itemsMode ? [3] : GROUPS[state.group];
+      const leadIdx = cols[0];
+      const q = state.search.trim().toLowerCase();
+
+      const rows = [];
+      for (const name of names) {
+        const pet = isPet(name);
+        if (itemsMode ? pet : !pet) continue;
+
+        const prof = getPetProfile(name);
+        if (q) {
+          const hay = `${name} ${prof.origin} ${prof.release || ''} ${prof.rarity || ''} ${prof.price || ''} ${prof.seasonObj?.name || ''}`.toLowerCase();
+          if (!hay.includes(q)) continue;
+        }
+        const dem = getDemand(name, leadIdx);
+        if (state.demandFilter !== 'all' && dem.score !== Number(state.demandFilter)) continue;
+        if (state.rarityFilter !== 'all' && (prof.rarity || '') !== state.rarityFilter) continue;
+        if (state.seasonFilter !== 'all' && prof.seasonObj?.key !== state.seasonFilter) continue;
+
+        if (state.statusFilter === 'offsale' && prof.offSale !== true) continue;
+        if (state.statusFilter === 'onsale' && prof.offSale !== false) continue;
+        if (state.statusFilter === 'robux' && !prof.isRobux) continue;
+        if (state.statusFilter === 'old' && !(prof.age >= 3)) continue;
+
+        const entry = state.latest[name];
+        const v = entry?.v || [];
+        const leadVal = typeof v[leadIdx] === 'number' ? v[leadIdx] : 0;
+        const pts = getSeries(name, leadIdx);
+        const firstVal = pts[0]?.val ?? leadVal;
+        const totalPct = firstVal > 0 ? ((leadVal - firstVal) / firstVal) * 100 : 0;
+        const updMs = prof.updatedIso ? Date.parse(prof.updatedIso) : 0;
+
+        rows.push({ name, v, leadVal, pts, totalPct, dem, prof, updMs });
+      }
+
+      rows.sort((a, b) => {
+        switch (state.sort) {
+          case 'val_asc': return a.leadVal - b.leadVal;
+          case 'change_desc': return b.totalPct - a.totalPct;
+          case 'change_asc': return a.totalPct - b.totalPct;
+          case 'age_desc': return (b.prof.age ?? -1) - (a.prof.age ?? -1) || b.leadVal - a.leadVal;
+          case 'updated_desc': return b.updMs - a.updMs;
+          case 'demand_desc': return b.dem.score - a.dem.score || b.leadVal - a.leadVal;
+          case 'name_asc': return a.name.localeCompare(b.name);
+          default: return b.leadVal - a.leadVal;
+        }
+      });
+
+      const totalPages = Math.max(1, Math.ceil(rows.length / CARDS_PER_PAGE));
+      if (state.page > totalPages) state.page = totalPages;
+      const start = (state.page - 1) * CARDS_PER_PAGE;
+      const slice = rows.slice(start, start + CARDS_PER_PAGE);
+
+      $('cardsMeta').textContent = `🥚 Найдено: ${rows.length} · ${itemsMode ? 'Предметы (значение nopot)' : `Петы · группа: ${state.group}`}`;
+
+      $('cardsGrid').innerHTML = slice.map((r) => {
+        const p = r.prof;
+        const chips = [];
+        if (p.rarity) chips.push(`<span class="badge ${rarityCls(p.rarity)}">${esc(p.rarity)}</span>`);
+        if (p.costRobux) chips.push(`<span class="badge b-robux">${p.costRobux.toLocaleString('ru-RU')} R$</span>`);
+        if (p.offSale === true) chips.push(`<span class="badge b-old">Вышел</span>`);
+        else if (p.offSale === false) chips.push(`<span class="badge b-warn">В продаже</span>`);
+        if (p.seasonObj) chips.push(`<span class="badge b-flat">${p.seasonObj.icon} ${p.seasonObj.name}</span>`);
+
+        const pctCls = r.totalPct > 0.3 ? 'up-txt' : (r.totalPct < -0.3 ? 'down-txt' : 'muted-txt');
+        const valCells = cols.map((idx) => {
+          const d = itemsMode ? r.dem : getDemand(r.name, idx);
+          return `<div class="val-cell">
+            <div class="val-lbl"><span>${itemsMode ? 'Цена' : VARIANT_LABELS[idx]}</span><span>${d.label !== '—' ? d.label[0] : ''}</span></div>
+            <div class="val-num">${fmtNum(r.v[idx])}</div>
+          </div>`;
+        }).join('');
+
+        return `<article class="pet-card" data-pet="${esc(r.name)}">
+          <div class="card-top">
+            ${imgTag(p.image, 'pet-img', r.name)}
+            <div class="card-top-info">
+              <div class="pet-title">${esc(r.name)}</div>
+              <div class="origin-txt">${esc(p.origin || (itemsMode ? String(state.meta[r.name]?.category || '') : 'без origin'))}${p.age !== null ? ` · ${ageLabel(p.age)}` : ''}</div>
+              <div class="chip-row">${chips.join('')}</div>
+            </div>
+          </div>
+          <div class="spark-wrap">
+            ${sparkSvg(r.pts.map((x) => x.val), r.totalPct)}
+            <span class="spark-pct ${pctCls}">${fmtPct(r.totalPct)}</span>
+          </div>
+          <div class="val-grid ${itemsMode ? 'single' : (state.group === 'all' ? 'all' : '')}">${valCells}</div>
+          <div class="card-foot">
+            <span class="badge ${demandCls(r.dem.score)}">${esc(r.dem.label)}</span>
+            <span>обн. ${esc(fmtAgo(p.updatedIso))}</span>
+          </div>
+        </article>`;
+      }).join('') || `<div class="panel empty-msg" style="grid-column:1/-1">🍳 Пусто — ничего не нашлось на сковородке</div>`;
+
+      $('pageInfo').textContent = `Показано ${slice.length ? start + 1 : 0}–${start + slice.length} из ${rows.length} (стр. ${state.page} из ${totalPages})`;
+      $('prevPage').disabled = state.page <= 1;
+      $('nextPage').disabled = state.page >= totalPages;
+    }
+
+    // --- ГРАФИКИ CANVAS (тёплая светлая тема) ---
+    const coordStore = new Map();
+    const tipBound = new Set();
+
+    function drawChart(canvasId, tipId, pts, opts = {}) {
+      const canvas = $(canvasId);
+      if (!canvas) return;
+      const cssW = canvas.clientWidth;
+      if (!cssW) return;
+      const cssH = Number(canvas.getAttribute('height')) || 250;
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = cssW * dpr;
+      canvas.height = cssH * dpr;
+      const ctx = canvas.getContext('2d');
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, cssW, cssH);
+
+      if (!pts.length) {
+        ctx.fillStyle = '#7a5a36'; ctx.font = 'bold 13px system-ui, sans-serif'; ctx.textAlign = 'center';
+        ctx.fillText('🥚 Нет данных', cssW / 2, cssH / 2);
+        coordStore.set(canvasId, []);
+        return;
+      }
+
+      const pad = { top: 20, right: 24, bottom: 32, left: 66 };
+      const plotW = cssW - pad.left - pad.right;
+      const plotH = cssH - pad.top - pad.bottom;
+
+      const band = opts.band || null;
+      const vals = pts.map((p) => p.val);
+      if (band) vals.push(band.mid, band.low, band.high);
+      let minV = Math.min(...vals), maxV = Math.max(...vals);
+      if (minV === maxV) { const m = minV === 0 ? 1 : Math.abs(minV) * 0.08; minV -= m; maxV += m; }
+      else { const m = (maxV - minV) * 0.12; minV -= m; maxV += m; }
+
+      ctx.strokeStyle = '#efe2c2'; ctx.lineWidth = 1.2;
+      ctx.fillStyle = '#7a5a36'; ctx.font = 'bold 11px system-ui, sans-serif';
+      ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+      for (let i = 0; i <= 4; i++) {
+        const y = pad.top + (plotH * i) / 4;
+        ctx.beginPath(); ctx.moveTo(pad.left, y); ctx.lineTo(cssW - pad.right, y); ctx.stroke();
+        ctx.fillText(fmtNum(maxV - ((maxV - minV) * i) / 4), pad.left - 8, y);
+      }
+
+      const total = pts.length + (band ? 1 : 0);
+      const xAt = (i) => total <= 1 ? pad.left + plotW / 2 : pad.left + (plotW * i) / (total - 1);
+      const yAt = (v) => pad.top + ((maxV - v) / (maxV - minV)) * plotH;
+
+      if (opts.levels && pts.length >= 2) {
+        const drawLvl = (val, col, lbl) => {
+          const y = yAt(val);
+          ctx.save(); ctx.strokeStyle = col; ctx.lineWidth = 1.4; ctx.setLineDash([4, 4]);
+          ctx.beginPath(); ctx.moveTo(pad.left, y); ctx.lineTo(xAt(pts.length - 1), y); ctx.stroke();
+          ctx.restore();
+          ctx.fillStyle = col; ctx.font = 'bold 10px system-ui, sans-serif'; ctx.textAlign = 'left';
+          ctx.fillText(`${lbl} ${fmtNum(val)}`, pad.left + 6, y - 7);
+        };
+        drawLvl(opts.levels.maxV, '#dc2626', 'пик');
+        drawLvl(opts.levels.minV, '#0369a1', 'дно');
+      }
+
+      const col = opts.color || '#d97706';
+      if (pts.length > 1) {
+        const g = ctx.createLinearGradient(0, pad.top, 0, pad.top + plotH);
+        g.addColorStop(0, opts.fillColor || 'rgba(245, 158, 11, 0.28)');
+        g.addColorStop(1, 'rgba(245, 158, 11, 0.02)');
+        ctx.beginPath();
+        pts.forEach((p, i) => i === 0 ? ctx.moveTo(xAt(i), yAt(p.val)) : ctx.lineTo(xAt(i), yAt(p.val)));
+        ctx.lineTo(xAt(pts.length - 1), pad.top + plotH);
+        ctx.lineTo(xAt(0), pad.top + plotH);
+        ctx.closePath(); ctx.fillStyle = g; ctx.fill();
+      }
+
+      const coords = [];
+      if (band && pts.length >= 2) {
+        const li = pts.length - 1;
+        const lx = xAt(li), ly = yAt(pts[li].val), fx = xAt(li + 1);
+        const fCol = band.mid >= pts[li].val ? '#15803d' : '#b45309';
+        ctx.fillStyle = band.mid >= pts[li].val ? 'rgba(22, 163, 74, 0.16)' : 'rgba(245, 158, 11, 0.20)';
+        ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(fx, yAt(band.high)); ctx.lineTo(fx, yAt(band.low)); ctx.closePath(); ctx.fill();
+        ctx.save(); ctx.strokeStyle = fCol; ctx.lineWidth = 2.2; ctx.setLineDash([5, 4]);
+        ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(fx, yAt(band.mid)); ctx.stroke(); ctx.restore();
+        ctx.fillStyle = fCol; ctx.beginPath(); ctx.arc(fx, yAt(band.mid), 5, 0, Math.PI * 2); ctx.fill();
+        coords.push({ x: fx, y: yAt(band.mid), val: band.mid, label: `Коридор: ${fmtNum(band.low)}–${fmtNum(band.high)}`, isBand: true });
+      }
+
+      ctx.strokeStyle = col; ctx.lineWidth = 2.8; ctx.beginPath();
+      pts.forEach((p, i) => {
+        const x = xAt(i), y = yAt(p.val);
+        coords.unshift({ x, y, val: p.val, label: fmtDate(p.tsMs, p.tsRaw), isBand: false });
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      });
+      if (pts.length > 1) ctx.stroke();
+
+      // Точки-желточки!
+      const r = pts.length > 35 ? 2.5 : 4.2;
+      pts.forEach((p, i) => {
+        const x = xAt(i), y = yAt(p.val);
+        ctx.fillStyle = '#fde047';
+        ctx.strokeStyle = col;
+        ctx.lineWidth = 1.6;
+        ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      });
+
+      ctx.fillStyle = '#7a5a36'; ctx.font = 'bold 11px system-ui, sans-serif'; ctx.textBaseline = 'top';
+      ctx.textAlign = 'left'; ctx.fillText(fmtShort(pts[0].tsMs), pad.left, cssH - pad.bottom + 10);
+      if (total > 1) {
+        ctx.textAlign = 'right';
+        ctx.fillText(band ? 'Затух. коридор' : fmtShort(pts[pts.length - 1].tsMs), cssW - pad.right, cssH - pad.bottom + 10);
+      }
+
+      coordStore.set(canvasId, coords);
+      if (!tipBound.has(canvasId)) {
+        tipBound.add(canvasId);
+        const tip = $(tipId);
+        canvas.addEventListener('mousemove', (e) => {
+          const cs = coordStore.get(canvasId) || [];
+          if (!cs.length) { tip.style.display = 'none'; return; }
+          const rect = canvas.getBoundingClientRect();
+          const mx = e.clientX - rect.left;
+          let best = cs[0], bd = Math.abs(mx - best.x);
+          for (const c of cs) { const d = Math.abs(mx - c.x); if (d < bd) { bd = d; best = c; } }
+          tip.innerHTML = `<b style="color:#3b2410">${fmtNum(best.val)}</b><br><span style="color:${best.isBand ? '#b45309' : '#7a5a36'}">${esc(best.label)}</span>`;
+          tip.style.display = 'block';
+          let left = best.x + 12;
+          const tw = tip.offsetWidth || 150;
+          if (left + tw > rect.width) left = best.x - tw - 12;
+          tip.style.left = Math.max(6, left) + 'px';
+          tip.style.top = Math.max(6, best.y - 24) + 'px';
+        });
+        canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+      }
+    }
+
+    // --- ВКЛАДКА 2 ---
+    function computeAnalytics() {
+      const petNames = Object.keys(state.latest).filter(isPet);
+      if (!petNames.length) { state.analysis = null; return; }
+      const winStart = state.anWindowDays > 0 ? state.maxTs - state.anWindowDays * 86400000 : 0;
+
+      const seasonCounts = {};
+      for (const s of SEASONS) seasonCounts[s.key] = 0;
+      for (const name of petNames) {
+        const o = parseOrigin(name);
+        if (o.seasonKey) seasonCounts[o.seasonKey]++;
+      }
+
+      const items = [];
+      for (const name of petNames) {
+        const prof = getPetProfile(name);
+        if (state.anSeason !== 'all' && prof.seasonObj?.key !== state.anSeason) continue;
+        if (state.anStatus === 'offsale' && prof.offSale !== true) continue;
+        if (state.anStatus === 'onsale' && prof.offSale !== false) continue;
+        if (state.anStatus === 'robux' && !prof.isRobux) continue;
+        if (state.anStatus === 'old' && !(prof.age >= 3)) continue;
+
+        const curVal = state.latest[name]?.v?.[state.anVariant];
+        if (typeof curVal !== 'number' || curVal < state.anMinPrice) continue;
+        const st = analyzePet(name, state.anVariant, winStart);
+        items.push({ name, st });
+      }
+
+      const tsAll = state.timelineTs.filter((t) => !winStart || t >= winStart);
+      const stride = Math.max(1, Math.ceil(tsAll.length / 40));
+      const sampleTs = tsAll.filter((_, i) => i % stride === 0 || i === tsAll.length - 1);
+      const marketSeries = sampleTs.map((t) => ({ tsMs: t, tsRaw: '', val: 0 }));
+      if (sampleTs.length && items.length) {
+        const itemIdx = items.map((it) => ({ pts: it.st.pts, ptr: 0, base: it.st.pts[0]?.val || 0 }));
+        sampleTs.forEach((t, ti) => {
+          let sum = 0, cnt = 0;
+          for (const o of itemIdx) {
+            if (!o.base) continue;
+            while (o.ptr + 1 < o.pts.length && o.pts[o.ptr + 1].tsMs <= t) o.ptr++;
+            const v = o.pts[o.ptr]?.val;
+            if (v > 0) { sum += (v / o.base) * 100; cnt++; }
+          }
+          marketSeries[ti].val = cnt ? sum / cnt : 100;
+        });
+      }
+
+      const phases = { grow: 0, floor: 0, flat: 0, drop: 0, volatile: 0 };
+      const demCnt = { 3: 0, 2: 0, 1: 0, 0: 0 };
+      for (const it of items) {
+        phases[it.st.phaseKey] = (phases[it.st.phaseKey] || 0) + 1;
+        demCnt[it.st.dem.score] = (demCnt[it.st.dem.score] || 0) + 1;
+      }
+
+      state.analysis = {
+        winStart, seasonCounts, items, marketSeries, phases, demCnt,
+        investTop: items.filter((x) => x.st.investScore > 0).sort((a, b) => b.st.investScore - a.st.investScore).slice(0, 10),
+        floorTop: items.filter((x) => x.st.floorScore > 0).sort((a, b) => b.st.floorScore - a.st.floorScore).slice(0, 10),
+        growTop: items.filter((x) => x.st.growScore > 0).sort((a, b) => b.st.growScore - a.st.growScore).slice(0, 10),
+        riskTop: items.filter((x) => x.st.riskScore > 2).sort((a, b) => b.st.riskScore - a.st.riskScore).slice(0, 10)
+      };
+    }
+
+    function renderInsightList(id, arr, mode) {
+      const el = $(id);
+      if (!arr.length) { el.innerHTML = `<div class="empty-msg">🍳 Нет подходящих петов в этом фильтре</div>`; return; }
+      el.innerHTML = arr.map(({ name, st }) => {
+        const p = st.prof;
+        let topR = `<span class="${st.totalPct >= 0 ? 'up-txt' : 'down-txt'}">${fmtPct(st.totalPct)}</span>`;
+        let botR = st.band ? `кор. ${fmtNum(st.band.low)}–${fmtNum(st.band.high)}` : '—';
+        if (mode === 'floor') { topR = `<span class="floor-txt">дно +${st.distMin.toFixed(1)}%</span>`; botR = `${fmtPct(st.totalPct)}`; }
+        else if (mode === 'invest') { topR = `<span class="up-txt">${fmtNum(st.last)}</span>`; botR = `${fmtPct(st.totalPct)} · ${p.age !== null ? ageLabel(p.age) : '—'}`; }
+        else if (mode === 'risk') { topR = `<span class="${st.maxJump >= 20 ? 'warn-txt' : 'down-txt'}">${st.maxJump >= 20 ? `скачок ${st.maxJump.toFixed(0)}%` : fmtPct(st.totalPct)}</span>`; botR = p.offSale === false ? 'в продаже' : st.dem.label; }
+        const sub = [st.dem.label, p.rarity, p.costRobux ? `${p.costRobux} R$` : null, p.age !== null ? ageLabel(p.age) : null].filter(Boolean).join(' · ');
+        return `<div class="insight-item" data-fpet="${esc(name)}">
+          ${imgTag(p.image, 'i-img', name)}
+          <div class="i-left">
+            <div class="i-name">${esc(name)}</div>
+            <div class="i-sub">${esc(sub)}</div>
+          </div>
+          <div class="i-right">
+            <div class="i-main">${topR}</div>
+            <div class="i-sub-r">${botR}</div>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    function renderForecastBox() {
+      const an = state.analysis;
+      if (!an || !state.forecastPet || !state.latest[state.forecastPet]) {
+        drawChart('forecastCanvas', 'forecastTip', []);
+        return;
+      }
+      const st = analyzePet(state.forecastPet, state.anVariant, an.winStart);
+      drawChart('forecastCanvas', 'forecastTip', st.pts, {
+        band: st.band, levels: { minV: st.minV, maxV: st.maxV },
+        color: '#d97706', fillColor: 'rgba(251, 191, 36, 0.28)'
+      });
+
+      const p = st.prof;
+      $('phaseExplain').innerHTML = `<span class="badge ${st.phase.cls}" style="margin-right:8px">${st.phase.text}</span>${esc(st.explanation)}`;
+      $('forecastMeta').innerHTML = `
+        <span>Питомец: <b>${esc(state.forecastPet)} (${VARIANT_LABELS[state.anVariant]})</b></span>
+        <span>Цена: <b>${fmtNum(st.last)} (${fmtPct(st.totalPct)})</b></span>
+        <span>Demand: <b>${esc(st.dem.label)}</b></span>
+        <span>Редкость: <b>${esc(p.rarity || '—')}</b></span>
+        <span>Получение: <b>${esc(p.price || p.origin || '—')}</b></span>
+        <span>Дата выхода: <b>${esc(p.release || (p.year ? String(p.year) : '—'))}</b></span>
+        <span>Статус: <b>${p.offSale === true ? 'вышел (off-sale)' : (p.offSale === false ? 'в продаже' : '—')}</b></span>
+        <span>Изменений в окне: <b>${st.changeCount}</b></span>
+      `;
+    }
+
+    function renderAnalytics() {
+      const an = state.analysis;
+      if (!an) return;
+
+      $('seasonStrip').innerHTML = SEASONS.map((s) => {
+        const m = monthsUntil(s.month);
+        const when = m === 0 ? '🔥 идёт сейчас' : `через ~${m} мес.`;
+        const active = state.anSeason === s.key ? 'active' : '';
+        return `<div class="season-card ${active}" data-skey="${s.key}">
+          <div class="s-top"><span>${s.icon} ${s.name}</span><span class="badge b-flat">${an.seasonCounts[s.key] || 0}</span></div>
+          <div class="s-sub">${when}</div>
+        </div>`;
+      }).join('');
+
+      const lastIdx = an.marketSeries[an.marketSeries.length - 1]?.val ?? 100;
+      const diff = lastIdx - 100;
+      $('kpiGrid').innerHTML = `
+        <div class="kpi"><div class="k-lbl">Индекс рынка (${VARIANT_LABELS[state.anVariant]})</div><div class="k-val ${diff >= 0 ? 'up-txt' : 'down-txt'}">${lastIdx.toFixed(1)}</div><div class="k-sub">${fmtPct(diff)} за окно</div></div>
+        <div class="kpi"><div class="k-lbl">Растут / Падают</div><div class="k-val"><span class="up-txt">${an.phases.grow}</span> / <span class="down-txt">${an.phases.drop}</span></div><div class="k-sub">Боковик: ${an.phases.flat}</div></div>
+        <div class="kpi"><div class="k-lbl">Похоже на дно</div><div class="k-val floor-txt">${an.phases.floor}</div><div class="k-sub">Тормозят у минимума</div></div>
+        <div class="kpi"><div class="k-lbl">Петов в анализе</div><div class="k-val">${an.items.length}</div><div class="k-sub">${state.anSeason === 'all' ? 'все сезоны' : `сезон: ${state.anSeason}`}</div></div>
+      `;
+
+      if (an.marketSeries.length) {
+        $('marketSpan').textContent = `${fmtShort(an.marketSeries[0].tsMs)} — ${fmtShort(an.marketSeries[an.marketSeries.length - 1].tsMs)}`;
+      }
+      drawChart('marketCanvas', 'marketTip', an.marketSeries, { color: '#b45309', fillColor: 'rgba(245, 158, 11, 0.25)' });
+
+      const tot = Math.max(1, an.items.length);
+      const bar = (lbl, cnt, col) => `<div class="bar-row"><div class="bar-head"><span>${lbl}</span><span><b>${cnt}</b> (${((cnt / tot) * 100).toFixed(1)}%)</span></div><div class="bar-track"><div class="bar-fill" style="width:${((cnt / tot) * 100).toFixed(1)}%;background:${col}"></div></div></div>`;
+      $('sentimentBars').innerHTML =
+        bar('↑ Растут', an.phases.grow, '#16a34a') +
+        bar('🎯 Ищут дно', an.phases.floor, '#0284c7') +
+        bar('≈ Стабильны', an.phases.flat, '#a88a5d') +
+        bar('↓ Под давлением', an.phases.drop, '#dc2626') +
+        bar('⚡ Волатильны', an.phases.volatile, '#f59e0b') +
+        `<hr style="border:none;border-top:1.5px dashed #e7d19f;margin:10px 0">` +
+        bar('Demand: High', an.demCnt[3] || 0, '#16a34a') +
+        bar('Demand: Medium', an.demCnt[2] || 0, '#f59e0b') +
+        bar('Demand: Low', an.demCnt[1] || 0, '#dc2626');
+
+      renderForecastBox();
+      renderInsightList('listInvest', an.investTop, 'invest');
+      renderInsightList('listFloor', an.floorTop, 'floor');
+      renderInsightList('listGrow', an.growTop, 'grow');
+      renderInsightList('listRisk', an.riskTop, 'risk');
+    }
+
+    // --- МОДАЛКА ---
+    function openModal(name, varIdx = null) {
+      if (!state.latest[name]) return;
+      state.modalPet = name;
+      state.modalVariant = varIdx !== null ? varIdx : (isPet(name) ? GROUPS[state.group][0] : 3);
+      const p = getPetProfile(name);
+
+      $('modalTitle').textContent = name;
+      if (p.image) {
+        $('modalImg').src = p.image;
+        $('modalImg').classList.remove('hidden');
+      } else {
+        $('modalImg').classList.add('hidden');
+      }
+      const chips = [];
+      if (p.rarity) chips.push(`<span class="badge ${rarityCls(p.rarity)}">${esc(p.rarity)}</span>`);
+      if (p.costRobux) chips.push(`<span class="badge b-robux">${p.costRobux.toLocaleString('ru-RU')} R$</span>`);
+      else if (p.price) chips.push(`<span class="badge b-flat">${esc(p.price)}</span>`);
+      if (p.release) chips.push(`<span class="badge b-flat">📅 ${esc(p.release)}</span>`);
+      else if (p.age !== null) chips.push(`<span class="badge b-old">${ageLabel(p.age)}${p.year ? ` (${p.year})` : ''}</span>`);
+      if (p.offSale === true) chips.push(`<span class="badge b-old">Вышел</span>`);
+      else if (p.offSale === false) chips.push(`<span class="badge b-warn">В продаже</span>`);
+      if (p.seasonObj) chips.push(`<span class="badge b-flat">${p.seasonObj.icon} ${p.seasonObj.name}</span>`);
+      $('modalChips').innerHTML = chips.join('');
+
+      $('modalBackdrop').classList.add('open');
+      renderModal();
+    }
+
+    function renderModal() {
+      const name = state.modalPet;
+      if (!name) return;
+      const pet = isPet(name);
+      const entry = state.latest[name];
+
+      $('modalPills').innerHTML = pet
+        ? VARIANT_LABELS.map((lbl, i) => `<button class="pill ${i === state.modalVariant ? 'active' : ''}" data-mv="${i}">${lbl} · ${esc(getDemand(name, i).label)}</button>`).join('')
+        : `<button class="pill active" data-mv="3">Цена предмета</button>`;
+
+      const st = analyzePet(name, state.modalVariant, 0);
+      drawChart('modalCanvas', 'modalTip', st.pts, {
+        band: st.band, levels: { minV: st.minV, maxV: st.maxV },
+        color: '#d97706', fillColor: 'rgba(251, 191, 36, 0.28)'
+      });
+      $('modalExplain').innerHTML = `<span class="badge ${st.phase.cls}" style="margin-right:8px">${st.phase.text}</span>${esc(st.explanation)}`;
+
+      $('modalAllVals').innerHTML = pet
+        ? VARIANT_LABELS.map((lbl, i) => `<div class="val-cell" style="${i === state.modalVariant ? 'border-color:#d97706;background:#fef9c3' : ''}">
+            <div class="val-lbl"><span>${lbl}</span><span>${esc(getDemand(name, i).label)}</span></div>
+            <div class="val-num">${fmtNum(entry?.v?.[i])}</div>
+          </div>`).join('')
+        : `<div class="val-cell" style="grid-column:1/-1"><div class="val-lbl"><span>Цена</span><span>${esc(getDemand(name, 3).label)}</span></div><div class="val-num">${fmtNum(entry?.v?.[3])}</div></div>`;
+
+      const hist = (state.itemHist.get(name) || []).slice().reverse();
+      $('modalHistoryBody').innerHTML = hist.map((h, i, arr) => {
+        const val = h.v?.[state.modalVariant] ?? 0;
+        const prev = arr[i + 1]?.v?.[state.modalVariant];
+        let step = '—';
+        if (typeof prev === 'number' && prev > 0) {
+          const dp = ((val - prev) / prev) * 100;
+          step = `<span class="${dp > 0.05 ? 'up-txt' : (dp < -0.05 ? 'down-txt' : 'muted-txt')}">${fmtPct(dp)}</span>`;
+        }
+        const fromMin = st.minV > 0 ? `+${(((val - st.minV) / st.minV) * 100).toFixed(1)}%` : '—';
+        return `<tr><td>${esc(fmtDate(h.tsMs, h.tsRaw))}</td><td><b>${fmtNum(val)}</b></td><td>${step}</td><td class="muted-txt">${fromMin}</td></tr>`;
+      }).join('');
+    }
+
+    // --- СОБЫТИЯ ---
+    $('anVariant').innerHTML = VARIANT_LABELS.map((l, i) => `<option value="${i}">${l}</option>`).join('');
+
+    document.querySelectorAll('.main-tab').forEach((b) => b.addEventListener('click', () => {
+      state.activeTab = b.dataset.tab;
+      document.querySelectorAll('.main-tab').forEach((x) => x.classList.toggle('active', x === b));
+      $('tabCards').classList.toggle('hidden', state.activeTab !== 'cards');
+      $('tabAnalytics').classList.toggle('hidden', state.activeTab !== 'analytics');
+      if (state.activeTab === 'analytics') requestAnimationFrame(renderAnalytics);
+    }));
+
+    $('reloadBtn').addEventListener('click', loadAllData);
+
+    $('kindSeg').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-kind]');
+      if (!b) return;
+      state.kind = b.dataset.kind;
+      $('kindSeg').querySelectorAll('button').forEach((x) => x.classList.toggle('active', x === b));
+      $('groupSeg').classList.toggle('hidden', state.kind === 'items');
+      state.page = 1; renderCards();
+    });
+
+    $('groupSeg').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-group]');
+      if (!b) return;
+      state.group = b.dataset.group;
+      $('groupSeg').querySelectorAll('button').forEach((x) => x.classList.toggle('active', x === b));
+      renderCards();
+    });
+
+    $('cardSearch').addEventListener('input', (e) => { state.search = e.target.value; state.page = 1; renderCards(); });
+    $('demandFilter').addEventListener('change', (e) => { state.demandFilter = e.target.value; state.page = 1; renderCards(); });
+    $('rarityFilter').addEventListener('change', (e) => { state.rarityFilter = e.target.value; state.page = 1; renderCards(); });
+    $('statusFilter').addEventListener('change', (e) => { state.statusFilter = e.target.value; state.page = 1; renderCards(); });
+    $('seasonFilter').addEventListener('change', (e) => { state.seasonFilter = e.target.value; state.page = 1; renderCards(); });
+    $('cardSort').addEventListener('change', (e) => { state.sort = e.target.value; state.page = 1; renderCards(); });
+
+    $('cardsGrid').addEventListener('click', (e) => {
+      const c = e.target.closest('.pet-card[data-pet]');
+      if (c) openModal(c.dataset.pet);
+    });
+    $('prevPage').addEventListener('click', () => { if (state.page > 1) { state.page--; renderCards(); window.scrollTo({ top: 0, behavior: 'smooth' }); } });
+    $('nextPage').addEventListener('click', () => { state.page++; renderCards(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+    $('seasonStrip').addEventListener('click', (e) => {
+      const c = e.target.closest('.season-card[data-skey]');
+      if (!c) return;
+      state.anSeason = state.anSeason === c.dataset.skey ? 'all' : c.dataset.skey;
+      computeAnalytics(); renderAnalytics();
+    });
+
+    $('anVariant').addEventListener('change', (e) => { state.anVariant = Number(e.target.value); computeAnalytics(); renderAnalytics(); });
+    $('anWindow').addEventListener('change', (e) => { state.anWindowDays = Number(e.target.value); computeAnalytics(); renderAnalytics(); });
+    $('anMinPrice').addEventListener('change', (e) => { state.anMinPrice = Number(e.target.value); computeAnalytics(); renderAnalytics(); });
+    $('anStatus').addEventListener('change', (e) => { state.anStatus = e.target.value; computeAnalytics(); renderAnalytics(); });
+
+    $('forecastPetInput').addEventListener('change', (e) => {
+      const v = e.target.value.trim();
+      if (v && state.latest[v]) { state.forecastPet = v; renderForecastBox(); }
+    });
+    $('openForecastModalBtn').addEventListener('click', () => { if (state.forecastPet) openModal(state.forecastPet, state.anVariant); });
+
+    $('tabAnalytics').addEventListener('click', (e) => {
+      const item = e.target.closest('.insight-item[data-fpet]');
+      if (!item) return;
+      state.forecastPet = item.dataset.fpet;
+      $('forecastPetInput').value = state.forecastPet;
+      renderForecastBox();
+      $('forecastCanvas').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    $('closeModal').addEventListener('click', () => $('modalBackdrop').classList.remove('open'));
+    $('modalBackdrop').addEventListener('click', (e) => { if (e.target === $('modalBackdrop')) $('modalBackdrop').classList.remove('open'); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') $('modalBackdrop').classList.remove('open'); });
+    $('modalPills').addEventListener('click', (e) => {
+      const p = e.target.closest('button[data-mv]');
+      if (!p) return;
+      state.modalVariant = Number(p.dataset.mv);
+      renderModal();
+    });
+
+    let rt;
+    window.addEventListener('resize', () => {
+      clearTimeout(rt);
+      rt = setTimeout(() => {
+        if (state.activeTab === 'analytics') renderAnalytics();
+        if ($('modalBackdrop').classList.contains('open')) renderModal();
+      }, 150);
+    });
+
+    loadAllData();
+  </script>
+</body>
+</html>
