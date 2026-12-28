@@ -29,13 +29,19 @@ jobs:
       - name: Compute matrix, meta and history
         run: node scraper.js
 
+      - name: Update wiki_meta.json for new pets
+        if: hashFiles('fetch-wiki-meta.js') != ''
+        continue-on-error: true
+        run: node fetch-wiki-meta.js
+
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add matrix.js
           [ -f meta.js ] && git add meta.js
-          [ -f history.jsonl ] && git add history.jsonl
+          [ -d history ] && git add history/
+          [ -f wiki_meta.json ] && git add wiki_meta.json
           [ -f AMVGG_ALL_PETS.txt ] && git add AMVGG_ALL_PETS.txt
           [ -f AMVGG_ALL_OTHER_ITEMS.txt ] && git add AMVGG_ALL_OTHER_ITEMS.txt
           git diff --cached --quiet && exit 0
