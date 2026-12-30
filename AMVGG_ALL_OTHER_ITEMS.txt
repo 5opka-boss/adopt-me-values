@@ -1,4 +1,4 @@
-{"section":"petwear","id":"6a6f727041eb96d506309d88","name":"Panda Cap","value":"15.5","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:03:27.002Z"}
+{"section":"petwear","id":"6a6f727041eb96d506309d88","name":"Panda Cap","value":"14.5","demand":"Medium","lastUpdatedAt":"$D2026-12-30T13:19:55.514Z"}
 {"section":"petwear","id":"69aeb5aefc680d64e0e86ac5","name":"Strawberry Cupcake Shoes","value":"1.44","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:04:05.580Z"}
 {"section":"petwear","id":"69aeb5f0fc680d64e0e86ac7","name":"SSBD Sunnies","value":"1.18","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:04:13.433Z"}
 {"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.86","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:04:36.547Z"}
@@ -14,9 +14,9 @@
 {"section":"petwear","id":"6918dee397da5e8391352489","name":"Giraffe Hat","value":"0.245","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:44:03.185Z"}
 {"section":"petwear","id":"689e5d7a6c38d5e9f6f1370d","name":"Angel Wings","value":"0.225","demand":"High","lastUpdatedAt":"$D2026-12-29T13:08:20.501Z"}
 {"section":"petwear","id":"678e6c7a3cdc9ccd52f98847","name":"Cherry-On-Top","value":"0.195","demand":"Medium","lastUpdatedAt":"$D2026-09-19T14:25:32.802Z"}
+{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.175","demand":"High","lastUpdatedAt":"$D2026-12-30T13:20:07.020Z"}
 {"section":"petwear","id":"6822aaf9623c4b2f9976d15b","name":"2022 Birthday Party Hat","value":"0.1725","demand":"High","lastUpdatedAt":"$D2026-12-29T13:07:00.322Z"}
-{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.17","demand":"High","lastUpdatedAt":"$D2026-12-29T13:06:39.002Z"}
-{"section":"petwear","id":"68163eee53b3a66a31bd0378","name":"2022 Birthday Cake","value":"0.1625","demand":"High","lastUpdatedAt":"$D2026-12-29T13:07:08.943Z"}
+{"section":"petwear","id":"68163eee53b3a66a31bd0378","name":"2022 Birthday Cake","value":"0.165","demand":"High","lastUpdatedAt":"$D2026-12-30T13:20:16.513Z"}
 {"section":"petwear","id":"6b1fed3f27f127cc0e8925e4","name":"Frost Dragon Headband","value":"0.16","demand":"Medium","lastUpdatedAt":"$D2026-12-20T11:03:33.805Z"}
 {"section":"petwear","id":"681b7661df6b075db726f0bf","name":"2022 Birthday Cupcake Shoes","value":"0.1475","demand":"High","lastUpdatedAt":"$D2026-12-29T13:07:26.620Z"}
 {"section":"petwear","id":"681b7329df6b075db726f0ba","name":"Magic Girl Wings","value":"0.13","demand":"Medium","lastUpdatedAt":"$D2026-12-09T14:58:08.981Z"}
