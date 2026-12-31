@@ -1,35 +1,35 @@
-{"section":"petwear","id":"6a6f727041eb96d506309d88","name":"Panda Cap","value":"14.5","demand":"Medium","lastUpdatedAt":"$D2026-12-30T13:19:55.514Z"}
-{"section":"petwear","id":"69aeb5aefc680d64e0e86ac5","name":"Strawberry Cupcake Shoes","value":"1.44","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:04:05.580Z"}
-{"section":"petwear","id":"69aeb5f0fc680d64e0e86ac7","name":"SSBD Sunnies","value":"1.18","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:04:13.433Z"}
-{"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.86","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:04:36.547Z"}
+{"section":"petwear","id":"6a6f727041eb96d506309d88","name":"Panda Cap","value":"13","demand":"Medium","lastUpdatedAt":"$D2026-12-31T14:30:46.401Z"}
+{"section":"petwear","id":"69aeb5aefc680d64e0e86ac5","name":"Strawberry Cupcake Shoes","value":"1.48","demand":"Medium","lastUpdatedAt":"$D2026-12-31T14:30:56.899Z"}
+{"section":"petwear","id":"69aeb5f0fc680d64e0e86ac7","name":"SSBD Sunnies","value":"1.2","demand":"Medium","lastUpdatedAt":"$D2026-12-31T14:31:04.327Z"}
+{"section":"petwear","id":"69aeb4f2fc680d64e0e86ac4","name":"Strawberry Plushie Rider","value":"0.88","demand":"Medium","lastUpdatedAt":"$D2026-12-31T14:31:15.562Z"}
 {"section":"petwear","id":"6a760c4841eb96d50630a00a","name":"Buzzing Honeypot Hat","value":"0.84","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:05:08.858Z"}
 {"section":"petwear","id":"6a760c6441eb96d50630a00b","name":"Queen Bee Slippers","value":"0.63","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:05:37.371Z"}
-{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.575","demand":"High","lastUpdatedAt":"$D2026-12-29T16:51:33.289Z"}
+{"section":"petwear","id":"65d9b702412a333b3bd41390","name":"Rainbow Maker","value":"0.59","demand":"High","lastUpdatedAt":"$D2026-12-31T14:31:57.661Z"}
 {"section":"petwear","id":"6a760c3241eb96d50630a009","name":"Hive Backpack","value":"0.4","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:06:11.323Z"}
 {"section":"petwear","id":"6918def097da5e839135248a","name":"Giraffe Backpack","value":"0.38","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:43:59.380Z"}
 {"section":"petwear","id":"6b1fed2227f127cc0e8925e2","name":"Frost Dragon Backpack","value":"0.37","demand":"Medium","lastUpdatedAt":"$D2026-12-20T11:03:17.965Z"}
 {"section":"petwear","id":"6b1fed2c27f127cc0e8925e3","name":"Frost Dragon Collar","value":"0.26","demand":"Medium","lastUpdatedAt":"$D2026-12-20T11:03:24.386Z"}
-{"section":"petwear","id":"69aeb5e3fc680d64e0e86ac6","name":"SSBD Beanie","value":"0.255","demand":"Medium","lastUpdatedAt":"$D2026-12-29T13:04:47.486Z"}
-{"section":"petwear","id":"681b7ef6df6b075db726f0c0","name":"Halo","value":"0.25","demand":"High","lastUpdatedAt":"$D2026-12-29T13:08:07.436Z"}
+{"section":"petwear","id":"69aeb5e3fc680d64e0e86ac6","name":"SSBD Beanie","value":"0.26","demand":"Medium","lastUpdatedAt":"$D2026-12-31T14:31:50.863Z"}
+{"section":"petwear","id":"681b7ef6df6b075db726f0c0","name":"Halo","value":"0.255","demand":"High","lastUpdatedAt":"$D2026-12-31T14:32:07.158Z"}
 {"section":"petwear","id":"6918dee397da5e8391352489","name":"Giraffe Hat","value":"0.245","demand":"Medium","lastUpdatedAt":"$D2026-08-20T13:44:03.185Z"}
-{"section":"petwear","id":"689e5d7a6c38d5e9f6f1370d","name":"Angel Wings","value":"0.225","demand":"High","lastUpdatedAt":"$D2026-12-29T13:08:20.501Z"}
+{"section":"petwear","id":"689e5d7a6c38d5e9f6f1370d","name":"Angel Wings","value":"0.23","demand":"High","lastUpdatedAt":"$D2026-12-31T14:32:14.219Z"}
 {"section":"petwear","id":"678e6c7a3cdc9ccd52f98847","name":"Cherry-On-Top","value":"0.195","demand":"Medium","lastUpdatedAt":"$D2026-09-19T14:25:32.802Z"}
-{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.175","demand":"High","lastUpdatedAt":"$D2026-12-30T13:20:07.020Z"}
-{"section":"petwear","id":"6822aaf9623c4b2f9976d15b","name":"2022 Birthday Party Hat","value":"0.1725","demand":"High","lastUpdatedAt":"$D2026-12-29T13:07:00.322Z"}
-{"section":"petwear","id":"68163eee53b3a66a31bd0378","name":"2022 Birthday Cake","value":"0.165","demand":"High","lastUpdatedAt":"$D2026-12-30T13:20:16.513Z"}
+{"section":"petwear","id":"66f9649b0932eb0782f3e0c7","name":"Unicorn Horn","value":"0.18","demand":"High","lastUpdatedAt":"$D2026-12-31T14:32:51.532Z"}
+{"section":"petwear","id":"6822aaf9623c4b2f9976d15b","name":"2022 Birthday Party Hat","value":"0.175","demand":"High","lastUpdatedAt":"$D2026-12-31T14:33:01.395Z"}
+{"section":"petwear","id":"68163eee53b3a66a31bd0378","name":"2022 Birthday Cake","value":"0.17","demand":"High","lastUpdatedAt":"$D2026-12-31T14:33:08.825Z"}
 {"section":"petwear","id":"6b1fed3f27f127cc0e8925e4","name":"Frost Dragon Headband","value":"0.16","demand":"Medium","lastUpdatedAt":"$D2026-12-20T11:03:33.805Z"}
-{"section":"petwear","id":"681b7661df6b075db726f0bf","name":"2022 Birthday Cupcake Shoes","value":"0.1475","demand":"High","lastUpdatedAt":"$D2026-12-29T13:07:26.620Z"}
+{"section":"petwear","id":"681b7661df6b075db726f0bf","name":"2022 Birthday Cupcake Shoes","value":"0.15","demand":"High","lastUpdatedAt":"$D2026-12-31T14:33:19.498Z"}
 {"section":"petwear","id":"681b7329df6b075db726f0ba","name":"Magic Girl Wings","value":"0.13","demand":"Medium","lastUpdatedAt":"$D2026-12-09T14:58:08.981Z"}
-{"section":"petwear","id":"681b729edf6b075db726f0b9","name":"Rain Cloud Hat","value":"0.115","demand":"High","lastUpdatedAt":"$D2026-12-29T13:09:10.816Z"}
-{"section":"petwear","id":"681b739adf6b075db726f0bc","name":"2022 Birthday Confetti Cannon","value":"0.09","demand":"High","lastUpdatedAt":"$D2026-12-29T13:07:40.317Z"}
-{"section":"petwear","id":"6822ab0c623c4b2f9976d15c","name":"2022 Birthday Party Horn","value":"0.09","demand":"High","lastUpdatedAt":"$D2026-12-29T13:07:45.917Z"}
-{"section":"petwear","id":"68207ac5e86a204e8bb964ad","name":"Tiny Wings","value":"0.0825","demand":"High","lastUpdatedAt":"$D2026-12-29T13:08:54.614Z"}
-{"section":"petwear","id":"681b756adf6b075db726f0be","name":"Toaster Hat","value":"0.0725","demand":"High","lastUpdatedAt":"$D2026-12-29T13:09:21.068Z"}
+{"section":"petwear","id":"681b729edf6b075db726f0b9","name":"Rain Cloud Hat","value":"0.1175","demand":"High","lastUpdatedAt":"$D2026-12-31T14:33:53.807Z"}
+{"section":"petwear","id":"681b739adf6b075db726f0bc","name":"2022 Birthday Confetti Cannon","value":"0.0925","demand":"High","lastUpdatedAt":"$D2026-12-31T14:34:09.892Z"}
+{"section":"petwear","id":"6822ab0c623c4b2f9976d15c","name":"2022 Birthday Party Horn","value":"0.0925","demand":"High","lastUpdatedAt":"$D2026-12-31T14:34:16.015Z"}
+{"section":"petwear","id":"68207ac5e86a204e8bb964ad","name":"Tiny Wings","value":"0.085","demand":"High","lastUpdatedAt":"$D2026-12-31T14:34:23.555Z"}
+{"section":"petwear","id":"681b756adf6b075db726f0be","name":"Toaster Hat","value":"0.075","demand":"High","lastUpdatedAt":"$D2026-12-31T14:34:59.031Z"}
 {"section":"petwear","id":"681c72e1df6b075db726f0c1","name":"Dragonfly Fairy Wings","value":"0.07","demand":"Medium","lastUpdatedAt":"$D2026-09-26T15:36:11.682Z"}
 {"section":"petwear","id":"65d9c334412a333b3bd41399","name":"Ice Cream Cone Hat","value":"0.045","demand":"Medium","lastUpdatedAt":"$D2026-10-12T16:03:32.356Z"}
 {"section":"petwear","id":"684d91edf8879759774dcc13","name":"Head Chef","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-07-22T13:22:26.471Z"}
 {"section":"petwear","id":"67b4ea6524f815546f60a967","name":"Strawberry Shortcake Bat Dragon Backpack","value":"0.04","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:49:39.390Z"}
-{"section":"petwear","id":"681b7442df6b075db726f0bd","name":"Spring Bunny Hood","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-09-27T16:42:57.884Z"}
+{"section":"petwear","id":"681b7442df6b075db726f0bd","name":"Spring Bunny Hood","value":"0.03","demand":"High","lastUpdatedAt":"$D2026-12-31T14:35:04.048Z"}
 {"section":"petwear","id":"68d42b3c5ddab6f21778bba2","name":"Ember Wings","value":"0.03","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:39:24.661Z"}
 {"section":"petwear","id":"68b1ac72b302dc5fde751e5b","name":"Unicorn Backpack","value":"0.0275","demand":"Medium","lastUpdatedAt":"$D2026-06-17T10:41:53.536Z"}
 {"section":"petwear","id":"68207af2e86a204e8bb964ae","name":"Gold Crown","value":"0.025","demand":"Medium","lastUpdatedAt":"$D2026-06-16T16:30:11.822Z"}
@@ -787,7 +787,7 @@
 {"section":"eggs","id":"64d49358110e894cb96c268f","name":"Blue Egg","value":"0.24","demand":"Medium","lastUpdatedAt":"$D2026-09-19T14:32:29.436Z"}
 {"section":"eggs","id":"64d4996f110e894cb96c2691","name":"Pink Egg","value":"0.18","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:09:24.497Z"}
 {"section":"eggs","id":"64cbbca52446bd991c4ed3b5","name":"Christmas Egg","value":"0.16","demand":"Medium","lastUpdatedAt":"$D2026-11-27T13:14:45.100Z"}
-{"section":"eggs","id":"64cbb91b3f8c3a7a78eede48","name":"Aussie Egg","value":"0.0325","demand":"High","lastUpdatedAt":"$D2026-10-16T13:15:37.270Z"}
+{"section":"eggs","id":"64cbb91b3f8c3a7a78eede48","name":"Aussie Egg","value":"0.033","demand":"High","lastUpdatedAt":"$D2026-12-31T14:35:13.890Z"}
 {"section":"eggs","id":"67f0ab9dabae89b678a25c94","name":"Royal Moon Egg","value":"0.01","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:11:27.332Z"}
 {"section":"eggs","id":"64de16d37021949cb9ab9fba","name":"Easter 2020 Egg","value":"0.009","demand":"Medium","lastUpdatedAt":"$D2026-11-03T15:50:10.913Z"}
 {"section":"eggs","id":"670bd41a0932eb0782f3e0d2","name":"Royal Desert Egg","value":"0.008","demand":"Medium","lastUpdatedAt":"$D2026-08-05T21:11:48.610Z"}
