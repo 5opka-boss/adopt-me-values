@@ -32,12 +32,12 @@ window.amvggMatrix = {
   "Mermicorn": [34.3, 33.75, 33.6, 33.3, 91.5, 91.5, 91.5, 91.5, 327.45, 327.45, 327.45, 327.45], // demand(base:High/neon:Medium/mega:Medium) | cat:45 | origin:Summer Festival (2025) | upd:2026-12-31T14:17:26.871Z
   "Siamese Cat": [31.45, 30.9, 30.15, 29.6, 67.2, 67.2, 67.2, 65.2, 181.6, 181.6, 181.6, 181.6], // demand(base:High/neon:High/mega:High) | cat:70 | origin:Homepass | upd:2026-12-31T14:17:48.537Z
   "Monkey King": [28.6, 27.9, 27.9, 49.35, 109.4, 109.4, 109.4, 203.8, 437.6, 443.3, 443.3, 829.4], // demand(base:Medium/neon:Medium/mega:Medium) | cat:13 | origin:Monkey Fairground | upd:2026-12-31T14:18:07.230Z
-  "Turtle": [27.9, 27.15, 26.8, 26.1, 52.9, 52.2, 52.2, 52.2, 105.8, 105.8, 105.8, 157.3], // demand(base:High/neon:High/mega:Medium) | cat:13 | origin:Aussie Egg | upd:2026-12-31T14:18:25.539Z
+  "Turtle": [28.25, 27.55, 27.15, 26.45, 52.9, 52.2, 52.2, 52.2, 105.8, 105.8, 105.8, 157.3], // demand(base:High/neon:High/mega:Medium) | cat:13 | origin:Aussie Egg | upd:2026-12-31T22:09:50.253Z
   "Pelican": [27.15, 26.75, 26.6, 26.3, 107.25, 107.25, 107.25, 107.25, 429, 429, 429, 439.75], // demand(base:Medium/neon:Medium/mega:Medium) | cat:44 | origin:Pelican Stand | upd:2026-12-25T13:57:30.149Z
   "Undead Jousting Horse": [26.45, 26.05, 25.9, 25.6, 100.1, 100.1, 100.1, 100.1, 393.25, 393.25, 393.25, 412.9], // demand(base:Medium/neon:Medium/mega:Medium) | cat:79 | origin:Halloween Event (2022) | upd:2026-12-31T14:18:35.066Z
   "Jekyll Hydra": [25.75, 25.3, 25.15, 25, 94.4, 94.4, 94.4, 94.4, 371.8, 371.8, 371.8, 390.4], // demand(base:Medium/neon:Medium/mega:Medium) | cat:79 | origin:Día De Los Muertos Event (2024) | upd:2026-12-31T14:18:43.471Z
   "Fairy Bat Dragon": [25, 24.6, 24, 23.6, 59.35, 59.35, 59.35, 57.55, 164.45, 164.45, 164.45, 168.55], // demand(base:Medium/neon:Medium/mega:Medium) | cat:71 | origin:Winter Festival (2024) | upd:2026-12-14T15:06:22.657Z
-  "Candyfloss Chick": [23.6, 23.15, 22.6, 22.15, 80.1, 80.1, 80.1, 77.7, 298.85, 298.85, 298.85, 306.35], // demand(base:High/neon:High/mega:High) | cat:71 | origin:Easter Event (2024) | upd:2026-12-31T14:19:15.762Z
+  "Candyfloss Chick": [24, 23.45, 23, 22.45, 80.8, 80.8, 80.8, 78.35, 298.85, 298.85, 298.85, 306.35], // demand(base:High/neon:High/mega:High) | cat:71 | origin:Easter Event (2024) | upd:2026-12-31T22:08:34.501Z
   "Flamingo": [22.6, 22, 21.6, 21.15, 59.35, 59.35, 59.35, 57.55, 235.95, 235.95, 235.95, 247.75], // demand(base:High/neon:Medium/mega:Medium) | cat:72 | origin:Safari Egg | upd:2026-12-31T14:19:22.479Z
   "Kangaroo": [21.45, 21.1, 20.4, 20, 38.95, 38.25, 38.25, 38.25, 84.35, 84.35, 84.35, 108.7], // demand(base:High/neon:High/mega:Medium) | cat:13 | origin:Aussie Egg | upd:2026-12-31T14:19:35.806Z
   "Candicorn": [21.15, 20.75, 20.3, 19.9, 46.5, 46.5, 46.5, 45.1, 163, 163, 163, 163], // demand(base:High/neon:High/mega:High) | cat:70 | origin:Sugar Festival Event (2026) | upd:2026-12-31T14:19:58.674Z
@@ -78,7 +78,7 @@ window.amvggMatrix = {
   "Pirate Ghost Capuchin Monkey": [7.7, 7, 6.85, 6.45, 30.75, 30.75, 30.75, 29.2, 123, 122.25, 121.75, 129.15], // demand(base:Medium/neon:Medium/mega:Medium) | cat:99 | origin:Capuchin Fairground Event | upd:2026-11-28T15:24:21.962Z
   "Strawberry Penguin": [7.6, 7, 6.85, 6.45, 30.4, 30.4, 30.4, 28.85, 121.55, 120.8, 120.35, 119.95], // demand(base:Medium/neon:Medium/mega:Medium) | cat:96 | origin:Golden Goldfish | upd:2026-12-01T15:39:46.768Z
   "Royal Mistletroll": [7.6, 6.85, 6.7, 6.3, 30.05, 30.05, 30.05, 28.55, 120.1, 119.4, 118.9, 126.15], // demand(base:Medium/neon:Medium/mega:Medium) | cat:99 | origin:Winter Festival (2024) | upd:2026-12-31T14:25:40.143Z
-  "Lion Cub": [7.45, 6.85, 6.7, 6.3, 27.15, 26.5, 26.1, 25.55, 108.7, 107.85, 107.3, 108.7], // demand(base:Medium/neon:Medium/mega:Medium) | cat:93 | origin:Safari Zone | upd:2026-12-17T13:28:54.469Z
+  "Lion Cub": [7.45, 6.85, 6.7, 6.3, 27.55, 26.85, 26.45, 25.9, 110.1, 109.3, 108.75, 110.1], // demand(base:Medium/neon:Medium/mega:Medium) | cat:93 | origin:Safari Zone | upd:2026-12-31T22:24:42.787Z
   "Diamond Amazon": [7.45, 6.7, 6.6, 6.15, 29.65, 29.65, 29.65, 28.2, 118.7, 118, 117.5, 118.7], // demand(base:Medium/neon:Medium/mega:Medium) | cat:97 | origin:Diamond Plantain | upd:2026-11-29T13:29:30.021Z
   "Papa Moose": [7.3, 6.6, 6.45, 6, 28.95, 28.95, 28.95, 27.5, 115.85, 115.15, 114.65, 114.3], // demand(base:Medium/neon:Medium/mega:Medium) | cat:96 | origin:Camping Shop | upd:2026-11-29T16:47:25.938Z
   "Bald Eagle": [7.15, 6.6, 6.45, 6, 28.6, 27.9, 27.45, 26.9, 114.4, 113.55, 112.95, 120.1], // demand(base:Medium/neon:Medium/mega:Medium) | cat:95 | origin:Summer State Fair (2024) | upd:2026-11-16T12:26:42.259Z

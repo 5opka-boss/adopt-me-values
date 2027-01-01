@@ -643,7 +643,7 @@ window.amvggMeta = {
     },
     "category": 13,
     "origin": "Aussie Egg",
-    "lastUpdatedAt": "2026-12-31T14:18:25.539Z"
+    "lastUpdatedAt": "2026-12-31T22:09:50.253Z"
   },
   "Pelican": {
     "demand": {
@@ -738,7 +738,7 @@ window.amvggMeta = {
     },
     "category": 71,
     "origin": "Easter Event (2024)",
-    "lastUpdatedAt": "2026-12-31T14:19:15.762Z"
+    "lastUpdatedAt": "2026-12-31T22:08:34.501Z"
   },
   "Flamingo": {
     "demand": {
@@ -1517,7 +1517,7 @@ window.amvggMeta = {
     },
     "category": 93,
     "origin": "Safari Zone",
-    "lastUpdatedAt": "2026-12-17T13:28:54.469Z"
+    "lastUpdatedAt": "2026-12-31T22:24:42.787Z"
   },
   "Diamond Amazon": {
     "demand": {
